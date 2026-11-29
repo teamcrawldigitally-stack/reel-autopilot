@@ -1,0 +1,82 @@
+{
+  "id": "case52-backup",
+  "tag": "CASE #52",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword BACKUP. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Ek subah *Instagram|instagram account *band. *₹3_lakh|Teen_lakh mahine ki sale, *zero.",
+          "voice": "एक सुबह इंस्टाग्राम अकाउंट बंद। तीन लाख महीने की सेल, ज़ीरो।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ki saari sale Instagram *DM|dee_em se aati thi. Na website, na customers ke *number.",
+          "voice": "रोहित की सारी सेल इंस्टाग्राम डी एम से आती थी। ना वेबसाइट, ना कस्टमर्स के नंबर।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Account wapas aane mein *3|teen hafte lage. Teen hafte, *ek_bhi order nahi.",
+          "voice": "अकाउंट वापस आने में तीन हफ़्ते लगे। तीन हफ़्ते, एक भी ऑर्डर नहीं।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Purane customer the, par unka *number ya *email Rohit ke paas tha hi nahi. Kisi ko *bata bhi nahi paaya.",
+          "voice": "पुराने कस्टमर थे, पर उनका नंबर या ईमेल रोहित के पास था ही नहीं। किसी को बता भी नहीं पाया।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Har order pe *number aur email lo, apni *list banao. Ek *simple_website ya store rakho. Aur *WhatsApp|whatsapp list pe har hafte ek message bhejo.",
+          "voice": "इलाज। हर ऑर्डर पे नंबर और ईमेल लो, अपनी लिस्ट बनाओ। एक सिंपल वेबसाइट या स्टोर रखो। और व्हाट्सऐप लिस्ट पे हर हफ़्ते एक मैसेज भेजो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *BACKUP|backup, customer list banane ka tareeka free *DM|dee_em mein.",
+          "voice": "कमेंट करो बैकअप, कस्टमर लिस्ट बनाने का तरीक़ा फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, *₹10_lakh|das_lakh ki sale, haath mein sirf *₹40,000|chaalis_hazaar, baaki kahan gaya?",
+          "voice": "कल दोपहर, दस लाख की सेल, हाथ में सिर्फ़ चालीस हज़ार, बाक़ी कहाँ गया?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

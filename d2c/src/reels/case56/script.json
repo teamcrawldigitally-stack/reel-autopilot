@@ -1,0 +1,82 @@
+{
+  "id": "case56-return",
+  "tag": "CASE #56",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword RETURN. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "*No_return likha tha. Isliye log *khareed hi nahi rahe the.",
+          "voice": "नो रिटर्न लिखा था। इसलिए लोग ख़रीद ही नहीं रहे थे।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ko dar tha, return se *nuksaan hoga. Website pe bada likha, *no_return, no_exchange.",
+          "voice": "रोहित को डर था, रिटर्न से नुक़सान होगा। वेबसाइट पे बड़ा लिखा, नो रिटर्न, नो एक्सचेंज।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Log *cart tak aate, policy padhte, aur *chale_jaate. Naye brand pe *bharosa nahi tha.",
+          "voice": "लोग कार्ट तक आते, पॉलिसी पढ़ते, और चले जाते। नए ब्रांड पे भरोसा नहीं था।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Usne likha, *7|saat din mein *size ya *damage pe free exchange. Maan lo orders *100|sau se *130|ek_sau_tees. Exchange aaye sirf *5|paanch.",
+          "voice": "उसने लिखा, सात दिन में साइज़ या डैमेज पे फ़्री एक्सचेंज। मान लो ऑर्डर्स सौ से एक सौ तीस। एक्सचेंज आए सिर्फ़ पाँच।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Pura return nahi, *exchange ka option do. Policy *product_page pe saaf likho. Aur *unboxing_video maango, taaki galat claim na aaye.",
+          "voice": "इलाज। पूरा रिटर्न नहीं, एक्सचेंज का ऑप्शन दो। पॉलिसी प्रोडक्ट पेज पे साफ़ लिखो। और अनबॉक्सिंग वीडियो माँगो, ताकि ग़लत क्लेम ना आए।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *RETURN|return, simple *exchange_policy free *DM|dee_em mein.",
+          "voice": "कमेंट करो रिटर्न, सिंपल एक्सचेंज पॉलिसी फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, agla case.",
+          "voice": "कल दोपहर, अगला केस।"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

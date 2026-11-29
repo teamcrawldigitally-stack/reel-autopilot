@@ -27,7 +27,7 @@ export const Squashed: React.FC<{ w?: number }> = ({ w = 280 }) => (
 /** Checklist row with ✓ / ✗. */
 const Row: React.FC<{ ok: boolean; text: string; at: number }> = ({ ok, text, at }) => (
   <Pop at={at}>
-    <Panel style={{ padding: "16px 24px 10px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, width: 560 }}>
+    <Panel style={{ padding: "16px 24px 10px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 20, minWidth: 560 }}>
       <div style={big(44)}>{text}</div>
       <Verdict ok={ok} text={ok ? "HAAN" : "NAHI"} size={28} />
     </Panel>
@@ -45,7 +45,7 @@ export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
         <HookTitle
           top={300}
           lines={[
-            { text: "Apna hi product order kiya,", at: -8, kind: "plain", size: 70, rot: -1 },
+            { text: "Apna hi product order kiya,", at: -8, kind: "plain", size: 64, rot: -1 },
             { text: "4 din baad samjha", at: -6, kind: "violet", size: 84, rot: 2 },
           ]}
         />
@@ -87,7 +87,7 @@ export const S2Order: React.FC<{ dur: number }> = ({ dur }) => {
             CUSTOMER BAN KE · DOOSRA NAAM
           </Chip>
         </div>
-        <div style={{ position: "absolute", left: 80, top: 420, display: "flex", flexDirection: "column", gap: 22, zIndex: 6 }}>
+        <div style={{ position: "absolute", left: 80, top: 420, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 22, zIndex: 6 }}>
           <Row ok text="Website pe order" at={order} />
           <Row ok text="COD" at={cod} />
           <Row ok={false} text="Confirmation message" at={conf} />
@@ -121,7 +121,7 @@ export const S3Parcel: React.FC<{ dur: number }> = ({ dur }) => {
         <Pop at={pichka} style={{ position: "absolute", left: 620, top: 860, zIndex: 7 }}>
           <Squashed w={300} />
         </Pop>
-        <div style={{ position: "absolute", left: 70, top: 410, display: "flex", flexDirection: "column", gap: 20, zIndex: 8 }}>
+        <div style={{ position: "absolute", left: 70, top: 410, display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 20, zIndex: 8 }}>
           <Row ok={false} text="Dabba theek" at={pichka} />
           <Row ok={false} text="Thank you note" at={note} />
           <Row ok={false} text="Use karne ka tareeka" at={use} />

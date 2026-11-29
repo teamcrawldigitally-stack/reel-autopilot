@@ -1,0 +1,82 @@
+{
+  "id": "case54-badlo",
+  "tag": "CASE #54",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword BADLO. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Product *wahi, sirf *naam badla. Sale *3|teen guna.",
+          "voice": "प्रोडक्ट वही, सिर्फ़ नाम बदला। सेल तीन गुना।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ke serum ka naam tha *RX-15|aar_eks_pandrah. Log samajh hi nahi paate the, ye *karta kya hai.",
+          "voice": "रोहित के सीरम का नाम था आर एक्स पंद्रह। लोग समझ ही नहीं पाते थे, ये करता क्या है।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Naya naam rakha, *Dark_Spot_Serum|daark_spot_serum. Aur photo pe seedha likha, *kiske liye hai, *kaise lagana hai.",
+          "voice": "नया नाम रखा, डार्क स्पॉट सीरम। और फ़ोटो पे सीधा लिखा, किसके लिए है, कैसे लगाना है।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Maan lo pehle *100|sau mein se *1|ek khareedta tha. Ab *100|sau mein se *3|teen. Product wahi, bas *samajh aa gaya.",
+          "voice": "मान लो पहले सौ में से एक ख़रीदता था। अब सौ में से तीन। प्रोडक्ट वही, बस समझ आ गया।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Naam mein *kaam batao, code nahi. Photo pe *ek_line, kiske liye hai. Aur customer ke *shabdon mein likho, *reviews se uthao.",
+          "voice": "इलाज। नाम में काम बताओ, कोड नहीं। फ़ोटो पे एक लाइन, किसके लिए है। और कस्टमर के शब्दों में लिखो, रिव्यूज़ से उठाओ।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *BADLO|badlo, naam aur photo line ka *checklist free *DM|dee_em mein.",
+          "voice": "कमेंट करो बदलो, नाम और फ़ोटो लाइन का चेकलिस्ट फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, ek customer ki *shikayat se, agla *best_seller kaise bana?",
+          "voice": "कल दोपहर, एक कस्टमर की शिकायत से, अगला बेस्ट सेलर कैसे बना?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

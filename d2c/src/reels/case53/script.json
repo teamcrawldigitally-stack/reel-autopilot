@@ -1,0 +1,82 @@
+{
+  "id": "case53-hisaab",
+  "tag": "CASE #53",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword HISAAB. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "*₹10_lakh|Das_lakh ki sale ki. Haath mein aaye sirf *₹40,000|chaalis_hazaar. *Baaki kahan gaya?",
+          "voice": "दस लाख की सेल की। हाथ में आए सिर्फ़ चालीस हज़ार। बाक़ी कहाँ गया?"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit khush tha, mahine ki sale *₹10_lakh|das_lakh. Phir *CA|see_ae ne hisaab dikhaya.",
+          "voice": "रोहित ख़ुश था, महीने की सेल दस लाख। फिर सी ए ने हिसाब दिखाया।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Maal *₹3.5_lakh|saadhe_teen_lakh. Ads *₹3_lakh|teen_lakh. Shipping aur *RTO|aar_tee_o *₹2_lakh|do_lakh.",
+          "voice": "माल साढ़े तीन लाख। ऐड्स तीन लाख। शिपिंग और आर टी ओ दो लाख।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Packing, fees, salary, *₹1.1_lakh|ek_lakh_das_hazaar. Bacha sirf *₹40,000|chaalis_hazaar. Sale ka *4%|chaar_percent.",
+          "voice": "पैकिंग, फ़ीस, सैलरी, एक लाख दस हज़ार। बचा सिर्फ़ चालीस हज़ार। सेल का चार परसेंट।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Sale nahi, har hafte *profit gino. Sabse bade *3|teen kharchon ka *target rakho. Aur *RTO|aar_tee_o kam karne ke liye, *COD|see_o_dee order pe *confirm_call karo.",
+          "voice": "इलाज। सेल नहीं, हर हफ़्ते प्रॉफ़िट गिनो। सबसे बड़े तीन ख़र्चों का टारगेट रखो। और आर टी ओ कम करने के लिए, सी ओ डी ऑर्डर पे कन्फ़र्म कॉल करो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *HISAAB|hisaab, mahine ki *profit_sheet free *DM|dee_em mein.",
+          "voice": "कमेंट करो हिसाब, महीने की प्रॉफ़िट शीट फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, product wahi, sirf *naam badla, aur sale *3|teen guna kaise?",
+          "voice": "आज शाम, प्रोडक्ट वही, सिर्फ़ नाम बदला, और सेल तीन गुना कैसे?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

@@ -97,6 +97,24 @@ import { totalFrames as case37Frames } from "./reels/case37/timeline";
 import { Case38Reel } from "./reels/case38/Reel";
 import { Case38Cover } from "./reels/case38/Cover";
 import { totalFrames as case38Frames } from "./reels/case38/timeline";
+import { Case56Reel } from "./reels/case56/Reel";
+import { Case56Cover } from "./reels/case56/Cover";
+import { totalFrames as case56Frames } from "./reels/case56/timeline";
+import { Case55Reel } from "./reels/case55/Reel";
+import { Case55Cover } from "./reels/case55/Cover";
+import { totalFrames as case55Frames } from "./reels/case55/timeline";
+import { Case54Reel } from "./reels/case54/Reel";
+import { Case54Cover } from "./reels/case54/Cover";
+import { totalFrames as case54Frames } from "./reels/case54/timeline";
+import { Case53Reel } from "./reels/case53/Reel";
+import { Case53Cover } from "./reels/case53/Cover";
+import { totalFrames as case53Frames } from "./reels/case53/timeline";
+import { Case52Reel } from "./reels/case52/Reel";
+import { Case52Cover } from "./reels/case52/Cover";
+import { totalFrames as case52Frames } from "./reels/case52/timeline";
+import { Case51Reel } from "./reels/case51/Reel";
+import { Case51Cover } from "./reels/case51/Cover";
+import { totalFrames as case51Frames } from "./reels/case51/timeline";
 import { Case50Reel } from "./reels/case50/Reel";
 import { Case50Cover } from "./reels/case50/Cover";
 import { totalFrames as case50Frames } from "./reels/case50/timeline";
@@ -251,6 +269,18 @@ export const Root: React.FC = () => (
     <Composition id="Case49Cover" component={Case49Cover} durationInFrames={1} {...V} />
     <Composition id="Case50" component={Case50Reel} durationInFrames={case50Frames} {...V} />
     <Composition id="Case50Cover" component={Case50Cover} durationInFrames={1} {...V} />
+    <Composition id="Case51" component={Case51Reel} durationInFrames={case51Frames} {...V} />
+    <Composition id="Case51Cover" component={Case51Cover} durationInFrames={1} {...V} />
+    <Composition id="Case52" component={Case52Reel} durationInFrames={case52Frames} {...V} />
+    <Composition id="Case52Cover" component={Case52Cover} durationInFrames={1} {...V} />
+    <Composition id="Case53" component={Case53Reel} durationInFrames={case53Frames} {...V} />
+    <Composition id="Case53Cover" component={Case53Cover} durationInFrames={1} {...V} />
+    <Composition id="Case54" component={Case54Reel} durationInFrames={case54Frames} {...V} />
+    <Composition id="Case54Cover" component={Case54Cover} durationInFrames={1} {...V} />
+    <Composition id="Case55" component={Case55Reel} durationInFrames={case55Frames} {...V} />
+    <Composition id="Case55Cover" component={Case55Cover} durationInFrames={1} {...V} />
+    <Composition id="Case56" component={Case56Reel} durationInFrames={case56Frames} {...V} />
+    <Composition id="Case56Cover" component={Case56Cover} durationInFrames={1} {...V} />
     <Composition id="Case34" component={Case34Reel} durationInFrames={case34Frames} {...V} />
     <Composition id="Case34Cover" component={Case34Cover} durationInFrames={1} {...V} />
     <Composition id="Case35" component={Case35Reel} durationInFrames={case35Frames} {...V} />

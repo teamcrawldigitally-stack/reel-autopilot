@@ -1,0 +1,82 @@
+{
+  "id": "case51-refer",
+  "tag": "CASE #51",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword REFER. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Ek customer ne *10|das naye customer laaye. Ad ka kharcha *₹0|zero.",
+          "voice": "एक कस्टमर ने दस नए कस्टमर लाए। ऐड का ख़र्चा ज़ीरो।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Priya ko Rohit ka serum pasand aaya. Parcel mein ek *card tha, dost ko bhejo, dost ko *₹100|sau off, aapko bhi *₹100|sau off.",
+          "voice": "प्रिया को रोहित का सीरम पसंद आया। पार्सल में एक कार्ड था, दोस्त को भेजो, दोस्त को सौ ऑफ़, आपको भी सौ ऑफ़।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Priya ne *college_group mein bheja. *10|Das dosto ne order kiya.",
+          "voice": "प्रिया ने कॉलेज ग्रुप में भेजा। दस दोस्तों ने ऑर्डर किया।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Maan lo ad se ek naya customer *₹300|teen_sau ka padta hai. Refer se *₹200|do_sau, aur dost ki baat pe *bharosa zyada.",
+          "voice": "मान लो ऐड से एक नया कस्टमर तीन सौ का पड़ता है। रेफ़र से दो सौ, और दोस्त की बात पे भरोसा ज़्यादा।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Har parcel mein *refer_card daalo, ek simple code. *Dono ko fayda do, bhejne wale ko bhi. Aur *7|saat din baad *WhatsApp|whatsapp pe yaad dilao, jab product pasand aa chuka ho.",
+          "voice": "इलाज। हर पार्सल में रेफ़र कार्ड डालो, एक सिंपल कोड। दोनों को फ़ायदा दो, भेजने वाले को भी। और सात दिन बाद व्हाट्सऐप पे याद दिलाओ, जब प्रोडक्ट पसंद आ चुका हो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *REFER|refer, refer card aur message free *DM|dee_em mein.",
+          "voice": "कमेंट करो रेफ़र, रेफ़र कार्ड और मैसेज फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, ek subah *Instagram|instagram band, aur *₹3_lakh|teen_lakh ki sale zero?",
+          "voice": "आज शाम, एक सुबह इंस्टाग्राम बंद, और तीन लाख की सेल ज़ीरो?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

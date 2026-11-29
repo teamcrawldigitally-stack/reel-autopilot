@@ -1,0 +1,82 @@
+{
+  "id": "case55-shikayat",
+  "tag": "CASE #55",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword SHIKAYAT. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Ek customer ki *shikayat padhi. Usi se agla *best_seller ban gaya.",
+          "voice": "एक कस्टमर की शिकायत पढ़ी। उसी से अगला बेस्ट सेलर बन गया।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Priya ne likha, serum achha hai, par *bottle bahut badi, *bag mein nahi jaati.",
+          "voice": "प्रिया ने लिखा, सीरम अच्छा है, पर बॉटल बहुत बड़ी, बैग में नहीं जाती।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Rohit ne baaki reviews padhe. *30|Tees logon ne yahi likha tha. *Chhota_pack chahiye.",
+          "voice": "रोहित ने बाक़ी रिव्यूज़ पढ़े। तीस लोगों ने यही लिखा था। छोटा पैक चाहिए।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Usne *15ml|pandrah_em_el ka *travel_pack banaya, *₹299|do_sau_ninyaanve ka. Pehle mahine *sabse_zyada bika.",
+          "voice": "उसने पंद्रह एम एल का ट्रैवल पैक बनाया, दो सौ निन्यानवे का। पहले महीने सबसे ज़्यादा बिका।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Reviews aur *DM|dee_em ki shikayatein *ek_sheet mein likho. Jo baat *baar_baar aaye, wahi agla product. Aur pehle *chhota_batch banao, test karo.",
+          "voice": "इलाज। रिव्यूज़ और डी एम की शिकायतें एक शीट में लिखो। जो बात बार बार आए, वही अगला प्रोडक्ट। और पहले छोटा बैच बनाओ, टेस्ट करो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *SHIKAYAT|shikaayat, review se product idea nikaalne ki *sheet free *DM|dee_em mein.",
+          "voice": "कमेंट करो शिकायत, रिव्यू से प्रोडक्ट आइडिया निकालने की शीट फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, *no_return likha tha, isliye log *khareed hi nahi rahe the?",
+          "voice": "आज शाम, नो रिटर्न लिखा था, इसलिए लोग ख़रीद ही नहीं रहे थे?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}
