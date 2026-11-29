@@ -1,0 +1,82 @@
+{
+  "id": "case43-supplier",
+  "tag": "CASE #43",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword SUPPLIER. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Supplier se bas *ek_sawaal poocha, aur saal ke *₹2,40,000|do_lakh_chaalis_hazaar bach gaye.",
+          "voice": "सप्लायर से बस एक सवाल पूछा, और साल के दो लाख चालीस हज़ार बच गए।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit har mahine *1,000|hazaar bottle banwata tha. *₹120|ek_sau_bees ki ek. Saal bhar *wahi_rate.",
+          "voice": "रोहित हर महीने हज़ार बोतल बनवाता था। एक सौ बीस की एक। साल भर वही रेट।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Ek din poocha, *3|teen mahine ka order *pakka karun, toh *rate kya hoga?",
+          "voice": "एक दिन पूछा, तीन महीने का ऑर्डर पक्का करूँ, तो रेट क्या होगा?"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Jawab, *₹100|sau. Har piece pe *₹20|bees kam. *12,000|Baarah_hazaar piece pe, *₹2,40,000|do_lakh_chaalis_hazaar.",
+          "voice": "जवाब, सौ। हर पीस पे बीस कम। बारह हज़ार पीस पे, दो लाख चालीस हज़ार।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Supplier ko *poore_saal ka order batao, maal *har_mahine lo. *2|Do aur suppliers se rate lo. Aur *jaldi_payment pe discount poocho.",
+          "voice": "इलाज। सप्लायर को पूरे साल का ऑर्डर बताओ, माल हर महीने लो। दो और सप्लायर्स से रेट लो। और जल्दी पेमेंट पे डिस्काउंट पूछो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *SUPPLIER|supplier, poochne ke *10|das sawaal free *DM|dee_em mein.",
+          "voice": "कमेंट करो सप्लायर, पूछने के दस सवाल फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, *naya_product, purane customers ko *pehle kyun?",
+          "voice": "आज शाम, नया प्रोडक्ट, पुराने कस्टमर्स को पहले क्यों?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

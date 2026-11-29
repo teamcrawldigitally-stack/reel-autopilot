@@ -1,0 +1,82 @@
+{
+  "id": "case45-saal",
+  "tag": "CASE #45",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword SAAL. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Diwali pe *₹5_lakh|paanch_lakh ki sale. *Raksha_Bandhan pe *₹0|zero? Saal mein *8|aath bade mauke hain.",
+          "voice": "दिवाली पे पाँच लाख की सेल। रक्षाबंधन पे ज़ीरो? साल में आठ बड़े मौके हैं।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ne *Diwali ki taiyaari *ek_mahina pehle ki. *Baaki_saal, bas roz ka kaam.",
+          "voice": "रोहित ने दिवाली की तैयारी एक महीना पहले की। बाक़ी साल, बस रोज़ का काम।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "*Holi aayi, *Raksha_Bandhan aaya, *shaadi season aaya. Na offer, *na_stock.",
+          "voice": "होली आई, रक्षाबंधन आया, शादी सीज़न आया। ना ऑफ़र, ना स्टॉक।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Har *2|do mahine mein *koi_na_koi mauka hai. Bas *calendar mein likha nahi tha.",
+          "voice": "हर दो महीने में कोई ना कोई मौक़ा है। बस कैलेंडर में लिखा नहीं था।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Abhi *2027|do_hazaar_sattaais ka calendar banao, *8|aath mauke likho. Har mauke se *45|paintaalees din pehle *stock aur offer pakka karo. Aur *15|pandrah din pehle se *posts shuru.",
+          "voice": "इलाज। अभी दो हज़ार सत्ताईस का कैलेंडर बनाओ, आठ मौके लिखो। हर मौके से पैंतालीस दिन पहले स्टॉक और ऑफ़र पक्का करो। और पंद्रह दिन पहले से पोस्ट्स शुरू।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *SAAL|saal, *2027|do_hazaar_sattaais ka *sale_calendar free *DM|dee_em mein.",
+          "voice": "कमेंट करो साल, दो हज़ार सत्ताईस का सेल कैलेंडर फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, factory *5,000|paanch_hazaar piece maange, aapko chahiye *500|paanch_sau, toh kya karein?",
+          "voice": "आज शाम, फ़ैक्टरी पाँच हज़ार पीस माँगे, आपको चाहिए पाँच सौ, तो क्या करें?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

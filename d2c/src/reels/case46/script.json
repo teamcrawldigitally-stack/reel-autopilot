@@ -1,0 +1,82 @@
+{
+  "id": "case46-moq",
+  "tag": "CASE #46",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword MOQ. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Factory boli, *5,000|paanch_hazaar piece banao. Aapko chahiye *sirf_500|sirf_paanch_sau. *Ab_kya?",
+          "voice": "फ़ैक्टरी बोली, पाँच हज़ार पीस बनाओ। आपको चाहिए सिर्फ़ पाँच सौ। अब क्या?"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ka naya product. Minimum *5,000|paanch_hazaar piece, *₹100|sau ka ek. Matlab *₹5_lakh|paanch_lakh ek saath.",
+          "voice": "रोहित का नया प्रोडक्ट। मिनिमम पाँच हज़ार पीस, सौ का एक। मतलब पाँच लाख एक साथ।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Usne *haan bol diya. *6|Chhe mahine baad bhi *3,000|teen_hazaar piece *godown mein.",
+          "voice": "उसने हाँ बोल दिया। छह महीने बाद भी तीन हज़ार पीस गोडाउन में।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Doosra tareeka, *500|paanch_sau piece, *₹130|ek_sau_tees ka ek. Thoda *mehenga, par laga sirf *₹65,000|painsath_hazaar. Aur pata chal gaya, *bikta hai ya nahi.",
+          "voice": "दूसरा तरीक़ा, पाँच सौ पीस, एक सौ तीस का एक। थोड़ा महंगा, पर लगा सिर्फ़ पैंसठ हज़ार। और पता चल गया, बिकता है या नहीं।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Pehle *chhota_trial order, thode zyada rate pe. *Plain_packing aur *sticker label se shuru karo. Aur bikne ke baad *bada_order, achhe rate pe.",
+          "voice": "इलाज। पहले छोटा ट्रायल ऑर्डर, थोड़े ज़्यादा रेट पे। प्लेन पैकिंग और स्टिकर लेबल से शुरू करो। और बिकने के बाद बड़ा ऑर्डर, अच्छे रेट पे।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *MOQ|em_o_kyu, factory se baat karne ki *script free *DM|dee_em mein.",
+          "voice": "कमेंट करो एम ओ क्यू, फ़ैक्टरी से बात करने की स्क्रिप्ट फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, *godown mein pada stock, *paisa kaise banega?",
+          "voice": "कल दोपहर, गोडाउन में पड़ा स्टॉक, पैसा कैसे बनेगा?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

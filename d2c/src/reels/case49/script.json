@@ -1,0 +1,82 @@
+{
+  "id": "case49-star",
+  "tag": "CASE #49",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword STAR. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Ek customer ne *1_star|ek_star diya. Aur usi se *20|bees naye order aaye.",
+          "voice": "एक कस्टमर ने एक स्टार दिया। और उसी से बीस नए ऑर्डर आए।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Priya ka parcel *toota pahuncha. Usne review likha, *1_star|ek_star, packing bekaar.",
+          "voice": "प्रिया का पार्सल टूटा पहुँचा। उसने रिव्यू लिखा, एक स्टार, पैकिंग बेकार।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Rohit ne *24|chaubees ghante mein *public jawab diya. Sorry bola, *naya product bheja, aur *packing badli.",
+          "voice": "रोहित ने चौबीस घंटे में पब्लिक जवाब दिया। सॉरी बोला, नया प्रोडक्ट भेजा, और पैकिंग बदली।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Priya ne review badla, *5_star|paanch_star. Rohit ne ye poori *kahani post ki. Maan lo usse *20|bees naye order aaye.",
+          "voice": "प्रिया ने रिव्यू बदला, पाँच स्टार। रोहित ने ये पूरी कहानी पोस्ट की। मान लो उससे बीस नए ऑर्डर आए।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Bura review *chhupao mat, *24|chaubees ghante mein public jawab do. Galti *maan ke theek karo. Aur theek hone ki *kahani post karo, log isi pe bharosa karte hain.",
+          "voice": "इलाज। बुरा रिव्यू छुपाओ मत, चौबीस घंटे में पब्लिक जवाब दो। ग़लती मान के ठीक करो। और ठीक होने की कहानी पोस्ट करो, लोग इसी पे भरोसा करते हैं।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *STAR|star, bure review ke jawab ke *5|paanch template free *DM|dee_em mein.",
+          "voice": "कमेंट करो स्टार, बुरे रिव्यू के जवाब के पाँच टेम्पलेट फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, Rohit ne *apna_hi product order kiya, aur kya pata chala?",
+          "voice": "आज शाम, रोहित ने अपना ही प्रोडक्ट ऑर्डर किया, और क्या पता चला?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

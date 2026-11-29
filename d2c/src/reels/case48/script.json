@@ -1,0 +1,82 @@
+{
+  "id": "case48-double",
+  "tag": "CASE #48",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword DOUBLE. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "*Orders double ho gaye. *Profit aadha ho gaya. *Kaise?",
+          "voice": "ऑर्डर्स डबल हो गए। प्रॉफ़िट आधा हो गया। कैसे?"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ne sale lagayi, *30%|tees_percent off. Orders *100|sau se *200|do_sau. Team ne party ki.",
+          "voice": "रोहित ने सेल लगाई, तीस परसेंट ऑफ़। ऑर्डर्स सौ से दो सौ। टीम ने पार्टी की।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Maan lo product *₹1,000|ek_hazaar ka, saara kharcha *₹600|chhe_sau. Pehle har order pe *₹400|chaar_sau bachte the. *100|Sau orders, *₹40,000|chaalis_hazaar.",
+          "voice": "मान लो प्रोडक्ट एक हज़ार का, सारा खर्चा छह सौ। पहले हर ऑर्डर पे चार सौ बचते थे। सौ ऑर्डर्स, चालीस हज़ार।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Sale mein price *₹700|saat_sau. Bache sirf *₹100|sau. *200|Do_sau orders, *₹20,000|bees_hazaar. Kaam *double, profit *aadha.",
+          "voice": "सेल में प्राइस सात सौ। बचे सिर्फ़ सौ। दो सौ ऑर्डर्स, बीस हज़ार। काम डबल, प्रॉफ़िट आधा।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Discount se pehle *profit_per_order gino. Discount utna do ki kuch bache, jaise *15%|pandrah_percent off pe *₹250|dhaai_sau. Aur seedhe discount ki jagah *combo ya *free_gift do.",
+          "voice": "इलाज। डिस्काउंट से पहले प्रॉफ़िट पर ऑर्डर गिनो। डिस्काउंट उतना दो कि कुछ बचे, जैसे पंद्रह परसेंट ऑफ़ पे ढाई सौ। और सीधे डिस्काउंट की जगह कॉम्बो या फ़्री गिफ़्ट दो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *DOUBLE|double, discount *calculator free *DM|dee_em mein.",
+          "voice": "कमेंट करो डबल, डिस्काउंट कैलकुलेटर फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, ek customer ne *1_star|ek_star diya, usi se *20|bees naye order kaise?",
+          "voice": "कल दोपहर, एक कस्टमर ने एक स्टार दिया, उसी से बीस नए ऑर्डर कैसे?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

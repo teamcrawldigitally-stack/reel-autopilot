@@ -1,0 +1,82 @@
+{
+  "id": "case47-stock",
+  "tag": "CASE #47",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword STOCK. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "*₹2_lakh|do_lakh ka maal *godown mein pada hai. *Saal_khatam hone se pehle nikaalo.",
+          "voice": "दो लाख का माल गोडाउन में पड़ा है। साल ख़त्म होने से पहले निकालो।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ke paas ek colour ke *2,000|do_hazaar piece pade the. *₹100|sau ka ek. *Koi nahi le raha.",
+          "voice": "रोहित के पास एक कलर के दो हज़ार पीस पड़े थे। सौ का एक। कोई नहीं ले रहा।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Har mahine *jagah gheren, aur *paisa phansa rahe.",
+          "voice": "हर महीने जगह घेरें, और पैसा फँसा रहे।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Usne *best_seller ke saath *combo banaya. Aur *₹999|nau_sau_ninyaanve ke order pe *free_gift. *2|Do mahine mein maal nikal gaya.",
+          "voice": "उसने बेस्ट सेलर के साथ कॉम्बो बनाया। और नौ सौ निन्यानवे के ऑर्डर पे फ़्री गिफ़्ट। दो महीने में माल निकल गया।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Best_seller ke saath *combo banao. Tay amount ke upar *free_gift do. Aur jo bache, *reseller ko cost pe do, *paisa wapas lao.",
+          "voice": "इलाज। बेस्ट सेलर के साथ कॉम्बो बनाओ। तय अमाउंट के ऊपर फ़्री गिफ़्ट दो। और जो बचे, रीसेलर को कॉस्ट पे दो, पैसा वापस लाओ।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *STOCK|stock, stock nikaalne ke *5|paanch tareeke free *DM|dee_em mein.",
+          "voice": "कमेंट करो स्टॉक, स्टॉक निकालने के पाँच तरीक़े फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, orders *double, profit *aadha. *Kaise?",
+          "voice": "आज शाम, ऑर्डर डबल, प्रॉफ़िट आधा, कैसे?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

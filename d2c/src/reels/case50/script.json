@@ -1,0 +1,82 @@
+{
+  "id": "case50-khud",
+  "tag": "CASE #50",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword KHUD. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Rohit ne *apna_hi product order kiya. *4|Chaar din baad samjha, customer *wapas kyun nahi aate.",
+          "voice": "रोहित ने अपना ही प्रोडक्ट ऑर्डर किया। चार दिन बाद समझा, कस्टमर वापस क्यों नहीं आते।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Doosre naam se website pe order kiya, *COD|see_o_dee. *Confirmation message hi nahi aaya.",
+          "voice": "दूसरे नाम से वेबसाइट पे ऑर्डर किया, सी ओ डी। कन्फ़र्मेशन मैसेज ही नहीं आया।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Parcel *4|chaar din mein aaya. Dabba *pichka hua, andar na *note, na *use karne ka tareeka.",
+          "voice": "पार्सल चार दिन में आया। डब्बा पिचका हुआ, अंदर ना नोट, ना यूज़ करने का तरीक़ा।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Product achha tha. Par *pehla_experience bura. Isliye log *doosra_order nahi karte the.",
+          "voice": "प्रोडक्ट अच्छा था। पर पहला एक्सपीरियंस बुरा। इसलिए लोग दूसरा ऑर्डर नहीं करते थे।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Har mahine *khud order karo, customer ban ke. Order hote hi *WhatsApp|whatsapp pe confirmation bhejo. Aur dabbe mein *thank_you card aur *use karne ka tareeka daalo.",
+          "voice": "इलाज। हर महीने ख़ुद ऑर्डर करो, कस्टमर बन के। ऑर्डर होते ही व्हाट्सऐप पे कन्फ़र्मेशन भेजो। और डब्बे में थैंक यू कार्ड और यूज़ करने का तरीक़ा डालो।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *KHUD|khud, apna order check karne ki *10|das point list free *DM|dee_em mein.",
+          "voice": "कमेंट करो ख़ुद, अपना ऑर्डर चेक करने की दस पॉइंट लिस्ट फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, ek customer *10|das naye customer kaise laaya, *ad_ke_bina?",
+          "voice": "कल दोपहर, एक कस्टमर दस नए कस्टमर कैसे लाया, ऐड के बिना?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

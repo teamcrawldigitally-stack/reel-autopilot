@@ -304,3 +304,137 @@ export const Stopwatch: React.FC<{ p: number; s?: number; label?: string; color?
     </svg>
   );
 };
+
+/* ===== added 29 Nov 2026 for CASE #39–#47 ===== */
+
+/** "MAAN LO · EXAMPLE" chip, centred under the top bar. */
+export const MaanLo: React.FC<{ at?: number; top?: number }> = ({ at = 0, top = 292 }) => (
+  <div style={{ position: "absolute", left: 0, right: 0, top, display: "flex", justifyContent: "center", zIndex: 9 }}>
+    <Pop at={at} dist={20}>
+      <Chip size={28} bg={C.violet} color={C.white} border={LINE}>
+        MAAN LO · EXAMPLE
+      </Chip>
+    </Pop>
+  </div>
+);
+
+/** Swing price tag with a hole and string. */
+export const PriceTag: React.FC<{ price: React.ReactNode; w?: number; color?: string; ink?: string; rot?: number; sub?: React.ReactNode }> = ({ price, w = 360, color = "#FFE08A", ink = LINE, rot = -6, sub }) => {
+  const f = useCurrentFrame();
+  const sway = Math.sin(f / 18) * 2;
+  return (
+    <div style={{ position: "relative", width: w, transform: `rotate(${rot + sway}deg)`, transformOrigin: "50% 0" }}>
+      <div style={{ position: "absolute", left: w / 2 - 3, top: -70, width: 6, height: 80, background: LINE, borderRadius: 3 }} />
+      <div style={{ position: "relative", background: color, border: `7px solid ${LINE}`, borderRadius: `${w * 0.08}px ${w * 0.08}px ${w * 0.12}px ${w * 0.12}px`, boxShadow: `8px 8px 0 ${LINE}`, padding: `${w * 0.16}px ${w * 0.06}px ${w * 0.07}px`, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, clipPath: "none" }}>
+        <div style={{ position: "absolute", left: w / 2 - w * 0.05, top: w * 0.04, width: w * 0.1, height: w * 0.1, borderRadius: "50%", background: C.paper, border: `5px solid ${LINE}`, boxSizing: "border-box" }} />
+        <div style={big(w * 0.27, ink)}>{price}</div>
+        {sub && <div style={{ ...body(w * 0.075, LINE), opacity: 0.8 }}>{sub}</div>}
+      </div>
+    </div>
+  );
+};
+
+/** Calculation card: rows appear at their cue; optional total row with a rule above it. */
+export type MathRow = { at: number; label: React.ReactNode; value: React.ReactNode; color?: string };
+export const MathCard: React.FC<{ title?: React.ReactNode; rows: MathRow[]; total?: MathRow; w?: number; size?: number; style?: React.CSSProperties; bg?: string }> = ({ title, rows, total, w = 860, size = 50, style, bg }) => {
+  const f = useCurrentFrame();
+  const row = (r: MathRow, i: number, isTotal = false) => {
+    const p = ramp(f, r.at - 6, r.at + 4);
+    return (
+      <div key={i} style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 20, opacity: p, transform: `translateX(${(1 - p) * 50}px)`, borderTop: isTotal ? `5px solid ${LINE}` : undefined, paddingTop: isTotal ? 18 : 0, marginTop: isTotal ? 6 : 0 }}>
+        <div style={{ ...big(isTotal ? size * 0.9 : size * 0.8), whiteSpace: "nowrap" }}>{r.label}</div>
+        <div style={big(isTotal ? size * 1.5 : size, r.color ?? LINE)}>{r.value}</div>
+      </div>
+    );
+  };
+  return (
+    <Panel bg={bg} style={{ width: w, padding: "30px 40px 34px", display: "flex", flexDirection: "column", gap: 22, ...style }}>
+      {title && <div style={{ ...body(30, C.muted), letterSpacing: "0.06em" }}>{title}</div>}
+      {rows.map((r, i) => row(r, i))}
+      {total && row(total, 99, true)}
+    </Panel>
+  );
+};
+
+/** Thought / speech cloud with a small tail at the bottom-left (or right). */
+export const Think: React.FC<{ children: React.ReactNode; w?: number; right?: boolean; style?: React.CSSProperties; bg?: string }> = ({ children, w = 480, right, style, bg = C.white }) => (
+  <div style={{ position: "relative", width: w, ...style }}>
+    <Panel bg={bg} style={{ borderRadius: 60, padding: "26px 34px 18px", display: "flex", justifyContent: "center", textAlign: "center" }}>{children}</Panel>
+    <div style={{ position: "absolute", [right ? "right" : "left"]: 70, bottom: -38, width: 34, height: 34, borderRadius: "50%", background: bg, border: `5px solid ${LINE}` }} />
+    <div style={{ position: "absolute", [right ? "right" : "left"]: 46, bottom: -66, width: 20, height: 20, borderRadius: "50%", background: bg, border: `4px solid ${LINE}` }} />
+  </div>
+);
+
+/** Carton box (godown stock) with a label. */
+export const Carton: React.FC<{ w?: number; label?: string; color?: string; dim?: boolean }> = ({ w = 170, label, color = "#D8B98A", dim }) => (
+  <div style={{ position: "relative", width: w, height: w * 0.82, background: color, border: `6px solid ${LINE}`, borderRadius: 12, boxSizing: "border-box", opacity: dim ? 0.55 : 1 }}>
+    <div style={{ position: "absolute", left: "50%", top: 0, bottom: 0, width: w * 0.16, marginLeft: -w * 0.08, background: "rgba(255,255,255,0.35)", borderLeft: `4px solid ${LINE}`, borderRight: `4px solid ${LINE}` }} />
+    {label && (
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: w * 0.1, display: "flex", justifyContent: "center" }}>
+        <div style={{ background: C.white, border: `4px solid ${LINE}`, borderRadius: 8, padding: "4px 10px 0", ...big(w * 0.16) }}>{label}</div>
+      </div>
+    )}
+  </div>
+);
+
+/** Chat bubble inside a ToonPhone, appears at `at`. */
+export const ChatLine: React.FC<{ at: number; me?: boolean; children: React.ReactNode; size?: number; color?: string }> = ({ at, me, children, size = 34, color }) => {
+  const f = useCurrentFrame();
+  const p = ramp(f, at - 4, at + 6);
+  if (f < at - 4) return null;
+  return (
+    <div style={{ display: "flex", justifyContent: me ? "flex-end" : "flex-start", opacity: p, transform: `translateY(${(1 - p) * 20}px) scale(${0.9 + 0.1 * p})`, transformOrigin: me ? "100% 100%" : "0 100%" }}>
+      <div style={{ maxWidth: "82%", background: color ?? (me ? C.violet : C.lavenderSoft), color: me ? C.white : LINE, border: `4px solid ${LINE}`, borderRadius: me ? "22px 22px 6px 22px" : "22px 22px 22px 6px", padding: "12px 18px 8px", fontFamily: theme.fonts.body, fontWeight: 800, fontSize: size, lineHeight: 1.2 }}>{children}</div>
+    </div>
+  );
+};
+
+/** Big arrow (→) drawn as SVG. */
+export const Arrow: React.FC<{ w?: number; color?: string; rot?: number }> = ({ w = 140, color = LINE, rot = 0 }) => (
+  <svg width={w} height={w * 0.6} viewBox="0 0 100 60" style={{ transform: `rotate(${rot}deg)`, overflow: "visible" }}>
+    <path d="M4 30 H74" stroke={color} strokeWidth={12} strokeLinecap="round" />
+    <path d="M60 8 L94 30 L60 52" stroke={color} strokeWidth={12} fill="none" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
+);
+
+/** Small document icon for the DM gift card (coloured header + short label). */
+export const GiftDoc: React.FC<{ text: string; color?: string }> = ({ text, color = C.violet }) => (
+  <svg width={92} height={92} viewBox="0 0 92 92">
+    <rect x={14} y={6} width={64} height={80} rx={10} fill={C.white} stroke={LINE} strokeWidth={5} />
+    <rect x={14} y={6} width={64} height={22} rx={10} fill={color} stroke={LINE} strokeWidth={5} />
+    <text x={46} y={58} textAnchor="middle" fontFamily="Inter" fontWeight={900} fontSize={text.length > 3 ? 18 : 24} fill={LINE}>
+      {text}
+    </text>
+    <rect x={26} y={68} width={40} height={6} rx={3} fill={C.lavender} />
+  </svg>
+);
+
+/** DM screen for ToonPhone: header with avatar + name, then chat lines (use ChatLine). */
+export const ChatScreen: React.FC<{ title: string; children?: React.ReactNode; color?: string; sub?: string }> = ({ title, children, color = C.violet, sub = "Instagram DM" }) => (
+  <div style={{ position: "absolute", inset: 0, background: C.white }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: 150, background: "#F4F0FF", borderBottom: `4px solid ${LINE}`, display: "flex", alignItems: "flex-end", padding: "0 22px 16px", gap: 14, boxSizing: "border-box" }}>
+      <div style={{ width: 56, height: 56, borderRadius: "50%", background: color, border: `4px solid ${LINE}`, flexShrink: 0 }} />
+      <div style={{ display: "flex", flexDirection: "column", gap: 2 }}>
+        <div style={big(30)}>{title}</div>
+        <div style={body(18, C.muted)}>{sub}</div>
+      </div>
+    </div>
+    <div style={{ position: "absolute", left: 18, right: 18, top: 176, display: "flex", flexDirection: "column", gap: 16 }}>{children}</div>
+  </div>
+);
+
+/** Old price tag struck out → arrow → new price tag (p: 0..1 reveal). */
+export const SwapTags: React.FC<{ from: React.ReactNode; to: React.ReactNode; p: number; w?: number; toColor?: string; fromSub?: React.ReactNode; toSub?: React.ReactNode }> = ({ from, to, p, w = 280, toColor = "#FFE08A", fromSub, toSub }) => (
+  <div style={{ display: "flex", alignItems: "center", gap: 20 }}>
+    <div style={{ position: "relative" }}>
+      <PriceTag price={from} w={w} rot={-6} color={C.white} sub={fromSub} />
+      <div style={{ position: "absolute", left: -10, right: -10, top: "58%", height: 12, background: C.red, borderRadius: 6, transform: `rotate(-12deg) scaleX(${p})`, transformOrigin: "0 50%" }} />
+    </div>
+    <div style={{ opacity: p }}>
+      <Arrow w={110} color={LINE} />
+    </div>
+    <div style={{ opacity: p, transform: `scale(${0.7 + 0.3 * p})` }}>
+      <PriceTag price={to} w={w} rot={5} color={toColor} sub={toSub} />
+    </div>
+  </div>
+);

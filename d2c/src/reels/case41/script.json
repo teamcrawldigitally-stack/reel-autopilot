@@ -1,0 +1,82 @@
+{
+  "id": "case41-reply",
+  "tag": "CASE #41",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword REPLY. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Customer ne *DM|dee_em kiya, price? Jawab *3|teen ghante baad gaya. *Order bhi gaya.",
+          "voice": "कस्टमर ने डी एम किया, प्राइस? जवाब तीन घंटे बाद गया। ऑर्डर भी गया।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Priya ko Rohit ka product pasand aaya. Poocha, *COD|see_o_dee hai? *Jawab nahi aaya.",
+          "voice": "प्रिया को रोहित का प्रोडक्ट पसंद आया। पूछा, सी ओ डी है? जवाब नहीं आया।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Usne *doosra_brand dekha. Wahan *2|do minute mein jawab aaya. Order *wahan ho gaya.",
+          "voice": "उसने दूसरा ब्रांड देखा। वहाँ दो मिनट में जवाब आया। ऑर्डर वहाँ हो गया।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Maan lo roz *20|bees DM|dee_em aate hain, *5|paanch late jawab se gaye. *₹500|paanch_sau ka order. Mahine ke *₹75,000|pachattar_hazaar.",
+          "voice": "मान लो रोज़ बीस डी एम आते हैं, पाँच लेट जवाब से गए। पाँच सौ का ऑर्डर। महीने के पचहत्तर हज़ार।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Price, COD|see_o_dee, delivery ke *jawab pehle se likh ke rakho. Din mein *3|teen fix time pe DM|dee_em dekho. Aur raat ke liye *auto_reply, subah *10|das baje jawab milega.",
+          "voice": "इलाज। प्राइस, सी ओ डी, डिलीवरी के जवाब पहले से लिख के रखो। दिन में तीन फ़िक्स टाइम पे डी एम देखो। और रात के लिए ऑटो रिप्लाई, सुबह दस बजे जवाब मिलेगा।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *REPLY|reply, *10|das ready jawab free *DM|dee_em mein.",
+          "voice": "कमेंट करो रिप्लाई, दस रेडी जवाब फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, *₹50,000|pachaas_hazaar ek influencer ko, ya *20|bees chhote creators ko sirf product?",
+          "voice": "आज शाम, पचास हज़ार एक इन्फ़्लुएंसर को, या बीस छोटे क्रिएटर्स को सिर्फ़ प्रोडक्ट?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

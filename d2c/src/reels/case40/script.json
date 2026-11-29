@@ -1,0 +1,82 @@
+{
+  "id": "case40-hike",
+  "tag": "CASE #40",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword HIKE. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "*₹50|pachaas rupaye price badhaya. *10|Das customer kam aaye, phir bhi *profit badh gaya.",
+          "voice": "पचास रुपये प्राइस बढ़ाया। दस कस्टमर कम आए, फिर भी प्रॉफ़िट बढ़ गया।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ka *maal mehenga hua, par woh price badhane se *darta tha. Socha, customer *bhaag jaayenge.",
+          "voice": "रोहित का माल महंगा हुआ, पर वो प्राइस बढ़ाने से डरता था। सोचा, कस्टमर भाग जाएँगे।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Maan lo *₹499|chaar_sau_ninyaanve pe har order pe *₹200|do_sau profit. *100|Sau order, *₹20,000|bees_hazaar.",
+          "voice": "मान लो चार सौ निन्यानवे पे हर ऑर्डर पे दो सौ प्रॉफ़िट। सौ ऑर्डर, बीस हज़ार।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Price *₹549|paanch_sau_unchaas. Order *90|nabbe, par har order pe *₹250|dhaai_sau. Total *₹22,500|saadhe_baais_hazaar.",
+          "voice": "प्राइस पाँच सौ उनचास। ऑर्डर नब्बे, पर हर ऑर्डर पे ढाई सौ। टोटल साढ़े बाईस हज़ार।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Purane customers ko *ek_mahina purani price do. Price ke saath kuch *extra do, jaise *bada_pack. Aur pehle *ek_product pe test karo, sab pe nahi.",
+          "voice": "इलाज। पुराने कस्टमर्स को एक महीना पुरानी प्राइस दो। प्राइस के साथ कुछ एक्स्ट्रा दो, जैसे बड़ा पैक। और पहले एक प्रोडक्ट पे टेस्ट करो, सब पे नहीं।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *HIKE|haik, price badhane ka *message free *DM|dee_em mein.",
+          "voice": "कमेंट करो हाइक, प्राइस बढ़ाने का मैसेज फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, *DM|dee_em ka late jawab, kitne *order kha jaata hai?",
+          "voice": "कल दोपहर, डी एम का लेट जवाब, कितने ऑर्डर खा जाता है?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

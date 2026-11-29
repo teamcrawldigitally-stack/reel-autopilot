@@ -1,0 +1,82 @@
+{
+  "id": "case44-launch",
+  "tag": "CASE #44",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword LAUNCH. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Naya product launch kiya, *₹20,000|bees_hazaar ke ads chalaye. Purane *1,000|hazaar customers ko *bataya_hi_nahi.",
+          "voice": "नया प्रोडक्ट लॉन्च किया, बीस हज़ार के ऐड्स चलाए। पुराने हज़ार कस्टमर्स को बताया ही नहीं।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ka naya *face_wash aaya. Ads se *15|pandrah order aaye.",
+          "voice": "रोहित का नया फ़ेस वॉश आया। ऐड्स से पंद्रह ऑर्डर आए।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Uske paas *1,000|hazaar purane customers the, jo pehle se *bharosa karte hain. Unhe *ek_message bhi nahi gaya.",
+          "voice": "उसके पास हज़ार पुराने कस्टमर्स थे, जो पहले से भरोसा करते हैं। उन्हें एक मैसेज भी नहीं गया।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "Maan lo unme se *5%|paanch_percent ne liya. *50|Pachaas order, ad ka *₹0|zero.",
+          "voice": "मान लो उनमें से पाँच परसेंट ने लिया। पचास ऑर्डर, ऐड का ज़ीरो।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Launch se pehle purane customers ko *WhatsApp|whatsapp pe batao. Unhe *2|do din ka *early_price do. Aur unke *reviews aane ke baad ads chalao.",
+          "voice": "इलाज। लॉन्च से पहले पुराने कस्टमर्स को व्हाट्सऐप पे बताओ। उन्हें दो दिन का अर्ली प्राइस दो। और उनके रिव्यूज़ आने के बाद ऐड्स चलाओ।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *LAUNCH|launch, *7|saat din ka *launch_plan free *DM|dee_em mein.",
+          "voice": "कमेंट करो लॉन्च, सात दिन का लॉन्च प्लान फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, saal ke *8|aath bade sale mauke, aapke *calendar mein hain?",
+          "voice": "कल दोपहर, साल के आठ बड़े सेल मौके, आपके कैलेंडर में हैं?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

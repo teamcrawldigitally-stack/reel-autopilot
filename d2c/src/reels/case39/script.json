@@ -1,0 +1,82 @@
+{
+  "id": "case39-gst",
+  "tag": "CASE #39",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword GST. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "*₹499|chaar_sau_ninyaanve mein becha. Usme *₹76|chhihattar rupaye toh *GST|jee_es_tee ke the.",
+          "voice": "चार सौ निन्यानवे में बेचा। उसमें छिहत्तर रुपये तो जी एस टी के थे।"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Rohit ne price rakha *₹499|chaar_sau_ninyaanve, socha poora paisa uska hai. Maan lo product *18%|athaarah_percent GST|jee_es_tee wala hai.",
+          "voice": "रोहित ने प्राइस रखा चार सौ निन्यानवे, सोचा पूरा पैसा उसका है। मान लो प्रोडक्ट अठारह परसेंट जी एस टी वाला है।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Toh *₹423|chaar_sau_teis Rohit ke, *₹76|chhihattar sarkar ke. Aur uska *profit, ₹499|chaar_sau_ninyaanve pe gina tha.",
+          "voice": "तो चार सौ तेईस रोहित के, छिहत्तर सरकार के। और उसका प्रॉफ़िट, चार सौ निन्यानवे पे गिना था।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "*5%|paanch_percent wala product hai, toh *₹24|chaubees. *18%|athaarah_percent wala, toh *₹76|chhihattar. *Har_order pe.",
+          "voice": "पाँच परसेंट वाला प्रोडक्ट है, तो चौबीस। अठारह परसेंट वाला, तो छिहत्तर। हर ऑर्डर पे।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Pehle apne product ka *GST|jee_es_tee rate pakka karo. *Profit, GST|jee_es_tee nikaal ke gino. Aur maal, packing pe diya GST|jee_es_tee, *input_credit mein lo, apne *CA|see_ae se pooch ke.",
+          "voice": "इलाज। पहले अपने प्रोडक्ट का जी एस टी रेट पक्का करो। प्रॉफ़िट, जी एस टी निकाल के गिनो। और माल, पैकिंग पे दिया जी एस टी, इनपुट क्रेडिट में लो, अपने सी ए से पूछ के।"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *GST|jee_es_tee, apne price ka GST|jee_es_tee *calculator free *DM|dee_em mein.",
+          "voice": "कमेंट करो जी एस टी, अपने प्राइस का जी एस टी कैलकुलेटर फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Aaj shaam, price badhaya, customer kam aaye, phir bhi *profit zyada kaise?",
+          "voice": "आज शाम, प्राइस बढ़ाया, कस्टमर कम आए, फिर भी प्रॉफ़िट ज़्यादा कैसे?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}

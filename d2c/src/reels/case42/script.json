@@ -1,0 +1,82 @@
+{
+  "id": "case42-barter",
+  "tag": "CASE #42",
+  "look": "cartoon",
+  "voice": {
+    "speaker": "aditya_hi_conversational",
+    "model": "bulbul:v4-flash",
+    "pace": 1.15,
+    "lang": "hi-IN",
+    "script": "all Devanagari"
+  },
+  "timing": {
+    "gap": 0.1,
+    "tail": 0.18,
+    "endHold": 0.9
+  },
+  "source": "29 Nov 2026 topic list (picked from what worked on the page: money/product decisions, wide TAM). Keyword BARTER. Example numbers are 'maan lo'.",
+  "scenes": [
+    {
+      "id": "s1",
+      "lines": [
+        {
+          "roman": "Ek influencer ko *₹50,000|pachaas_hazaar? Ya *20|bees chhote creators ko *sirf_product?",
+          "voice": "एक इन्फ़्लुएंसर को पचास हज़ार? या बीस छोटे क्रिएटर्स को सिर्फ़ प्रोडक्ट?"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "lines": [
+        {
+          "roman": "Pichhli baar Rohit ne ek bade influencer ko *₹50,000|pachaas_hazaar diye. *Ek_video aayi, aur baat khatam.",
+          "voice": "पिछली बार रोहित ने एक बड़े इन्फ़्लुएंसर को पचास हज़ार दिए। एक वीडियो आई, और बात ख़त्म।"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "lines": [
+        {
+          "roman": "Is baar *20|bees chhote creators ko product bheja. *₹400|chaar_sau ka product, *20|bees baar. Kharcha *₹8,000|aath_hazaar.",
+          "voice": "इस बार बीस छोटे क्रिएटर्स को प्रोडक्ट भेजा। चार सौ का प्रोडक्ट, बीस बार। ख़र्चा आठ हज़ार।"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "lines": [
+        {
+          "roman": "*20|Bees videos aayi. *Alag chehre, *alag shehar. Aur sabse achhi video, *ad mein chala di.",
+          "voice": "बीस वीडियोज़ आईं। अलग चेहरे, अलग शहर। और सबसे अच्छी वीडियो, ऐड में चला दी।"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "lines": [
+        {
+          "roman": "*Ilaaj. Aise creator chuno jinke *comments asli hon. Product ke saath *chhota_brief bhejo. Aur pehle hi poocho, video *ad mein chala sakte hain?",
+          "voice": "इलाज। ऐसे क्रिएटर चुनो जिनके कमेंट्स असली हों। प्रोडक्ट के साथ छोटा ब्रीफ़ भेजो। और पहले ही पूछो, वीडियो ऐड में चला सकते हैं?"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "lines": [
+        {
+          "roman": "Comment karo *BARTER|baartar, creator ko bhejne wala *message free *DM|dee_em mein.",
+          "voice": "कमेंट करो बार्टर, क्रिएटर को भेजने वाला मैसेज फ़्री डी एम में।"
+        },
+        {
+          "roman": "*Kal dopahar, supplier se kaunsa *ek_sawaal, saal ke *lakhon bachata hai?",
+          "voice": "कल दोपहर, सप्लायर से कौन सा एक सवाल, साल के लाखों बचाता है?"
+        },
+        {
+          "roman": "*Follow karo.",
+          "voice": "फ़ॉलो करो।"
+        }
+      ]
+    }
+  ]
+}
