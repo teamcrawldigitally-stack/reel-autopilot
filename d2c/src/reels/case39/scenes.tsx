@@ -204,9 +204,9 @@ export const S6Cta: React.FC<{ dur: number }> = ({ dur }) => (
     giftTitle="Price ka GST Calculator"
     giftSub="free · price daalo, GST alag dikhega"
     giftIcon={<CalcIcon />}
-    nextAt={cue("s6", "aaj")}
+    nextAt={cue("s6", "kal")}
     nextNum="#40"
-    nextLabel="AAJ SHAAM 7 BAJE · AGLA CASE"
+    nextLabel="KAL DOPAHAR 1 BAJE · AGLA CASE"
     next={
       <>
         <div style={big(52)}>Price badhaya, customer kam,</div>

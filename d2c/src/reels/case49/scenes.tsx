@@ -205,9 +205,9 @@ export const S6Cta: React.FC<{ dur: number }> = ({ dur }) => (
     giftTitle="Bure Review ke Jawab · 5 Template"
     giftSub="free · copy karo, apna naam daalo"
     giftIcon={<GiftDoc text="★" color={C.violet} />}
-    nextAt={cue("s6", "aaj")}
+    nextAt={cue("s6", "kal")}
     nextNum="#50"
-    nextLabel="AAJ SHAAM 7 BAJE · AGLA CASE"
+    nextLabel="KAL DOPAHAR 1 BAJE · AGLA CASE"
     next={
       <>
         <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
