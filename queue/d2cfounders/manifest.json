@@ -5,8 +5,8 @@
   "igUserId": "17841453502276183",
   "expectUsername": "d2cfounders",
   "shareToFeed": true,
-  "perDay": 2,
-  "schedule": "Normal posts 12:57 PM + 6:57 PM IST, trial copies 3:57 PM + 9:57 PM IST (see .github/workflows/post-queue-d2c.yml)",
+  "perDay": 1,
+  "schedule": "1 reel a day (Akshay, 29 Nov 2026): normal post 12:57 PM IST, trial copy 3:57 PM IST. The 6:57 PM runs now only act as a backup if the 12:57 PM post failed (see .github/workflows/post-queue-d2c.yml).",
   "trialCopy": {
     "enabled": true,
     "graduation": "SS_PERFORMANCE",
