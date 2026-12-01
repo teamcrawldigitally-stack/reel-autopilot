@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Ek customer ne *1_star|ek_star diya. Aur usi se *20|bees naye order aaye.",
-          "voice": "एक कस्टमर ने एक स्टार दिया। और उसी से बीस नए ऑर्डर आए।"
+          "roman": "*D2C|dee_too_see brand pe *1_star|ek_star review aaya? Usi se *20|bees naye order aa sakte hain.",
+          "voice": "डी टू सी ब्रांड पे एक स्टार रिव्यू आया? उसी से बीस नए ऑर्डर आ सकते हैं।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Rohit ne *apna_hi product order kiya. *4|Chaar din baad samjha, customer *wapas kyun nahi aate.",
-          "voice": "रोहित ने अपना ही प्रोडक्ट ऑर्डर किया। चार दिन बाद समझा, कस्टमर वापस क्यों नहीं आते।"
+          "roman": "*D2C|dee_too_see founder ho? Aaj *apna_hi product order karo. *4|Chaar din mein samjhoge, customer *wapas kyun nahi aate.",
+          "voice": "डी टू सी फ़ाउंडर हो? आज अपना ही प्रोडक्ट ऑर्डर करो। चार दिन में समझोगे, कस्टमर वापस क्यों नहीं आते।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

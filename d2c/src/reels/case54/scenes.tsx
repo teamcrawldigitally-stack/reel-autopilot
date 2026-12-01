@@ -44,7 +44,7 @@ const Hundred: React.FC<{ lit: number; w?: number }> = ({ lit, w = 330 }) => {
 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
-  const naam = cue("s1", "naam");
+  const naam = cue("s1", "naam", 2);
   const teen = cue("s1", "3");
   return (
     <SceneShell dur={dur} noExit>
@@ -53,6 +53,7 @@ export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
         <HookTitle
           top={300}
           lines={[
+            { text: "Naam samajh aata hai?", at: -10, kind: "plain", size: 54, rot: 0 },
             { text: "Product wahi, naam badla,", at: -8, kind: "plain", size: 66, rot: -1 },
             { text: "sale 3 guna", at: -6, kind: "green", size: 104, rot: 2 },
           ]}

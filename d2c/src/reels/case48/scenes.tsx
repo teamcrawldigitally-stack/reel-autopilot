@@ -38,6 +38,7 @@ export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
         <HookTitle
           top={300}
           lines={[
+            { text: "D2C founders, sale se pehle ruko", at: -10, kind: "plain", size: 54, rot: 0 },
             { text: "Orders double ho gaye,", at: -8, kind: "plain", size: 74, rot: -1 },
             { text: "profit aadha ho gaya", at: -6, kind: "red", size: 84, rot: 2 },
           ]}

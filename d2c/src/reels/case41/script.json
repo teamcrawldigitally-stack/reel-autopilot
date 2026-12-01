@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Customer ne *DM|dee_em kiya, price? Jawab *3|teen ghante baad gaya. *Order bhi gaya.",
-          "voice": "कस्टमर ने डी एम किया, प्राइस? जवाब तीन घंटे बाद गया। ऑर्डर भी गया।"
+          "roman": "Kya aapke *D2C|dee_too_see brand mein bhi DM|dee_em ka jawab *3|teen ghante baad jaata hai? *Order wahin gaya.",
+          "voice": "क्या आपके डी टू सी ब्रांड में भी डी एम का जवाब तीन घंटे बाद जाता है? ऑर्डर वहीं गया।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

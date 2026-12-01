@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Ek subah *Instagram|instagram account *band. *₹3_lakh|Teen_lakh mahine ki sale, *zero.",
-          "voice": "एक सुबह इंस्टाग्राम अकाउंट बंद। तीन लाख महीने की सेल, ज़ीरो।"
+          "roman": "*D2C|dee_too_see founders, saari sale *Instagram|instagram DM|dee_em se aati hai? Ek subah account *band, *₹3_lakh|teen_lakh ki sale *zero.",
+          "voice": "डी टू सी फ़ाउंडर्स, सारी सेल इंस्टाग्राम डी एम से आती है? एक सुबह अकाउंट बंद, तीन लाख की सेल ज़ीरो।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

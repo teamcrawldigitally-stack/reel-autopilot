@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "*Orders double ho gaye. *Profit aadha ho gaya. *Kaise?",
-          "voice": "ऑर्डर्स डबल हो गए। प्रॉफ़िट आधा हो गया। कैसे?"
+          "roman": "*D2C|dee_too_see founders, *30%|tees_percent off lagane se pehle *ruko. Orders *double hue, *profit aadha.",
+          "voice": "डी टू सी फ़ाउंडर्स, तीस परसेंट ऑफ़ लगाने से पहले रुको। ऑर्डर्स डबल हुए, प्रॉफ़िट आधा।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

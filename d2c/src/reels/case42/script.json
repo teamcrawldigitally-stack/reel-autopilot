@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Ek influencer ko *₹50,000|pachaas_hazaar? Ya *20|bees chhote creators ko *sirf_product?",
-          "voice": "एक इन्फ़्लुएंसर को पचास हज़ार? या बीस छोटे क्रिएटर्स को सिर्फ़ प्रोडक्ट?"
+          "roman": "*D2C|dee_too_see brand chalate ho? Ek influencer ko *₹50,000|pachaas_hazaar? Ya *20|bees chhote creators ko *sirf_product?",
+          "voice": "डी टू सी ब्रांड चलाते हो? एक इन्फ़्लुएंसर को पचास हज़ार? या बीस छोटे क्रिएटर्स को सिर्फ़ प्रोडक्ट?"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

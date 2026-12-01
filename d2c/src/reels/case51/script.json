@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Ek customer ne *10|das naye customer laaye. Ad ka kharcha *₹0|zero.",
-          "voice": "एक कस्टमर ने दस नए कस्टमर लाए। ऐड का ख़र्चा ज़ीरो।"
+          "roman": "Kya aapke *D2C|dee_too_see brand mein ek customer *10|das naye customer laata hai? Ad ka kharcha *₹0|zero.",
+          "voice": "क्या आपके डी टू सी ब्रांड में एक कस्टमर दस नए कस्टमर लाता है? ऐड का ख़र्चा ज़ीरो।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }

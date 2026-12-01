@@ -20,8 +20,8 @@
       "id": "s1",
       "lines": [
         {
-          "roman": "Diwali pe *₹5_lakh|paanch_lakh ki sale. *Raksha_Bandhan pe *₹0|zero? Saal mein *8|aath bade mauke hain.",
-          "voice": "दिवाली पे पाँच लाख की सेल। रक्षाबंधन पे ज़ीरो? साल में आठ बड़े मौके हैं।"
+          "roman": "Kya aapke *D2C|dee_too_see brand mein bhi sale sirf *Diwali pe hoti hai? *Raksha_Bandhan pe *₹0|zero? Saal mein *8|aath mauke hain.",
+          "voice": "क्या आपके डी टू सी ब्रांड में भी सेल सिर्फ़ दिवाली पे होती है? रक्षाबंधन पे ज़ीरो? साल में आठ मौके हैं।"
         }
       ]
     },
@@ -78,5 +78,6 @@
         }
       ]
     }
-  ]
+  ],
+  "hookOpener": "2 Dec 2026: founder-direct opener (d2c-hook-openers-dec-2026). New s1_0 voice needed."
 }
