@@ -53,7 +53,7 @@ export const Pile: React.FC<{ n: number; cols?: number; w?: number; label?: (i: 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
   const sirf = cue("s1", "sirf 500");
-  const abKya = cue("s1", "ab kya");
+  const abKya = cue("s1", "chahiye");
   return (
     <SceneShell dur={dur} noExit>
       <Camera dur={dur} punches={[sirf]} push={0.03}>

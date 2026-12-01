@@ -32,7 +32,7 @@ export const WhereBar: React.FC<{ at?: number; w?: number }> = ({ at = -10, w = 
 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
-  const baaki = cue("s1", "baaki");
+  const baaki = cue("s1", "₹40,000");
   return (
     <SceneShell dur={dur} noExit>
       <Camera dur={dur} punches={[baaki]} push={0.03}>

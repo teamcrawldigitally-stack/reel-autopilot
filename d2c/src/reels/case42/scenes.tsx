@@ -37,8 +37,8 @@ export const Crowd: React.FC<{ from: number; to: number; s?: number; cols?: numb
 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
-  const ya = cue("s1", "ya");
-  const product = cue("s1", "sirf product");
+  const ya = cue("s1", "dene");
+  const product = cue("s1", "suno");
   return (
     <SceneShell dur={dur} noExit>
       <Camera dur={dur} punches={[ya]} push={0.03}>

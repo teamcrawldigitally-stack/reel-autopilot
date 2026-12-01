@@ -70,7 +70,7 @@ export const YearGrid: React.FC<{ show: (i: number) => number | null; w?: number
 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
-  const raksha = cue("s1", "raksha bandhan");
+  const raksha = cue("s1", "hoti");
   const aath = cue("s1", "8");
   return (
     <SceneShell dur={dur} noExit>

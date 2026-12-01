@@ -37,7 +37,7 @@ export const StockPile: React.FC<{ n?: number; cols?: number; w?: number; color?
 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
-  const nikaalo = cue("s1", "nikaalo");
+  const nikaalo = cue("s1", "pada");
   return (
     <SceneShell dur={dur} noExit>
       <Camera dur={dur} punches={[nikaalo]} push={0.03}>

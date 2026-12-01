@@ -41,7 +41,7 @@ const AdCard: React.FC<{ spend: string; orders?: React.ReactNode }> = ({ spend, 
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
   const ads = cue("s1", "₹20,000");
   const purane = cue("s1", "purane");
-  const nahi = cue("s1", "bataya hi nahi");
+  const nahi = cue("s1", "nahi");
   return (
     <SceneShell dur={dur} noExit>
       <Camera dur={dur} punches={[nahi]} push={0.03}>

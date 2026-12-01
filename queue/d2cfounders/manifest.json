@@ -1,7 +1,7 @@
 {
   "page": "d2cfounders",
   "note": "Posted 2 a day in this order by .github/workflows/post-queue-d2c.yml. Add new reels at the end. Set paused to true to stop posting. pinnedComment is not posted automatically.",
-  "paused": true,
+  "paused": false,
   "igUserId": "17841453502276183",
   "expectUsername": "d2cfounders",
   "shareToFeed": true,

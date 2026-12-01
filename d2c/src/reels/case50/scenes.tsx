@@ -37,7 +37,7 @@ const Row: React.FC<{ ok: boolean; text: string; at: number }> = ({ ok, text, at
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
   const chaar = cue("s1", "4");
-  const wapas = cue("s1", "wapas");
+  const wapas = cue("s1", "samajh");
   return (
     <SceneShell dur={dur} noExit>
       <Camera dur={dur} punches={[wapas]} push={0.03}>

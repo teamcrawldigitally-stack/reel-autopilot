@@ -44,7 +44,7 @@ const Hundred: React.FC<{ lit: number; w?: number }> = ({ lit, w = 330 }) => {
 
 /* ===== S1: hook ===== */
 export const S1Hook: React.FC<{ dur: number }> = ({ dur }) => {
-  const naam = cue("s1", "naam");
+  const naam = cue("s1", "naam", 2);
   const teen = cue("s1", "3");
   return (
     <SceneShell dur={dur} noExit>
