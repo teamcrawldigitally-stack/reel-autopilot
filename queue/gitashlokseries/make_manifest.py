@@ -125,6 +125,9 @@ R = [
 ]
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Story 22+ each get their own day (IST), so a GitHub run that starts hours late can never post a story a day early
+# (7 Dec 2026: scheduled runs started 7-9 hours late).
+START = {22: "2026-12-08", 23: "2026-12-09", 24: "2026-12-10", 25: "2026-12-11", 26: "2026-12-12", 27: "2026-12-13", 28: "2026-12-14"}
 # Story 22+ only enter the queue once their video file is here (scripts are listed ahead of the render).
 READY = lambda n, slug: n <= 21 or os.path.exists(os.path.join(HERE, f"{n:02d}-{slug}.mp4"))
 
@@ -146,6 +149,7 @@ for n, slug, title, refs, hook, body, comment in R:
         "type": "shloka",
         "hook": hook,
         "pinnedComment": comment,
+        **({"notBefore": START[n]} if n in START else {}),
     })
 
 manifest = {
