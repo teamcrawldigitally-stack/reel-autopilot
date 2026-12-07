@@ -1,0 +1,98 @@
+{
+ "id": "story25",
+ "ep": 30,
+ "title": "Stop copying their path",
+ "style": "flat",
+ "voice": {
+  "speaker": "girish_hi_devotional",
+  "model": "bulbul:v4-flash",
+  "pace": 1.1,
+  "lang": "hi-IN",
+  "note": "Sanskrit lines at pace 1.0 (0.9 where noted in facts)"
+ },
+ "timing": {
+  "gap": 0.08,
+  "tail": 0.14,
+  "endHold": 0.6
+ },
+ "facts": "Chapter 3. 3.35 श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्। स्वधर्मे निधनं श्रेयः परधर्मो भयावहः॥ निधनं = death/perishing, translated as 'मिट जाना' (7 Dec fix; earlier draft softened it). Hook no longer says '5,000 years ago' (date not verifiable). स्वधर्म kept as 'your own path', no caste angle. The fish line is a popular saying, not the Gita, and the voice does not say it is. Comparison tip is ours. STT (sa-IN) check passed 7 Dec.",
+ "scenes": [
+  {
+   "id": "s1",
+   "lines": [
+    {
+     "voice": "सबकी लाइफ़ आपसे बेहतर लगती है?"
+    },
+    {
+     "voice": "कृष्ण ने गीता में इसका इलाज बताया है।"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "lines": [
+    {
+     "voice": "अध्याय तीन, श्लोक पैंतीस।"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "lines": [
+    {
+     "voice": "श्रेयान्स्वधर्मो विगुणः, परधर्मात्स्वनुष्ठितात्।"
+    },
+    {
+     "voice": "अपना रास्ता, कमियों के साथ भी, दूसरे के अच्छे से चले रास्ते से बेहतर है।"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "lines": [
+    {
+     "voice": "स्वधर्मे निधनं श्रेयः, परधर्मो भयावहः।"
+    },
+    {
+     "voice": "अपने रास्ते पर मिट जाना भी बेहतर है, दूसरे का रास्ता डर से भरा है।"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "lines": [
+    {
+     "voice": "सोचो, मछली को पेड़ पर चढ़ने से नापोगे, तो वो पूरी ज़िंदगी खुद को बेकार समझेगी।"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "lines": [
+    {
+     "voice": "आज फ़ोन पर किसी की पोस्ट देखकर बुरा लगे, तो खुद से पूछो,"
+    },
+    {
+     "voice": "क्या मैं कल वाले मुझसे बेहतर हूँ? तुलना सिर्फ़ उससे।"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "lines": [
+    {
+     "voice": "ये रील उसे भेजो, जो हर वक्त खुद को दूसरों से तौलता है।"
+    },
+    {
+     "voice": "और कमेंट में लिखो, स्वधर्म।"
+    },
+    {
+     "voice": "अगली कहानी में, आपका सबसे बड़ा दुश्मन कौन है?"
+    },
+    {
+     "voice": "गीता का अगला श्लोक मिस न हो, तो फॉलो करो।"
+    }
+   ]
+  }
+ ]
+}
