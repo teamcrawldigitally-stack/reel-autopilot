@@ -157,7 +157,7 @@ export const CtaScene: React.FC<{ sendSub: string; comment: string; next: string
       <TopShade h={1150} a={0.45} />
       <Label title="SEND THIS" red="TO A FRIEND" sub={sendSub} at={2} x={60} y={330} rot={-2} size={96} seed="m" />
       <Label title="COMMENT" sub={comment} at="कमेंट" x={70} y={600} rot={1.5} size={80} seed="n" />
-      <Label title="NEXT STORY ·" red={next} sub={nextRef} at="अगली" x={50} y={880} rot={-1.5} size={80} seed="o" />
+      <Label title="NEXT STORY ·" red={next} sub={nextRef} at="अगली" x={50} y={880} rot={-1.5} size={next.length > 15 ? Math.max(60, Math.round(80 * 15 / next.length)) : 80} seed="o" />
       <Label title="FOLLOW" red="@GITA.SHLOK.SERIES" at="फॉलो" x={70} y={1110} rot={2} size={74} seed="p" />
     </>
   );

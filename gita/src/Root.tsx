@@ -29,6 +29,12 @@ import { STORY19_FRAMES, Story19, Story19Cover } from "./story/Story19";
 import { STORY20_FRAMES, Story20, Story20Cover } from "./story/Story20";
 import { STORY21_FRAMES, Story21, Story21Cover } from "./story/Story21";
 import { FLATSTORY16_FRAMES, FlatStory16, FlatStory16Cover } from "./flat/FlatStory16";
+import { FLATSTORY23_FRAMES, FlatStory23, FlatStory23Cover } from "./flat/FlatStory23";
+import { FLATSTORY24_FRAMES, FlatStory24, FlatStory24Cover } from "./flat/FlatStory24";
+import { FLATSTORY25_FRAMES, FlatStory25, FlatStory25Cover } from "./flat/FlatStory25";
+import { FLATSTORY26_FRAMES, FlatStory26, FlatStory26Cover } from "./flat/FlatStory26";
+import { FLATSTORY27_FRAMES, FlatStory27, FlatStory27Cover } from "./flat/FlatStory27";
+import { FLATSTORY28_FRAMES, FlatStory28, FlatStory28Cover } from "./flat/FlatStory28";
 import { FLATSTORY22_FRAMES, FlatStory22, FlatStory22Cover } from "./flat/FlatStory22";
 
 const fonts: [string, string, string][] = [
@@ -103,6 +109,18 @@ export const Root: React.FC = () => (
     <Composition id="FlatStory16Cover" component={FlatStory16Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory22" component={FlatStory22} durationInFrames={FLATSTORY22_FRAMES} {...V} />
     <Composition id="FlatStory22Cover" component={FlatStory22Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory28" component={FlatStory28} durationInFrames={FLATSTORY28_FRAMES} {...V} />
+    <Composition id="FlatStory28Cover" component={FlatStory28Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory27" component={FlatStory27} durationInFrames={FLATSTORY27_FRAMES} {...V} />
+    <Composition id="FlatStory27Cover" component={FlatStory27Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory26" component={FlatStory26} durationInFrames={FLATSTORY26_FRAMES} {...V} />
+    <Composition id="FlatStory26Cover" component={FlatStory26Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory25" component={FlatStory25} durationInFrames={FLATSTORY25_FRAMES} {...V} />
+    <Composition id="FlatStory25Cover" component={FlatStory25Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory24" component={FlatStory24} durationInFrames={FLATSTORY24_FRAMES} {...V} />
+    <Composition id="FlatStory24Cover" component={FlatStory24Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory23" component={FlatStory23} durationInFrames={FLATSTORY23_FRAMES} {...V} />
+    <Composition id="FlatStory23Cover" component={FlatStory23Cover} durationInFrames={1} {...V} />
     {EPISODES.map(({ id, ep, timing }) => {
       const name = id.charAt(0).toUpperCase() + id.slice(1);
       return (
