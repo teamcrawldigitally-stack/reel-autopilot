@@ -1,0 +1,205 @@
+{
+ "id": "f01-rules",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "1 Jan se discount ka rule badal raha hai",
+  "hook": "Online kuch bechte ho? 1 January se discount dikhane ka rule badal raha hai.",
+  "sources": [
+   "Consumer Protection (E-Commerce) (Amendment) Rules, 2026, notified 9 Sep 2026, in force 1 Jan 2027 (PIB; summaries by tatvalawllp.com, inovabeing.com, adullamcorp.com)"
+  ],
+  "caption": "1 January 2027 se online discount dikhane ka rule badal raha hai. ⚠️\n\nSarkar ke naye e-commerce rules (Consumer Protection E-Commerce Amendment Rules, 2026) aapki apni D2C website pe bhi laagu hain:\n✅ Kaata hua daam = pichhle 30 din ka sabse kam daam\n✅ Saal mein ek baar dark pattern self-audit\n✅ Seller ki poori jaankari, GSTIN, country of origin\n\nAaj hi apne sale pages check karo. 👇 Is reel ko apne developer ko bhejo.\n\nSource: Department of Consumer Affairs notification, 9 Sep 2026 (in force 1 Jan 2027). Ye legal salaah nahi hai, apne CA ya lawyer se confirm karo.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #Shopify"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online kuch *bechte ho? *1_January|ek_january se *discount dikhane ka *rule badal raha hai.",
+     "voice": "ऑनलाइन कुछ बेचते हो? एक जनवरी से डिस्काउंट दिखाने का रूल बदल रहा है।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "1 January 2027 se"
+    },
+    {
+     "text": "discount ka naya rule",
+     "kind": "red",
+     "size": 84
+    }
+   ],
+   "visual": {
+    "type": "price",
+    "old": "₹3,999",
+    "now": "₹1,999",
+    "oldSub": "kaata hua daam",
+    "nowSub": "sale price",
+    "cue": "rule"
+   },
+   "punch": [
+    "rule"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Sarkar ke naye *e-commerce|ee_commerce rules, *aapki apni website pe bhi laagu hain. Sirf Amazon, Flipkart pe nahi.",
+     "voice": "सरकार के नए ई कॉमर्स रूल्स, आपकी अपनी वेबसाइट पे भी लागू हैं। सिर्फ़ ऐमज़ॉन, फ़्लिपकार्ट पे नहीं।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "SARKARI NOTIFICATION · 9 SEP 2026",
+    "title": "E-commerce rules badle. 1 Jan 2027 se laagu. Apni D2C website pe bhi.",
+    "source": "Consumer Protection (E-Commerce) (Amendment) Rules, 2026"
+   },
+   "stamp": {
+    "text": "AAPKI SITE BHI",
+    "cue": "website",
+    "color": "violet",
+    "x": 210,
+    "y": 1120,
+    "size": 80
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Ab *kaata_hua daam kuch bhi nahi likh sakte. Saath mein dikhana hoga, *pichhle_30_din|pichhle_tees_din ka *sabse_kam daam.",
+     "voice": "अब काटा हुआ दाम कुछ भी नहीं लिख सकते। साथ में दिखाना होगा, पिछले तीस दिन का सबसे कम दाम।"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "title": "DISCOUNT KAISE DIKHE",
+    "left": {
+     "label": "Ab tak",
+     "value": "₹3,999",
+     "sub": "kaata daam, kuch bhi",
+     "color": "red",
+     "cue": "kaata hua"
+    },
+    "right": {
+     "label": "1 Jan se",
+     "value": "30 din",
+     "sub": "ka sabse kam daam bhi dikhao",
+     "color": "green",
+     "cue": "pichhle 30 din"
+    }
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Matlab, mahine bhar *₹1,999|unnees_sau_ninyaanve pe becha, toh *₹3,999|unchaalis_sau_ninyaanve kaat ke dikhana *nahi chalega.",
+     "voice": "मतलब, महीने भर उन्नीस सौ निन्यानवे पे बेचा, तो उनतालीस सौ निन्यानवे काट के दिखाना नहीं चलेगा।"
+    }
+   ],
+   "visual": {
+    "type": "math",
+    "title": "EXAMPLE",
+    "rows": [
+     {
+      "label": "Mahine bhar daam",
+      "value": "₹1,999",
+      "cue": "₹1,999"
+     },
+     {
+      "label": "Kaata hua daam",
+      "value": "₹3,999",
+      "color": "red",
+      "cue": "₹3,999"
+     }
+    ],
+    "total": {
+     "label": "Ye dikhana",
+     "value": "NAHI",
+     "color": "red",
+     "cue": "chalega"
+    }
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1080,
+    "s": 0.4,
+    "react": {
+     "cue": "nahi",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aur saal mein ek baar *dark_patterns ki khud jaanch. Jaise *jhootha_timer, ya chupke se *cart mein cheez daalna.",
+     "voice": "और साल में एक बार डार्क पैटर्न्स की ख़ुद जांच। जैसे झूठा टाइमर, या चुपके से कार्ट में चीज़ डालना।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "bad",
+    "title": "DARK PATTERNS · SAAL MEIN 1 AUDIT",
+    "items": [
+     {
+      "text": "Jhootha countdown timer",
+      "cue": "jhootha timer"
+     },
+     {
+      "text": "Chupke se cart mein add",
+      "cue": "cart"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

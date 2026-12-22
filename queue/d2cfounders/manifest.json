@@ -1,12 +1,16 @@
 {
   "page": "d2cfounders",
-  "note": "Posted 2 a day in this order by .github/workflows/post-queue-d2c.yml. Add new reels at the end. Set paused to true to stop posting. pinnedComment is not posted automatically.",
+  "note": "Posted in this order by .github/workflows/post-queue-d2c.yml. New FLASH reels (d2c/FLASH.md) are added by Claude; a same-day news reel goes right before the first unposted item. Set paused to true to stop posting. pinnedComment is not posted automatically.",
   "paused": false,
   "igUserId": "17841453502276183",
   "expectUsername": "d2cfounders",
   "shareToFeed": true,
-  "perDay": 1,
-  "schedule": "1 reel a day (Akshay, 29 Nov 2026): normal post 12:57 PM IST, trial copy 3:57 PM IST. The 6:57 PM runs now only act as a backup if the 12:57 PM post failed (see .github/workflows/post-queue-d2c.yml).",
+  "perDay": 2,
+  "quietHours": {
+    "from": "22:30",
+    "to": "11:00"
+  },
+  "schedule": "2 reels a day from 23 Dec 2026 (Claude, after Akshay asked on 22 Dec for more content and more views): normal posts 12:57 PM and 6:57 PM IST; trial copies 3 hours later when Instagram allows them. quietHours (10:30 PM - 11 AM IST) stops late GitHub runs from posting at night. The daily news task (10:37 AM IST) puts a same-day reel first in the queue.",
   "trialCopy": {
     "enabled": true,
     "graduation": "SS_PERFORMANCE",
@@ -689,6 +693,51 @@
       "hook": "1 shikayat padhi, agla best seller mila (hook on screen from frame 0)",
       "keyword": "SHIKAYAT",
       "pinnedComment": "Aapke customers sabse zyada kya shikayat karte hain? 👇"
+    },
+    {
+      "id": "53-f01-rules",
+      "title": "D2C NEWS · 1 Jan se discount ka rule badal raha hai",
+      "video": "53-f01-rules.mp4",
+      "caption": "1 January 2027 se online discount dikhane ka rule badal raha hai. ⚠️\n\nSarkar ke naye e-commerce rules (Consumer Protection E-Commerce Amendment Rules, 2026) aapki apni D2C website pe bhi laagu hain:\n✅ Kaata hua daam = pichhle 30 din ka sabse kam daam\n✅ Saal mein ek baar dark pattern self-audit\n✅ Seller ki poori jaankari, GSTIN, country of origin\n\nAaj hi apne sale pages check karo. 👇 Is reel ko apne developer ko bhejo.\n\nSource: Department of Consumer Affairs notification, 9 Sep 2026 (in force 1 Jan 2027). Ye legal salaah nahi hai, apne CA ya lawyer se confirm karo.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #Shopify",
+      "audioName": "D2C Founders · D2C NEWS · 1 Jan se discount ka rule badal raha hai",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "news",
+      "hook": "Online kuch bechte ho? 1 January se discount dikhane ka rule badal raha hai.",
+      "sources": [
+        "Consumer Protection (E-Commerce) (Amendment) Rules, 2026, notified 9 Sep 2026, in force 1 Jan 2027 (PIB; summaries by tatvalawllp.com, inovabeing.com, adullamcorp.com)"
+      ]
+    },
+    {
+      "id": "54-f03-cod",
+      "title": "D2C DATA · 100 COD order, 37 wapas",
+      "video": "54-f03-cod.mp4",
+      "caption": "100 COD order bheje, 37 wapas aa gaye. 📦↩️\n\nClickpost ke FY2026 data ke hisaab se, D2C orders mein:\n❌ COD pe RTO: 37.51%\n✅ Prepaid pe RTO: 5.28%\n\nHar wapas order = 2 baar shipping + doobe hue ad ka paisa.\n\nIlaaj:\n✅ Prepaid pe chhota discount\n✅ Order ke baad WhatsApp confirm\n✅ Baar baar lautaane wale pincode pe COD band\n\n👇 Apne ops wale ko bhejo.\n\nSource: Clickpost blog, Nov 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #RTO",
+      "audioName": "D2C Founders · D2C DATA · 100 COD order, 37 wapas",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "data",
+      "hook": "100 COD order bheje. 37 wapas aa gaye.",
+      "sources": [
+        "Clickpost, '10 Ecommerce & Logistics Trends in India 2027' (Nov 2026): RTO 37.51% for COD vs 5.28% for prepaid D2C orders, FY2026"
+      ]
+    },
+    {
+      "id": "55-f09-cart",
+      "title": "PAISA MATH · ₹2 lakh ka maal cart mein",
+      "video": "55-f09-cart.mp4",
+      "caption": "₹2 lakh ka maal log cart mein chhod ke chale gaye. 🛒\n\n(Example numbers, maan lo)\n500 log mahine mein cart bhar ke chale jaate hain = ₹2,00,000\n\n✅ 1 ghante baad WhatsApp message: product ki photo, daam, checkout link\n✅ 5 mein se 1 bhi laute = ₹40,000 wapas\n✅ Ad ka ek rupaya extra nahi\n\n👇 Us dost ko bhejo jo online bechta hai.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #WhatsAppMarketing",
+      "audioName": "D2C Founders · PAISA MATH · ₹2 lakh ka maal cart mein",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "math",
+      "hook": "₹2 lakh ka maal log cart mein chhod ke chale gaye.",
+      "sources": [
+        "Example numbers (maan lo)"
+      ]
     }
   ]
 }

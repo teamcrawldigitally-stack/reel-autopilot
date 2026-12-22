@@ -1,0 +1,196 @@
+{
+ "id": "f09-cart",
+ "tag": "PAISA MATH",
+ "series": "math",
+ "post": {
+  "title": "₹2 lakh ka maal cart mein",
+  "hook": "₹2 lakh ka maal log cart mein chhod ke chale gaye.",
+  "sources": [
+   "Example numbers (maan lo)"
+  ],
+  "caption": "₹2 lakh ka maal log cart mein chhod ke chale gaye. 🛒\n\n(Example numbers, maan lo)\n500 log mahine mein cart bhar ke chale jaate hain = ₹2,00,000\n\n✅ 1 ghante baad WhatsApp message: product ki photo, daam, checkout link\n✅ 5 mein se 1 bhi laute = ₹40,000 wapas\n✅ Ad ka ek rupaya extra nahi\n\n👇 Us dost ko bhejo jo online bechta hai.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #WhatsAppMarketing"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*₹2_lakh|do_lakh ka maal log *cart mein chhod ke chale gaye.",
+     "voice": "दो लाख का माल लोग कार्ट में छोड़ के चले गए।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "₹2 lakh ka maal"
+    },
+    {
+     "text": "CART MEIN PADA",
+     "kind": "red"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "IS MAHINE · CART MEIN CHHODA",
+    "value": "₹2,00,000",
+    "size": 160,
+    "color": "red",
+    "cue": "₹2 lakh"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "sad",
+    "mood": "sad",
+    "x": 660,
+    "y": 1050,
+    "s": 0.4
+   },
+   "maanLo": true,
+   "punch": [
+    "cart"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Maan lo, aapki site pe mahine mein *500|paanch_sau log cart bharte hain, aur *bina_khareede nikal jaate hain.",
+     "voice": "मान लो, आपकी साइट पे महीने में पांच सौ लोग कार्ट भरते हैं, और बिना ख़रीदे निकल जाते हैं।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "big",
+    "label": "CART BHAR KE CHALE GAYE",
+    "value": "500",
+    "sub": "log, har mahine",
+    "cue": "500"
+   },
+   "maanLo": true
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Ek *WhatsApp message, *1_ghante|ek_ghante baad. Product ki *photo, daam, aur *checkout_link.",
+     "voice": "एक व्हाट्सऐप मैसेज, एक घंटे बाद। प्रोडक्ट की फ़ोटो, दाम, और चेकआउट लिंक।"
+    }
+   ],
+   "visual": {
+    "type": "chat",
+    "title": "Aapka Brand",
+    "sub": "WhatsApp · 1 ghante baad",
+    "msgs": [
+     {
+      "text": "Hi Neha! Aapka serum cart mein rakha hai. ₹649",
+      "cue": "whatsapp"
+     },
+     {
+      "text": "Yahan se order poora karo: checkout link",
+      "cue": "checkout link"
+     },
+     {
+      "me": true,
+      "text": "Ok, abhi karti hoon",
+      "cue": "checkout link"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Agar *5_mein_se_1|paanch_mein_se_ek bhi laut aaye, toh *₹40,000|chaalis_hazaar wapas.",
+     "voice": "अगर पांच में से एक भी लौट आए, तो चालीस हज़ार वापस।"
+    }
+   ],
+   "visual": {
+    "type": "math",
+    "title": "HISAAB · MAAN LO",
+    "rows": [
+     {
+      "label": "Cart mein pada",
+      "value": "₹2,00,000",
+      "cue": "agar"
+     },
+     {
+      "label": "Laute",
+      "value": "5 mein se 1",
+      "cue": "5 mein se 1"
+     }
+    ],
+    "total": {
+     "label": "Wapas aaya",
+     "value": "₹40,000",
+     "color": "green",
+     "cue": "₹40,000"
+    }
+   },
+   "maanLo": true
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aur ad ka *ek_rupaya extra nahi. Ye log aapko *pehle_se jaante hain.",
+     "voice": "और ऐड का एक रुपया एक्स्ट्रा नहीं। ये लोग आपको पहले से जानते हैं।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "Ad ka ₹0 extra",
+    "sub": "ye log aapko pehle se jaante hain",
+    "color": "green",
+    "cue": "ek rupaya"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "cheer",
+    "mood": "grin",
+    "x": 640,
+    "y": 1060,
+    "s": 0.4
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

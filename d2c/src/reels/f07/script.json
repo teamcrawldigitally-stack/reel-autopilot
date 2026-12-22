@@ -1,0 +1,185 @@
+{
+ "id": "f07-qcomm",
+ "tag": "D2C 2027",
+ "series": "news",
+ "post": {
+  "title": "2027 ka sabse bada D2C game",
+  "hook": "2027 mein D2C ka sabse bada game? 10 minute delivery.",
+  "sources": [
+   "Bain & Company projection via Clickpost India D2C statistics (Nov 2026): quick commerce to supply 45–50% of incremental e-retail GMV over the next five years; already 16–17% of e-commerce GMV",
+   "startupfox.in, 21 Dec 2026: Nootie raises ₹11.3 Cr; profitable; 28 lakh+ units sold via quick commerce",
+   "growwwtech.com: quick commerce becomes a margin decision, brands choose fewer SKUs"
+  ],
+  "caption": "2027 mein D2C ka sabse bada game? 10 minute delivery. ⚡\n\nBain ke mutaabik, aane wale 5 saal mein online ki nayi growth ka 45–50% quick commerce se aayega.\n\nExample: D2C brand Nootie ne quick commerce pe 28 lakh+ units beche, aur woh profitable hai (startupfox, 21 Dec 2026).\n\nPar dhyaan do:\n❌ Margin kam, ads ka kharcha alag\n✅ Saare products mat daalo\n✅ Sirf 2–3 best sellers jo log baar baar khareedte hain\n\n👇 Apne co-founder ko bhejo.\n\nSources: Bain via Clickpost; startupfox.in.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #QuickCommerce"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*2027|twenty_twenty_seven mein D2C|dee_too_see ka *sabse_bada game? *10_minute|das_minute delivery.",
+     "voice": "ट्वेंटी ट्वेंटी सेवन में डी टू सी का सबसे बड़ा गेम? दस मिनट डिलीवरी।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "2027 ka sabse bada game"
+    },
+    {
+     "text": "10 MINUTE",
+     "kind": "violet"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "QUICK COMMERCE",
+    "value": "10 min",
+    "cue": "10 minute"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "cheer",
+    "mood": "grin",
+    "x": 660,
+    "y": 1060,
+    "s": 0.4
+   },
+   "punch": [
+    "10 minute"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Bain ke mutaabik, aane wale *5_saal|paanch_saal mein, online ki *nayi_growth ka *45_se_50%|paintaalees_se_pachaas_percent quick commerce se aayega.",
+     "voice": "बेन के मुताबिक़, आने वाले पांच साल में, ऑनलाइन की नई ग्रोथ का पैंतालीस से पचास परसेंट क्विक कॉमर्स से आएगा।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "big",
+    "label": "NAYI ONLINE GROWTH · AGLE 5 SAAL",
+    "value": "45–50%",
+    "size": 170,
+    "sub": "quick commerce se (Bain)",
+    "cue": "45 se 50%"
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Example. D2C|dee_too_see brand *Nootie ne quick commerce pe *28_lakh|atthaais_lakh se zyada units beche. Aur woh *profitable hai.",
+     "voice": "एग्ज़ाम्पल। डी टू सी ब्रांड नूटी ने क्विक कॉमर्स पे अट्ठाईस लाख से ज़्यादा यूनिट्स बेचे। और वो प्रॉफ़िटेबल है।"
+    }
+   ],
+   "visual": {
+    "type": "news",
+    "kicker": "FUNDING · 21 DEC 2026",
+    "title": "Nootie: quick commerce pe 28 lakh+ units, profitable",
+    "source": "startupfox.in, 21 Dec 2026"
+   },
+   "stamp": {
+    "text": "PROFITABLE",
+    "cue": "profitable",
+    "color": "green",
+    "x": 280,
+    "y": 1020,
+    "size": 90
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Par dhyaan do. Quick commerce pe *margin kam, aur *ads ka kharcha alag. Isliye *saare products mat daalo.",
+     "voice": "पर ध्यान दो। क्विक कॉमर्स पे मार्जिन कम, और ऐड्स का ख़र्चा अलग। इसलिए सारे प्रोडक्ट्स मत डालो।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "list",
+    "tone": "bad",
+    "title": "DHYAAN DO",
+    "items": [
+     {
+      "text": "Margin kam",
+      "cue": "margin"
+     },
+     {
+      "text": "Ads ka kharcha alag",
+      "cue": "ads"
+     },
+     {
+      "text": "Saare products mat daalo",
+      "cue": "saare"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Sirf *2_ya_3|do_ya_teen best sellers. Woh jo log *baar_baar khareedte hain.",
+     "voice": "सिर्फ़ दो या तीन बेस्ट सेलर्स। वो जो लोग बार बार ख़रीदते हैं।"
+    }
+   ],
+   "visual": {
+    "type": "quote",
+    "text": "Sirf 2–3 best sellers",
+    "sub": "jo log baar baar khareedte hain",
+    "color": "green",
+    "cue": "2 ya 3"
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "happy",
+    "x": 640,
+    "y": 1050,
+    "s": 0.4
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

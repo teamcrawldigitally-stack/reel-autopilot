@@ -1,0 +1,178 @@
+{
+ "id": "f11-repeat",
+ "tag": "D2C DATA",
+ "series": "data",
+ "post": {
+  "title": "100 mein se 55 founders ki galti",
+  "hook": "100 mein se 55 D2C founders ek galti karte hain.",
+  "sources": [
+   "DSG Consumer Partners × Meta × ViralMint founder study (Dec 2025) via MediaNews4U, cited in growwwtech.com: 55% under-invest in CRM and retention",
+   "WhatsApp cost and ₹400 CAC are example numbers (maan lo)"
+  ],
+  "caption": "100 mein se 55 D2C founders ek galti karte hain. 👀\n\nDSG Consumer Partners × Meta × ViralMint ki study (Dec 2025): 55% founders CRM aur retention pe kam kharch karte hain.\n\n(Maan lo) Naya customer ₹400 mein. Purane ko wapas laana, ek WhatsApp message, lagbhag ₹1.\n\nHar mahine 3 kaam:\n✅ Order ke 20 din baad refill reminder\n✅ Birthday pe offer\n✅ Naya product, pehle purane customers ko\n\n👇 Us dost ko bhejo jo sirf naye customers ke peeche bhaag raha hai.\n\nSource: DSG Consumer Partners × Meta × ViralMint founder study, Dec 2025 (via MediaNews4U).\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #Retention"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*100|sau mein se *55|pachpan D2C|dee_too_see founders ek *galti karte hain.",
+     "voice": "सौ में से पचपन डी टू सी फ़ाउंडर्स एक ग़लती करते हैं।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "100 mein se 55 founders"
+    },
+    {
+     "text": "YE GALTI",
+     "kind": "red"
+    }
+   ],
+   "visual": {
+    "type": "grid",
+    "bad": 55,
+    "label": "100 D2C FOUNDERS",
+    "badLabel": "55",
+    "cue": "55"
+   },
+   "punch": [
+    "galti"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Purane customers pe *kharcha_hi_nahi karte. Ye *Meta aur DSG|dee_es_jee ki ek *study mein nikla.",
+     "voice": "पुराने कस्टमर्स पे ख़र्चा ही नहीं करते। ये मेटा और डी एस जी की एक स्टडी में निकला।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "STUDY · DEC 2025",
+    "title": "55% founders CRM aur retention pe kam kharch karte hain",
+    "source": "DSG Consumer Partners x Meta x ViralMint"
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Maan lo, naya customer *₹400|chaar_sau mein aata hai. Purane ko wapas laana, ek *WhatsApp message, lagbhag *₹1|ek_rupaya.",
+     "voice": "मान लो, नया कस्टमर चार सौ में आता है। पुराने को वापस लाना, एक व्हाट्सऐप मैसेज, लगभग एक रुपया।"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "left": {
+     "label": "Naya customer",
+     "value": "₹400",
+     "color": "red",
+     "cue": "₹400"
+    },
+    "right": {
+     "label": "Purana, WhatsApp se",
+     "value": "~₹1",
+     "color": "green",
+     "cue": "₹1"
+    }
+   },
+   "maanLo": true
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Har mahine *3|teen kaam. Order ke *20_din|bees_din baad *refill yaad dilao. *Birthday pe offer. Aur *naya_product, pehle puraanon ko.",
+     "voice": "हर महीने तीन काम। ऑर्डर के बीस दिन बाद रीफ़िल याद दिलाओ। बर्थडे पे ऑफ़र। और नया प्रोडक्ट, पहले पुरानों को।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "HAR MAHINE 3 KAAM",
+    "items": [
+     {
+      "text": "20 din baad refill reminder",
+      "cue": "refill"
+     },
+     {
+      "text": "Birthday pe offer",
+      "cue": "birthday"
+     },
+     {
+      "text": "Naya product, pehle puraanon ko",
+      "cue": "naya product"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Naye customer ke peeche *bhaago, par purane ko *bhoolo mat.",
+     "voice": "नए कस्टमर के पीछे भागो, पर पुराने को भूलो मत।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "Purane ko bhoolo mat",
+    "sub": "woh sabse sasta customer hai",
+    "color": "violet",
+    "cue": "bhoolo"
+   },
+   "person": {
+    "who": "priya",
+    "pose": "cheer",
+    "mood": "grin",
+    "x": 640,
+    "y": 1060,
+    "s": 0.4
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

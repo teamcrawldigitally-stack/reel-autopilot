@@ -1,0 +1,175 @@
+{
+ "id": "f05-cake",
+ "tag": "D2C STORY",
+ "series": "story",
+ "post": {
+  "title": "Cake brand ke 45 dark stores",
+  "hook": "Cake bechne wale brand ne 45 dark stores khol diye.",
+  "sources": [
+   "startupfox.in, 15 Dec 2026: Creme Castle raises $5M Series A led by Sharrp Ventures; 45 dark stores across six markets supplied from a central kitchen; monthly revenue grown nearly tenfold since its 2024 seed round (company's statement)"
+  ],
+  "caption": "Cake bechne wale brand ne 45 dark stores khol diye. 🎂\n\nNoida ka Creme Castle. 15 Dec 2026 ko $5 million ki Series A mili.\n\nModel:\n✅ 1 central kitchen\n✅ 6 markets mein 45 dark stores\n✅ Cake jaldi pahunchta hai\n\nCompany ke mutaabik, 2024 ke seed round ke baad mahine ki revenue lagbhag 10 guna.\n\nSeekh: jo cheez log turant chahte hain, wahan speed hi brand hai.\n\n👇 Apne co-founder ko bhejo.\n\nSource: startupfox.in, 15 Dec 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #StartupIndia"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Cake bechne wale brand ne *45|paintaalees *dark_stores khol diye.",
+     "voice": "केक बेचने वाले ब्रांड ने पैंतालीस डार्क स्टोर्स खोल दिए।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Cake bechne wala brand"
+    },
+    {
+     "text": "45 DARK STORES",
+     "kind": "violet"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "DARK STORES · 6 MARKETS",
+    "value": "45",
+    "cue": "45"
+   },
+   "person": {
+    "who": "priya",
+    "pose": "cheer",
+    "mood": "grin",
+    "x": 660,
+    "y": 1040,
+    "s": 0.4
+   },
+   "punch": [
+    "45"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Noida ka *Creme_Castle|kreem_castle. Is mahine *$5_million|paanch_million_dollar ki funding mili.",
+     "voice": "नोएडा का क्रीम कैसल। इस महीने पांच मिलियन डॉलर की फ़ंडिंग मिली।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "FUNDING · 15 DEC 2026",
+    "title": "Creme Castle ko $5M Series A",
+    "source": "startupfox.in, 15 Dec 2026"
+   },
+   "stamp": {
+    "text": "$5 MILLION",
+    "cue": "$5 million",
+    "color": "green",
+    "x": 300,
+    "y": 980,
+    "size": 90
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Model simple hai. Ek *central_kitchen, aur shahar bhar mein chhote *dark_stores, jahan se cake *jaldi pahunchta hai.",
+     "voice": "मॉडल सिंपल है। एक सेंट्रल किचन, और शहर भर में छोटे डार्क स्टोर्स, जहां से केक जल्दी पहुंचता है।"
+    }
+   ],
+   "set": "dispatch",
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "MODEL",
+    "items": [
+     {
+      "text": "1 central kitchen",
+      "cue": "central kitchen"
+     },
+     {
+      "text": "Shahar bhar mein chhote dark stores",
+      "cue": "dark stores"
+     },
+     {
+      "text": "Cake jaldi pahunchta hai",
+      "cue": "jaldi"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Company ke mutaabik, *2024|twenty_twenty_four ke seed round ke baad, mahine ki revenue lagbhag *10_guna|das_guna ho gayi.",
+     "voice": "कंपनी के मुताबिक़, ट्वेंटी ट्वेंटी फ़ोर के सीड राउंड के बाद, महीने की रेवेन्यू लगभग दस गुना हो गई।"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "MAHINE KI REVENUE · 2024 SE",
+    "value": "~10x",
+    "color": "green",
+    "sub": "company ke mutaabik",
+    "cue": "10 guna"
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Seekh. Jo cheez log *turant chahte hain, wahan *speed hi *brand hai.",
+     "voice": "सीख। जो चीज़ लोग तुरंत चाहते हैं, वहां स्पीड ही ब्रांड है।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "Speed hi brand hai",
+    "sub": "jab log cheez turant chahte hain",
+    "cue": "speed"
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

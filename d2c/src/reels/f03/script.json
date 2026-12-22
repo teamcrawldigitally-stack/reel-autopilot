@@ -1,0 +1,188 @@
+{
+ "id": "f03-cod",
+ "tag": "D2C DATA",
+ "series": "data",
+ "post": {
+  "title": "100 COD order, 37 wapas",
+  "hook": "100 COD order bheje. 37 wapas aa gaye.",
+  "sources": [
+   "Clickpost, '10 Ecommerce & Logistics Trends in India 2027' (Nov 2026): RTO 37.51% for COD vs 5.28% for prepaid D2C orders, FY2026"
+  ],
+  "caption": "100 COD order bheje, 37 wapas aa gaye. 📦↩️\n\nClickpost ke FY2026 data ke hisaab se, D2C orders mein:\n❌ COD pe RTO: 37.51%\n✅ Prepaid pe RTO: 5.28%\n\nHar wapas order = 2 baar shipping + doobe hue ad ka paisa.\n\nIlaaj:\n✅ Prepaid pe chhota discount\n✅ Order ke baad WhatsApp confirm\n✅ Baar baar lautaane wale pincode pe COD band\n\n👇 Apne ops wale ko bhejo.\n\nSource: Clickpost blog, Nov 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #RTO"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*100|sau COD|see_o_dee order bheje. *37|saintees wapas aa gaye.",
+     "voice": "सौ सी ओ डी ऑर्डर भेजे। सैंतीस वापस आ गए।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "100 COD order bheje"
+    },
+    {
+     "text": "37 WAPAS",
+     "kind": "red"
+    }
+   ],
+   "visual": {
+    "type": "grid",
+    "bad": 37,
+    "label": "100 COD ORDERS",
+    "badLabel": "37 WAPAS",
+    "cue": "37"
+   },
+   "punch": [
+    "37"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Ye andaaza nahi. *Clickpost|click_post ka *FY2026|ef_why_chhabbees data, D2C|dee_too_see orders ka.",
+     "voice": "ये अंदाज़ा नहीं। क्लिकपोस्ट का एफ़ वाई छब्बीस डेटा, डी टू सी ऑर्डर्स का।"
+    }
+   ],
+   "set": "dispatch",
+   "visual": {
+    "type": "news",
+    "kicker": "DATA · FY2026 · D2C ORDERS",
+    "title": "COD vs prepaid: kitne order wapas aaye",
+    "source": "Clickpost, India ecommerce trends report, Nov 2026"
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "COD|see_o_dee pe RTO|aar_tee_o *37.5%|saadhe_saintees_percent. Prepaid pe sirf *5.3%|paanch_point_teen_percent.",
+     "voice": "सी ओ डी पे आर टी ओ साढ़े सैंतीस परसेंट। प्रीपेड पे सिर्फ़ पांच पॉइंट तीन परसेंट।"
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "RTO · FY2026 · D2C",
+    "bars": [
+     {
+      "label": "COD",
+      "value": "37.5%",
+      "frac": 0.75,
+      "color": "red",
+      "cue": "37.5%"
+     },
+     {
+      "label": "Prepaid",
+      "value": "5.3%",
+      "frac": 0.106,
+      "color": "green",
+      "cue": "5.3%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Har wapas order pe *do_baar shipping lagti hai. Aur us order ka *ad_kharcha bhi doob jaata hai.",
+     "voice": "हर वापस ऑर्डर पे दो बार शिपिंग लगती है। और उस ऑर्डर का ऐड ख़र्चा भी डूब जाता है।"
+    }
+   ],
+   "set": "door",
+   "visual": {
+    "type": "list",
+    "tone": "bad",
+    "title": "HAR WAPAS ORDER KA NUKSAAN",
+    "items": [
+     {
+      "text": "Shipping do baar",
+      "cue": "do baar"
+     },
+     {
+      "text": "Ad ka paisa doob gaya",
+      "cue": "ad kharcha"
+     }
+    ]
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "sad",
+    "mood": "sad",
+    "x": 640,
+    "y": 1040,
+    "s": 0.42
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Ilaaj. *Prepaid pe chhota discount do. Order ke baad *WhatsApp pe confirm karo. Aur baar baar lautaane wale *pincode pe COD|see_o_dee band.",
+     "voice": "इलाज। प्रीपेड पे छोटा डिस्काउंट दो। ऑर्डर के बाद व्हाट्सऐप पे कन्फ़र्म करो। और बार बार लौटाने वाले पिनकोड पे सी ओ डी बंद।"
+    }
+   ],
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "RTO KAM KARO",
+    "items": [
+     {
+      "text": "Prepaid pe chhota discount",
+      "cue": "prepaid"
+     },
+     {
+      "text": "WhatsApp pe order confirm",
+      "cue": "whatsapp"
+     },
+     {
+      "text": "Bure pincode pe COD band",
+      "cue": "pincode"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

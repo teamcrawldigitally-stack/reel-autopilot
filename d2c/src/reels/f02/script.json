@@ -1,0 +1,205 @@
+{
+ "id": "f02-ailabel",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "AI content pe label nahi, toh reach gayi",
+  "hook": "AI se ad ya reel banate ho? Label nahi lagaya, toh reach ja sakti hai.",
+  "sources": [
+   "Instagram AI labelling enforcement from 2 Dec 2026, as reported by akglobalconnect.com (Dec 2026) and blog.chatplace.io (Dec 2026)"
+  ],
+  "caption": "AI se reel ya product photo banate ho? Ye zaroor dekho. 🤖\n\n2 December 2026 se Instagram ne AI label ka rule sakht kiya hai: asli jaisi dikhne wali AI photo, video ya awaaz pe label nahi, toh woh naye logon ko recommend hona band ho sakta hai.\n\n✅ Post karte waqt AI label wala option on karo\n✅ AI UGC videos aur AI model wali product photos pe khaas dhyaan\n✅ Label lagi post recommend hone layak rehti hai\n\n👇 Apni content team ko bhejo.\n\nSource: Instagram update roundups, Dec 2026 (akglobalconnect, chatplace).\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #InstagramUpdate"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*AI se ad ya reel banate ho? *Label nahi lagaya, toh *reach ja sakti hai.",
+     "voice": "ए आई से ऐड या रील बनाते हो? लेबल नहीं लगाया, तो रीच जा सकती है।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "AI reel, bina label?"
+    },
+    {
+     "text": "REACH JA SAKTI HAI",
+     "kind": "red",
+     "size": 80
+    }
+   ],
+   "visual": {
+    "type": "switch",
+    "label": "AI label",
+    "sub": "post karte waqt",
+    "cue": "never"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 620,
+    "y": 1000,
+    "s": 0.42,
+    "react": {
+     "cue": "reach",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   },
+   "punch": [
+    "reach"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*2_December|do_December se Instagram ne *AI_label ka rule *sakht kar diya.",
+     "voice": "दो दिसंबर से इंस्टाग्राम ने ए आई लेबल का रूल सख़्त कर दिया।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "INSTAGRAM UPDATE · 2 DEC 2026",
+    "title": "Asli jaisa AI content, bina label? Recommend hona band ho sakta hai.",
+    "source": "Instagram update roundups, Dec 2026"
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Asli jaisi AI *photo, *video ya *awaaz, bina label? Toh *naye_logon ko recommend hona *band ho sakta hai.",
+     "voice": "असली जैसी ए आई फ़ोटो, वीडियो या आवाज़, बिना लेबल? तो नए लोगों को रिकमेंड होना बंद हो सकता है।"
+    }
+   ],
+   "visual": {
+    "type": "chips",
+    "title": "BINA LABEL · ASLI JAISA AI",
+    "items": [
+     {
+      "text": "AI photo",
+      "cue": "photo",
+      "color": "violet"
+     },
+     {
+      "text": "AI video",
+      "cue": "video",
+      "color": "violet"
+     },
+     {
+      "text": "AI awaaz",
+      "cue": "awaaz",
+      "color": "violet"
+     }
+    ]
+   },
+   "stamp": {
+    "text": "RECOMMEND BAND?",
+    "cue": "band",
+    "color": "red",
+    "x": 150,
+    "y": 1010,
+    "size": 84
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Brand page ke *AI_UGC|ai_ugc videos, aur AI model wali *product_photos, dono pe dhyaan do.",
+     "voice": "ब्रांड पेज के ए आई यू जी सी वीडियोज़, और ए आई मॉडल वाली प्रोडक्ट फ़ोटोज़, दोनों पे ध्यान दो।"
+    }
+   ],
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "D2C BRANDS · YE CHECK KARO",
+    "items": [
+     {
+      "text": "AI UGC videos",
+      "cue": "ai ugc"
+     },
+     {
+      "text": "AI model wali product photos",
+      "cue": "product photos"
+     }
+    ]
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1050,
+    "s": 0.4
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Ilaaj simple. Post karte waqt *AI_label wala option *on karo. Label laga ho, toh post *recommend hone layak rehti hai.",
+     "voice": "इलाज सिंपल। पोस्ट करते वक़्त ए आई लेबल वाला ऑप्शन ऑन करो। लेबल लगा हो, तो पोस्ट रिकमेंड होने लायक़ रहती है।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "switch",
+    "label": "AI label",
+    "sub": "Post karte waqt, advanced settings",
+    "cue": "on"
+   },
+   "stamp": {
+    "text": "RECOMMEND HOGA",
+    "cue": "recommend",
+    "color": "green",
+    "x": 260,
+    "y": 1000,
+    "size": 84
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

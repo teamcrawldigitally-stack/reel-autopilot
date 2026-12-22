@@ -1,0 +1,10 @@
+{
+  "script": {
+    "id": "flash-default",
+    "tag": "D2C NEWS",
+    "beats": [
+      { "id": "b1", "lines": [{ "roman": "Online kuch *bechte ho?", "voice": "" }], "hook": [{ "text": "Online kuch bechte ho?" }, { "text": "YE DEKHO", "kind": "red" }], "visual": { "type": "big", "label": "EXAMPLE", "value": "₹499" } }
+    ]
+  },
+  "timing": { "fps": 30, "total": 3, "scenes": [{ "id": "b1", "start": 0, "dur": 3, "audio": null, "words": [{ "d": "Online", "sp": "online", "hl": false, "p": "", "s": 0.1, "e": 0.5 }, { "d": "kuch", "sp": "kuch", "hl": false, "p": "", "s": 0.5, "e": 0.8 }, { "d": "bechte ho?", "sp": "bechte ho", "hl": true, "p": "?", "s": 0.8, "e": 1.4 }] }] }
+}

@@ -1,6 +1,8 @@
 import React from "react";
 import { Composition, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
+import { FlashReel, FlashProps, flashFrames } from "./flash/Flash";
+import flashDefault from "./flash/default.json";
 import { Case01Cover } from "./reels/case01/Cover";
 import { Case01Reel } from "./reels/case01/Reel";
 import { totalFrames as case01Frames } from "./reels/case01/timeline";
@@ -287,6 +289,14 @@ export const Root: React.FC = () => (
     <Composition id="Case35Cover" component={Case35Cover} durationInFrames={1} {...V} />
     <Composition id="Case36" component={Case36Reel} durationInFrames={case36Frames} {...V} />
     <Composition id="Case36Cover" component={Case36Cover} durationInFrames={1} {...V} />
+    <Composition
+      id="Flash"
+      component={FlashReel}
+      durationInFrames={300}
+      {...V}
+      defaultProps={flashDefault as unknown as FlashProps}
+      calculateMetadata={({ props }) => ({ durationInFrames: flashFrames(props as FlashProps) })}
+    />
     <Composition id="CastTest" component={CastTest} durationInFrames={300} {...V} />
     <Composition id="DoctorTest" component={DoctorTest} durationInFrames={300} {...V} />
   </>

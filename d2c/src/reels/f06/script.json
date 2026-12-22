@@ -1,0 +1,195 @@
+{
+ "id": "f06-offline",
+ "tag": "D2C STORY",
+ "series": "story",
+ "post": {
+  "title": "Online brand, dukaan mein tez growth",
+  "hook": "Online se shuru hua brand, ab dukaanon mein zyada tez badh raha hai.",
+  "sources": [
+   "Honasa Consumer (Mamaearth) Q2 FY27 results via Inc42, 6 Nov 2026: revenue ₹731.2 Cr, up 35.9% YoY",
+   "growwwtech.com State of Indian D2C 2026: Honasa reports general-trade secondary sales and modern-trade offtake grew 40% vs 20% in ecommerce (company's claim)"
+  ],
+  "caption": "Online se shuru hua brand, ab dukaanon mein zyada tez badh raha hai. 🏪\n\nMamaearth ki parent company Honasa, July–September 2026:\n📈 Revenue ₹731.2 crore, 35.9% upar\n🏪 Company ke hisaab se dukaanon wali sale 40% badhi\n💻 Online 20%\n\nSabak: online brand banata hai, bada scale aksar dukaan ki shelf se aata hai.\n\nShuruaat chhoti karo:\n✅ Apne shahar ki 10 dukaanein\n✅ Repeat order dekho\n✅ Phir badhao\n\n👇 Apne co-founder ko bhejo.\n\nSource: Honasa Q2 FY27 results (Inc42), Growwwtech report, Nov 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #Retail"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online se shuru hua brand, ab *dukaanon mein *zyada_tez badh raha hai.",
+     "voice": "ऑनलाइन से शुरू हुआ ब्रांड, अब दुकानों में ज़्यादा तेज़ बढ़ रहा है।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Online brand"
+    },
+    {
+     "text": "DUKAAN MEIN TEZ",
+     "kind": "green"
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "GROWTH · JUL TO SEP 2026",
+    "bars": [
+     {
+      "label": "Dukaan",
+      "value": "40%",
+      "frac": 0.8,
+      "color": "green",
+      "cue": "dukaanon"
+     },
+     {
+      "label": "Online",
+      "value": "20%",
+      "frac": 0.4,
+      "color": "violet",
+      "cue": "zyada tez"
+     }
+    ]
+   },
+   "punch": [
+    "dukaanon"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Mamaearth ki parent company *Honasa. July se September mein revenue *₹731_crore|saat_sau_ikattees_crore, *36%|chhattees_percent upar.",
+     "voice": "ममाअर्थ की पैरेंट कंपनी होनासा। जुलाई से सितंबर में रेवेन्यू सात सौ इकत्तीस करोड़, छत्तीस परसेंट ऊपर।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "RESULTS · JUL TO SEP 2026",
+    "title": "Honasa (Mamaearth): revenue ₹731.2 Cr, 35.9% upar",
+    "source": "Honasa Q2 FY27 results, via Inc42"
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Company ke hisaab se, *dukaanon wali sale *40%|chaalis_percent badhi. Online sirf *20%|bees_percent.",
+     "voice": "कंपनी के हिसाब से, दुकानों वाली सेल चालीस परसेंट बढ़ी। ऑनलाइन सिर्फ़ बीस परसेंट।"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "title": "COMPANY KE HISAAB SE",
+    "left": {
+     "label": "Dukaan wali sale",
+     "value": "+40%",
+     "color": "green",
+     "cue": "40%"
+    },
+    "right": {
+     "label": "Online sale",
+     "value": "+20%",
+     "color": "violet",
+     "cue": "20%"
+    }
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 660,
+    "y": 1080,
+    "s": 0.38,
+    "react": {
+     "cue": "20%",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Sabak? Online *brand banata hai. Lekin *bada_scale aksar dukaan ki *shelf se aata hai.",
+     "voice": "सबक़? ऑनलाइन ब्रांड बनाता है। लेकिन बड़ा स्केल अक्सर दुकान की शेल्फ़ से आता है।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "Online brand banata hai",
+    "sub": "bada scale aksar dukaan ki shelf se",
+    "cue": "brand"
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Shuruaat chhoti karo. *10_dukaanein|das_dukaanein, apne shahar mein. *Repeat dekho, phir *badhao.",
+     "voice": "शुरुआत छोटी करो। दस दुकानें, अपने शहर में। रिपीट देखो, फिर बढ़ाओ।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "CHHOTA SHURU KARO",
+    "items": [
+     {
+      "text": "Apne shahar ki 10 dukaanein",
+      "cue": "10 dukaanein"
+     },
+     {
+      "text": "Repeat order dekho",
+      "cue": "repeat"
+     },
+     {
+      "text": "Phir badhao",
+      "cue": "badhao"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

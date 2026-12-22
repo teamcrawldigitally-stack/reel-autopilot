@@ -1,0 +1,198 @@
+{
+ "id": "f08-funding",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "Funding wale brands mein 1 cheez common",
+  "hook": "Haal mein jin D2C brands ko paisa mila, teeno mein ek cheez common thi.",
+  "sources": [
+   "startupfox.in: Skillmatics (14 Dec 2026) ₹600 Cr round led by Premji Invest, FY26 revenue ₹659 Cr, profit ₹17.57 Cr; Nootie (21 Dec 2026) ₹11.3 Cr, run rate above ₹33 Cr, profitable; Zavya (23 Nov 2026) ₹22.6 Cr, EBITDA-profitable"
+  ],
+  "caption": "Haal mein jin D2C brands ko paisa mila, teeno mein ek cheez common thi. 💰\n\n🎲 Skillmatics (14 Dec): FY26 revenue ₹659 Cr, profit ₹17.57 Cr. ₹600 Cr ka round.\n🥜 Nootie (21 Dec): ₹33 Cr+ run rate, profitable.\n💍 Zavya (23 Nov): EBITDA profitable.\n\nCommon cheez: PROFIT. Sirf sale nahi, kamaai bhi.\n\nFunding chahiye? Pehle har order ka munafa theek karo.\n\n👇 Apne co-founder ko bhejo.\n\nSource: startupfox.in, Nov–Dec 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #StartupFunding"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Haal mein jin D2C|dee_too_see brands ko *paisa mila, teeno mein *ek_cheez *common thi.",
+     "voice": "हाल में जिन डी टू सी ब्रांड्स को पैसा मिला, तीनों में एक चीज़ कॉमन थी।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Funding mili, teeno mein"
+    },
+    {
+     "text": "1 CHEEZ COMMON",
+     "kind": "red"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "NOV TO DEC 2026 · D2C FUNDING",
+    "value": "?",
+    "size": 240,
+    "cue": "common"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "shrug",
+    "mood": "shock",
+    "x": 660,
+    "y": 1060,
+    "s": 0.4
+   },
+   "punch": [
+    "common"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Skillmatics. Toys aur games. FY26|ef_why_chhabbees revenue *₹659_crore|chhe_sau_unsath_crore. Profit *₹17.57_crore|satrah_point_paanch_saat_crore.",
+     "voice": "स्किलमैटिक्स। टॉयज़ और गेम्स। एफ़ वाई छब्बीस रेवेन्यू छह सौ उनसठ करोड़। प्रॉफ़िट सत्रह पॉइंट पांच सात करोड़।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "math",
+    "title": "SKILLMATICS · FY26 · ₹600 CR ROUND (14 DEC)",
+    "rows": [
+     {
+      "label": "Revenue",
+      "value": "₹659 Cr",
+      "cue": "₹659 crore"
+     }
+    ],
+    "total": {
+     "label": "Profit",
+     "value": "₹17.57 Cr",
+     "color": "green",
+     "cue": "₹17.57 crore"
+    }
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Nootie. ₹33_crore|taintees_crore se zyada ka run rate, aur *profitable. *Zavya, pichhle mahine. *EBITDA|ebitda profitable.",
+     "voice": "नूटी। तैंतीस करोड़ से ज़्यादा का रन रेट, और प्रॉफ़िटेबल। ज़ाव्या, पिछले महीने। एबिटडा प्रॉफ़िटेबल।"
+    }
+   ],
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "AUR BHI",
+    "items": [
+     {
+      "text": "Skillmatics · profit ₹17.57 Cr",
+      "cue": "zz"
+     },
+     {
+      "text": "Nootie · profitable",
+      "cue": "profitable"
+     },
+     {
+      "text": "Zavya · EBITDA profitable",
+      "cue": "ebitda"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Common cheez? *Profit. Sirf sale nahi, *kamaai bhi.",
+     "voice": "कॉमन चीज़? प्रॉफ़िट। सिर्फ़ सेल नहीं, कमाई भी।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "PROFIT",
+    "sub": "sirf sale nahi, kamaai bhi",
+    "color": "green",
+    "cue": "profit"
+   },
+   "punch": [
+    "profit"
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "*Funding chahiye? Toh pehle *har_order ka *munafa theek karo.",
+     "voice": "फ़ंडिंग चाहिए? तो पहले हर ऑर्डर का मुनाफ़ा ठीक करो।"
+    }
+   ],
+   "visual": {
+    "type": "math",
+    "title": "HAR ORDER KA MUNAFA · MAAN LO",
+    "rows": [
+     {
+      "label": "Order",
+      "value": "₹999",
+      "cue": "funding"
+     },
+     {
+      "label": "Maal + ad + shipping",
+      "value": "₹870",
+      "color": "red",
+      "cue": "har order"
+     }
+    ],
+    "total": {
+     "label": "Munafa",
+     "value": "₹129",
+     "color": "green",
+     "cue": "munafa"
+    }
+   },
+   "maanLo": true
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

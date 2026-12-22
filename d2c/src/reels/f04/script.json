@@ -1,0 +1,208 @@
+{
+ "id": "f04-threads",
+ "tag": "META ADS NEWS",
+ "series": "news",
+ "post": {
+  "title": "Aapka ad Threads pe bhi chal raha hai",
+  "hook": "Meta pe ads chalate ho? Aapka ad shayad Threads pe bhi chal raha hai.",
+  "sources": [
+   "Meta Help Center as summarised by aureliusmedia.co (Dec 2026): Advantage+ placements select the Threads feed by default; placement selection leaving the ad set level (documented 12 Oct)",
+   "ecollectivedigital.co.uk (Nov 2026): advertisers opted in to Threads feed placement by default"
+  ],
+  "caption": "Meta pe ads chalate ho? Aapka ad shayad Threads pe bhi chal raha hai. 🧵\n\n📌 Advantage+ placements mein Threads feed ab default on hai\n📌 Ad set level pe placement chunne ka option dheere dheere hat raha hai\n\nKya karo:\n✅ Jo jagah kabhi nahi chahiye, account level placement controls mein band karo\n✅ Har hafte breakdown mein Threads ka kharcha aur sale dekho\n\n👇 Apne ads wale ko bhejo.\n\nSource: Meta Help Center via Aurelius Media & eCollective Digital, Dec 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #MetaAds"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Meta pe *ads chalate ho? Aapka ad shayad *Threads pe bhi chal raha hai.",
+     "voice": "मेटा पे ऐड्स चलाते हो? आपका ऐड शायद थ्रेड्स पे भी चल रहा है।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Aapka Meta ad"
+    },
+    {
+     "text": "THREADS PE BHI?",
+     "kind": "violet"
+    }
+   ],
+   "visual": {
+    "type": "chips",
+    "title": "AAPKE AD KI JAGAH",
+    "items": [
+     {
+      "text": "Facebook",
+      "cue": "zz1"
+     },
+     {
+      "text": "Instagram",
+      "cue": "zz2"
+     },
+     {
+      "text": "Threads",
+      "color": "red",
+      "cue": "threads"
+     }
+    ]
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1030,
+    "s": 0.42,
+    "react": {
+     "cue": "threads",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   },
+   "punch": [
+    "threads"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Meta ke help center ke mutaabik, *Advantage+|advantage_plus placements mein *Threads_feed ab *default on hai.",
+     "voice": "मेटा के हेल्प सेंटर के मुताबिक़, ऐडवांटेज प्लस प्लेसमेंट्स में थ्रेड्स फ़ीड अब डिफ़ॉल्ट ऑन है।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "switch",
+    "label": "Threads feed",
+    "sub": "Advantage+ placements · default",
+    "startOn": true,
+    "cue": "default"
+   },
+   "stamp": {
+    "text": "DEFAULT ON",
+    "cue": "default",
+    "color": "violet",
+    "x": 280,
+    "y": 900,
+    "size": 84
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Aur *ad_set level pe placement chunne ka option, *dheere_dheere hat raha hai.",
+     "voice": "और ऐड सेट लेवल पे प्लेसमेंट चुनने का ऑप्शन, धीरे धीरे हट रहा है।"
+    }
+   ],
+   "visual": {
+    "type": "news",
+    "kicker": "META ADS · OCT TO DEC 2026",
+    "title": "Ad set level pe placement choice dheere dheere hat raha hai",
+    "source": "Meta Help Center, via Aurelius Media, Dec 2026"
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Kya karo? Jo jagah *kabhi nahi chahiye, use *account_level placement controls mein band karo.",
+     "voice": "क्या करो? जो जगह कभी नहीं चाहिए, उसे अकाउंट लेवल प्लेसमेंट कंट्रोल्स में बंद करो।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "KYA KARO",
+    "items": [
+     {
+      "text": "Account level placement controls",
+      "cue": "account level"
+     },
+     {
+      "text": "Bekaar jagah yahin band karo",
+      "cue": "band"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aur har hafte *breakdown mein dekho, *Threads pe kitna kharch hua, aur kitni *sale aayi.",
+     "voice": "और हर हफ़्ते ब्रेकडाउन में देखो, थ्रेड्स पे कितना ख़र्च हुआ, और कितनी सेल आई।"
+    }
+   ],
+   "visual": {
+    "type": "math",
+    "title": "HAR HAFTE · BREAKDOWN › PLACEMENT",
+    "rows": [
+     {
+      "label": "Threads pe kharcha",
+      "value": "₹ ?",
+      "color": "red",
+      "cue": "threads"
+     },
+     {
+      "label": "Threads se sale",
+      "value": "₹ ?",
+      "color": "green",
+      "cue": "sale"
+     }
+    ]
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1000,
+    "s": 0.42
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
