@@ -35,6 +35,8 @@ import { FLATSTORY25_FRAMES, FlatStory25, FlatStory25Cover } from "./flat/FlatSt
 import { FLATSTORY26_FRAMES, FlatStory26, FlatStory26Cover } from "./flat/FlatStory26";
 import { FLATSTORY27_FRAMES, FlatStory27, FlatStory27Cover } from "./flat/FlatStory27";
 import { FLATSTORY28_FRAMES, FlatStory28, FlatStory28Cover } from "./flat/FlatStory28";
+import { FLATSTORY30_FRAMES, FlatStory30, FlatStory30Cover } from "./flat/FlatStory30";
+import { FLATSTORY29_FRAMES, FlatStory29, FlatStory29Cover } from "./flat/FlatStory29";
 import { FLATSTORY22_FRAMES, FlatStory22, FlatStory22Cover } from "./flat/FlatStory22";
 
 const fonts: [string, string, string][] = [
@@ -109,6 +111,10 @@ export const Root: React.FC = () => (
     <Composition id="FlatStory16Cover" component={FlatStory16Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory22" component={FlatStory22} durationInFrames={FLATSTORY22_FRAMES} {...V} />
     <Composition id="FlatStory22Cover" component={FlatStory22Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory29" component={FlatStory29} durationInFrames={FLATSTORY29_FRAMES} {...V} />
+    <Composition id="FlatStory29Cover" component={FlatStory29Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory30" component={FlatStory30} durationInFrames={FLATSTORY30_FRAMES} {...V} />
+    <Composition id="FlatStory30Cover" component={FlatStory30Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory28" component={FlatStory28} durationInFrames={FLATSTORY28_FRAMES} {...V} />
     <Composition id="FlatStory28Cover" component={FlatStory28Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory27" component={FlatStory27} durationInFrames={FLATSTORY27_FRAMES} {...V} />

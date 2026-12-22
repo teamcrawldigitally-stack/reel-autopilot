@@ -1,0 +1,110 @@
+{
+ "id": "story31",
+ "ep": 36,
+ "title": "Nectar first, poison later",
+ "style": "flat",
+ "voice": {
+  "speaker": "girish_hi_devotional",
+  "model": "bulbul:v4-flash",
+  "pace": 1.1,
+  "lang": "hi-IN",
+  "note": "Sanskrit lines (sa: true) at pace 1.0 (0.9 where noted in facts)"
+ },
+ "timing": {
+  "gap": 0.08,
+  "tail": 0.14,
+  "endHold": 0.6
+ },
+ "facts": "18.38 विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्। परिणामे विषमिव तत्सुखं राजसं स्मृतम्॥ 18.37 यत्तदग्रे विषमिव परिणामेऽमृतोपमम्। तत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम्॥ (checked vs vedabase, holy-bhagavad-gita.org). Reels/exercise examples and the 10-minute tip are ours. STT (sa-IN) check 22 Dec: s3_2 passed at 1.0; s3_0 voiced from the spelling 'संयोगाद्, यत्तदग्रेमृतोपमम्' at 0.9 (the avagraha came out as 'इ' at 1.0); s4_0 voiced from 'यत्तदग्रे विषमिव। परिणामेमृतोपमम्' at 1.0 (avagraha elided, विषमिव kept whole); both passed. Screen text keeps the standard spelling.",
+ "scenes": [
+  {
+   "id": "s1",
+   "lines": [
+    {
+     "voice": "जो चीज़ पहले अमृत लगे, वो बाद में ज़हर बनती है।"
+    },
+    {
+     "voice": "कृष्ण ने सुख के दो रूप बताए थे।"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "lines": [
+    {
+     "voice": "गीता, अध्याय अठारह, श्लोक सैंतीस और अड़तीस।"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "lines": [
+    {
+     "voice": "विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्।",
+     "sa": true
+    },
+    {
+     "voice": "इंद्रियों का सुख, शुरू में अमृत जैसा लगता है,"
+    },
+    {
+     "voice": "परिणामे विषमिव।",
+     "sa": true
+    },
+    {
+     "voice": "पर आख़िर में ज़हर बन जाता है।"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "lines": [
+    {
+     "voice": "यत्तदग्रे विषमिव, परिणामेऽमृतोपमम्।",
+     "sa": true
+    },
+    {
+     "voice": "और जो शुरू में ज़हर लगे, पर आख़िर में अमृत बने, वही सात्त्विक सुख है।"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "lines": [
+    {
+     "voice": "रात भर रील्स, सुबह भारी सिर।"
+    },
+    {
+     "voice": "सुबह की कसरत, दिन भर हल्का मन।"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "lines": [
+    {
+     "voice": "आज एक ऐसा काम चुनो, जो पहले ज़हर लगे।"
+    },
+    {
+     "voice": "बस दस मिनट करो।"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "lines": [
+    {
+     "voice": "ये रील उसे भेजो, जो रात भर फ़ोन चलाता है।"
+    },
+    {
+     "voice": "और कमेंट में लिखो, अमृत।"
+    },
+    {
+     "voice": "कल की कहानी, आलस आता कहाँ से है?"
+    },
+    {
+     "voice": "गीता का अगला श्लोक मिस न हो, तो फॉलो करो।"
+    }
+   ]
+  }
+ ]
+}
