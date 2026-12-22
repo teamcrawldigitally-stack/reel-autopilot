@@ -35,6 +35,11 @@ import { FLATSTORY25_FRAMES, FlatStory25, FlatStory25Cover } from "./flat/FlatSt
 import { FLATSTORY26_FRAMES, FlatStory26, FlatStory26Cover } from "./flat/FlatStory26";
 import { FLATSTORY27_FRAMES, FlatStory27, FlatStory27Cover } from "./flat/FlatStory27";
 import { FLATSTORY28_FRAMES, FlatStory28, FlatStory28Cover } from "./flat/FlatStory28";
+import { FLATSTORY35_FRAMES, FlatStory35, FlatStory35Cover } from "./flat/FlatStory35";
+import { FLATSTORY34_FRAMES, FlatStory34, FlatStory34Cover } from "./flat/FlatStory34";
+import { FLATSTORY33_FRAMES, FlatStory33, FlatStory33Cover } from "./flat/FlatStory33";
+import { FLATSTORY32_FRAMES, FlatStory32, FlatStory32Cover } from "./flat/FlatStory32";
+import { FLATSTORY31_FRAMES, FlatStory31, FlatStory31Cover } from "./flat/FlatStory31";
 import { FLATSTORY30_FRAMES, FlatStory30, FlatStory30Cover } from "./flat/FlatStory30";
 import { FLATSTORY29_FRAMES, FlatStory29, FlatStory29Cover } from "./flat/FlatStory29";
 import { FLATSTORY22_FRAMES, FlatStory22, FlatStory22Cover } from "./flat/FlatStory22";
@@ -115,6 +120,16 @@ export const Root: React.FC = () => (
     <Composition id="FlatStory29Cover" component={FlatStory29Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory30" component={FlatStory30} durationInFrames={FLATSTORY30_FRAMES} {...V} />
     <Composition id="FlatStory30Cover" component={FlatStory30Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory31" component={FlatStory31} durationInFrames={FLATSTORY31_FRAMES} {...V} />
+    <Composition id="FlatStory31Cover" component={FlatStory31Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory32" component={FlatStory32} durationInFrames={FLATSTORY32_FRAMES} {...V} />
+    <Composition id="FlatStory32Cover" component={FlatStory32Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory33" component={FlatStory33} durationInFrames={FLATSTORY33_FRAMES} {...V} />
+    <Composition id="FlatStory33Cover" component={FlatStory33Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory34" component={FlatStory34} durationInFrames={FLATSTORY34_FRAMES} {...V} />
+    <Composition id="FlatStory34Cover" component={FlatStory34Cover} durationInFrames={1} {...V} />
+    <Composition id="FlatStory35" component={FlatStory35} durationInFrames={FLATSTORY35_FRAMES} {...V} />
+    <Composition id="FlatStory35Cover" component={FlatStory35Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory28" component={FlatStory28} durationInFrames={FLATSTORY28_FRAMES} {...V} />
     <Composition id="FlatStory28Cover" component={FlatStory28Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory27" component={FlatStory27} durationInFrames={FLATSTORY27_FRAMES} {...V} />

@@ -15,7 +15,7 @@
   "tail": 0.14,
   "endHold": 0.6
  },
- "facts": "2.66 नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना। न चाभावयतः शान्तिरशान्तस्य कुतः सुखम्॥ अयुक्त = one whose mind is not controlled; भावना rendered as ध्यान (meditation/contemplation), as in many Hindi translations. 'Three words' = अशान्तस्य कुतः सुखम्. Year-end 10-minute sit is ours.",
+ "facts": "2.66 नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना। न चाभावयतः शान्तिरशान्तस्य कुतः सुखम्॥ अयुक्त = one whose mind is not controlled; भावना rendered as ध्यान (meditation/contemplation), as in many Hindi translations. 'Three words' = अशान्तस्य कुतः सुखम्. Year-end 10-minute sit is ours. Voice note: s4 says the pausa form 'न चाभावयतः शान्तिः' because the line is split before अशान्तस्य; the screen shows the joined text. STT (sa-IN) check 22 Dec: s3_0, s4_0, s5_0 passed at 1.0.",
  "scenes": [
   {
    "id": "s1",
@@ -52,7 +52,7 @@
    "id": "s4",
    "lines": [
     {
-     "voice": "न चाभावयतः शान्तिर्।",
+     "voice": "न चाभावयतः शान्तिः।",
      "sa": true
     },
     {

@@ -15,7 +15,7 @@
   "tail": 0.14,
   "endHold": 0.6
  },
- "facts": "2.58 यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः। इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता॥ (sthitaprajna section). The phone reading and the phone-in-another-room tip are ours.",
+ "facts": "2.58 यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः। इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता॥ (sthitaprajna section). The phone reading and the phone-in-another-room tip are ours. STT (sa-IN) check 22 Dec: s3_0 and s4_0 passed at 1.0.",
  "scenes": [
   {
    "id": "s1",
