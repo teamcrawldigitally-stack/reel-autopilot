@@ -100,7 +100,7 @@ const S3: React.FC = () => {
       <Title lines={[{ t: "PLEASURE OF THE SENSES:" }, { t: "SWEET AT FIRST…", c: GOLD }]} at="इंद्रियों-2" out="परिणामे-4" size={110} />
       <Label title="परिणामे विषमिव" refx="भगवद् गीता 18.38" at="परिणामे" x={60} y={200} rot={1.5} size={96} seed="b" />
       <Title lines={[{ t: "POISON" }, { t: "AT THE END.", c: GOLD }]} at="पर#2-2" top={480} size={140} />
-      {f >= q("पर", 2) && <Tag text="RAJASIC" at={q("पर", 2)} color={C.red} />}
+      {f >= q("पर#2") && <Tag text="RAJASIC" at={q("पर#2")} color={C.red} />}
     </>
   );
 };
@@ -137,7 +137,7 @@ const Panel: React.FC<{ y: number; at: number; night?: boolean; children: React.
 const S5: React.FC = () => {
   const f = useCurrentFrame();
   const q = useQ();
-  const a = 0, b = q("सुबह", 2) - 4;
+  const a = 0, b = q("सुबह#2") - 4;
   return (
     <>
       <Bg dark />
