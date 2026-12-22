@@ -10,7 +10,7 @@
     "from": "22:30",
     "to": "11:00"
   },
-  "schedule": "2 reels a day from 23 Dec 2026 (Claude, after Akshay asked on 22 Dec for more content and more views): normal posts 12:57 PM and 6:57 PM IST; trial copies 3 hours later when Instagram allows them. quietHours (10:30 PM - 11 AM IST) stops late GitHub runs from posting at night. The daily news task (10:37 AM IST) puts a same-day reel first in the queue.",
+  "schedule": "2 reels a day from 23 Dec 2026 (Claude, after Akshay asked on 22 Dec for more content and more views): normal posts 12:57 PM and 6:57 PM IST; trial copies 3 hours later when Instagram allows them. postWindowIST stops late GitHub runs from posting at night. The daily news task (10:37 AM IST) puts a same-day reel first in the queue.",
   "trialCopy": {
     "enabled": true,
     "graduation": "SS_PERFORMANCE",
@@ -738,6 +738,72 @@
       "sources": [
         "Example numbers (maan lo)"
       ]
+    },
+    {
+      "id": "56-f02-ailabel",
+      "title": "D2C NEWS · AI content pe label nahi, toh reach gayi",
+      "video": "56-f02-ailabel.mp4",
+      "caption": "AI se reel ya product photo banate ho? Ye zaroor dekho. 🤖\n\n2 December 2026 se Instagram ne AI label ka rule sakht kiya hai: asli jaisi dikhne wali AI photo, video ya awaaz pe label nahi, toh woh naye logon ko recommend hona band ho sakta hai.\n\n✅ Post karte waqt AI label wala option on karo\n✅ AI UGC videos aur AI model wali product photos pe khaas dhyaan\n✅ Label lagi post recommend hone layak rehti hai\n\n👇 Apni content team ko bhejo.\n\nSource: Instagram update roundups, Dec 2026 (akglobalconnect, chatplace).\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #InstagramUpdate",
+      "audioName": "D2C Founders · D2C NEWS · AI content pe label nahi, toh reach gayi",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "news",
+      "hook": "AI se ad ya reel banate ho? Label nahi lagaya, toh reach ja sakti hai.",
+      "sources": [
+        "Instagram AI labelling enforcement from 2 Dec 2026, as reported by akglobalconnect.com (Dec 2026) and blog.chatplace.io (Dec 2026)"
+      ]
+    },
+    {
+      "id": "57-f05-cake",
+      "title": "D2C STORY · Cake brand ke 45 dark stores",
+      "video": "57-f05-cake.mp4",
+      "caption": "Cake bechne wale brand ne 45 dark stores khol diye. 🎂\n\nNoida ka Creme Castle. 15 Dec 2026 ko $5 million ki Series A mili.\n\nModel:\n✅ 1 central kitchen\n✅ 6 markets mein 45 dark stores\n✅ Cake jaldi pahunchta hai\n\nCompany ke mutaabik, 2024 ke seed round ke baad mahine ki revenue lagbhag 10 guna.\n\nSeekh: jo cheez log turant chahte hain, wahan speed hi brand hai.\n\n👇 Apne co-founder ko bhejo.\n\nSource: startupfox.in, 15 Dec 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #StartupIndia",
+      "audioName": "D2C Founders · D2C STORY · Cake brand ke 45 dark stores",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "story",
+      "hook": "Cake bechne wale brand ne 45 dark stores khol diye.",
+      "sources": [
+        "startupfox.in, 15 Dec 2026: Creme Castle raises $5M Series A led by Sharrp Ventures; 45 dark stores across six markets supplied from a central kitchen; monthly revenue grown nearly tenfold since its 2024 seed round (company's statement)"
+      ]
+    },
+    {
+      "id": "58-f10-cac",
+      "title": "PAISA MATH · ₹499 ka product, ₹520 ka ad",
+      "video": "58-f10-cac.mp4",
+      "caption": "₹499 ka product. Ek order laane mein ₹520 ka ad. 😬\n\n(Example numbers, maan lo)\nGalti ad mein nahi. Order chhota hai.\n\n✅ Combo do: 2 piece ₹899. Ad wahi ₹520, order ab ₹899\n✅ ₹599 se upar free shipping\n✅ Order bada = ad ka bojh halka\n\n👇 Us dost ko bhejo jo ads pe paisa jala raha hai.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #MetaAds",
+      "audioName": "D2C Founders · PAISA MATH · ₹499 ka product, ₹520 ka ad",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "math",
+      "hook": "₹499 ka product. Ek order laane mein ₹520 ka ad.",
+      "sources": [
+        "Example numbers (maan lo)"
+      ]
+    },
+    {
+      "id": "59-f07-qcomm",
+      "title": "D2C 2027 · 2027 ka sabse bada D2C game",
+      "video": "59-f07-qcomm.mp4",
+      "caption": "2027 mein D2C ka sabse bada game? 10 minute delivery. ⚡\n\nBain ke mutaabik, aane wale 5 saal mein online ki nayi growth ka 45–50% quick commerce se aayega.\n\nExample: D2C brand Nootie ne quick commerce pe 28 lakh+ units beche, aur woh profitable hai (startupfox, 21 Dec 2026).\n\nPar dhyaan do:\n❌ Margin kam, ads ka kharcha alag\n✅ Saare products mat daalo\n✅ Sirf 2–3 best sellers jo log baar baar khareedte hain\n\n👇 Apne co-founder ko bhejo.\n\nSources: Bain via Clickpost; startupfox.in.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #QuickCommerce",
+      "audioName": "D2C Founders · D2C 2027 · 2027 ka sabse bada D2C game",
+      "thumbOffsetMs": 700,
+      "look": "cartoon",
+      "type": "flash",
+      "series": "news",
+      "hook": "2027 mein D2C ka sabse bada game? 10 minute delivery.",
+      "sources": [
+        "Bain & Company projection via Clickpost India D2C statistics (Nov 2026): quick commerce to supply 45–50% of incremental e-retail GMV over the next five years; already 16–17% of e-commerce GMV",
+        "startupfox.in, 21 Dec 2026: Nootie raises ₹11.3 Cr; profitable; 28 lakh+ units sold via quick commerce",
+        "growwwtech.com: quick commerce becomes a margin decision, brands choose fewer SKUs"
+      ]
     }
+  ],
+  "postWindowIST": [
+    "11:00",
+    "22:30"
   ]
 }
