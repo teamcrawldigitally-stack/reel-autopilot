@@ -12,6 +12,7 @@ import path from "node:path";
 import { hostVideo } from "./host-video.mjs";
 import { account, canUploadDirectly, loadToken, prepareReel, publishContainer, publishingQuota, recentMedia, refreshTokenIfDue } from "./instagram.mjs";
 import { localDate, log, readJson, ROOT, writeJson } from "./lib.mjs";
+import { inQuietHours } from "./quiet-hours.mjs";
 
 const args = process.argv.slice(2);
 const page = args[args.indexOf("--page") + 1] || "astro24x7";
@@ -55,6 +56,10 @@ const summary = (lines) => {
 
 const main = async () => {
   if (manifest.paused && !dryRun) return summary([`Paused: queue/${page}/manifest.json has "paused": true. Nothing posted.`]);
+  // Quiet hours (manifest "quietHours"): late-running scheduled backups must not post at night. --force (post-now) is not held.
+  const now = process.env.POST_QUEUE_NOW ? new Date(process.env.POST_QUEUE_NOW) : new Date();
+  if (!force && !dryRun && inQuietHours(manifest.quietHours, now))
+    return summary([`Quiet hours: queue/${page} posts nothing between ${manifest.quietHours.from} and ${manifest.quietHours.to} IST. Nothing posted; a later run will post it.`]);
   const trial = manifest.trialCopy ?? {};
   if (kind === "trial" && !trial.enabled) return summary([`Trial copies are off (queue/${page}/manifest.json → trialCopy.enabled). Nothing to do.`]);
   const perDay = Math.max(1, Number(manifest.perDay) || 1);

@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Daily Instagram Reel autopilot: research -> script -> voiceover -> Remotion render -> post",
   "scripts": {
+    "test": "node --test tests/*.test.mjs && python3 tests/test_holdms.py && python3 tests/test_cue_words.py",
     "daily": "node pipeline/run-daily.mjs",
     "dry-run": "node pipeline/run-daily.mjs --dry-run",
     "sample": "node pipeline/run-daily.mjs --dry-run --script samples/sample-script.json",

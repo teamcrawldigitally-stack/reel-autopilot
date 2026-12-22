@@ -7,7 +7,12 @@
   "captionCta": "📩 फ़्री कुंडली रिपोर्ट के लिए हमें DM कीजिए।",
   "shareToFeed": true,
   "perDay": 1,
-  "schedule": "From 23 Dec 2026 to 3 Jan 2027 (Akshay, 22 Dec): one 2027 reel a day, items 54-65, each with notBefore = its date; normal post 12:47 PM IST + trial copy 3:47 PM IST, perDay 1. Teasers say 'कल', so the dates follow one after another. Before that: from Mon 30 Nov 2026 (Akshay, 29 Nov) 1 reel a day.",
+  "quietHours": {
+    "from": "23:00",
+    "to": "11:00",
+    "note": "Akshay, 23 Dec 2026: no posting between 11 PM and 11 AM IST. Late GitHub backup runs used to post just after midnight; they now wait for the next run after 11 AM. post-now (--force) is not held."
+  },
+  "schedule": "From 23 Dec 2026 to 3 Jan 2027 (Akshay, 22 Dec): one 2027 reel a day, items 54-65, each with notBefore = its date; normal post 12:47 PM IST + trial copy 3:47 PM IST, perDay 1. Teasers say 'कल', so the dates follow one after another. Before that: from Mon 30 Nov 2026 (Akshay, 29 Nov) 1 reel a day. Quiet hours 11 PM - 11 AM IST from 23 Dec (see quietHours).",
   "trialCopy": {
     "enabled": true,
     "graduation": "SS_PERFORMANCE",
