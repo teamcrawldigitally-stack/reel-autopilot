@@ -109,7 +109,9 @@ export const GocharKundli: React.FC<{
         <line x1={100} y1={-100} x2={-100} y2={100} stroke={C.ink} strokeWidth="2.6" />
         <polygon points="0,-100 100,0 0,100 -100,0" fill="none" stroke={C.ink} strokeWidth="2.6" />
         {Array.from({ length: 12 }, (_, i) => i + 1).map((h) => {
-          const [lx, ly] = ANCHOR[h];
+          const [lx, ly0] = ANCHOR[h];
+          // side triangles holding two chips: lift the rashi name above the upper chip
+          const ly = [3, 5, 9, 11].includes(h) && (total[h] ?? 0) > 1 ? ly0 - 10 : ly0;
           const on = (lit[h] ?? 0) > 0.5;
           return (
             <text key={h} x={lx} y={ly + 3} textAnchor="middle" fontFamily={font} fontWeight={700} fontSize={8.6} fill={on ? C.white : C.ink}>
