@@ -4,6 +4,7 @@ import { interpolate, useCurrentFrame, useVideoConfig } from "remotion";
 import { findWordFrame, W } from "../astro/parts";
 import { Crescent, DottedLine, Dumbbell, Key, Kundli, Mars, Saturn, Sun } from "./ink";
 import { paper, rgba } from "./theme";
+import { GocharKundli, GocharSpec } from "../shared/gochar";
 
 const C = paper.colors;
 const F = paper.fonts;
@@ -27,7 +28,7 @@ export type PaperScene = {
   lifeWord?: string;
   trainerWord?: string;
   keys?: { text: string; word: string }[];
-  rows?: { name: string; latin: string; phase: string; word: string }[];
+  rows?: { name: string; latin: string; phase: string; word: string; num?: string }[];
   items?: { name: string; latin: string; word: string }[];
   body?: string;
   teaserTag?: string;
@@ -37,7 +38,8 @@ export type PaperScene = {
   // generic fields (point scene, reusable hook/reveal/cta)
   counter?: string;
   counterOf?: string;
-  emblem?: "kundli" | "sun" | "saturn" | "moon" | "mars" | "aspect" | "rise" | "stat";
+  emblem?: "kundli" | "sun" | "saturn" | "moon" | "mars" | "aspect" | "rise" | "stat" | "gochar";
+  gochar?: GocharSpec;
   aspectLabel?: string;
   bothHot?: boolean;
   emblemWord?: string;
@@ -52,6 +54,7 @@ export type PaperScene = {
   typeLabel?: string;
   typeWords?: string[];
   strip?: { name: string; word?: string; num?: string }[];
+  rowNameSize?: number;
   startMs: number;
   endMs: number;
 };
@@ -369,10 +372,15 @@ export const RevealScene: React.FC<P> = ({ scene, words }) => {
   const rowAt = rows.map((r, i) => useAt(scene, words, r.word, 30 + i * 70)); // eslint-disable-line react-hooks/rules-of-hooks
   const strip = scene.strip ?? [];
   const stripAt = strip.map((t) => useAt(scene, words, t.word, 99999)); // eslint-disable-line react-hooks/rules-of-hooks
+  const n = rows.length;
+  const gapY = n <= 3 ? 270 : n === 4 ? 205 : 166;
+  const top0 = n >= 5 ? 128 : 150;
+  const nameSize = scene.rowNameSize ?? (n <= 3 ? 120 : n === 4 ? 100 : 84);
+  const phaseSize = n <= 3 ? 44 : n === 4 ? 40 : 36;
   return (
     <Stage>
       {strip.length ? (
-        <div style={{ position: "absolute", left: 0, width: 1080, top: 150 + rows.length * 270 + 30, display: "flex", justifyContent: "center", gap: 16 }}>
+        <div style={{ position: "absolute", left: 0, width: 1080, top: 150 + rows.length * gapY + 30, display: "flex", justifyContent: "center", gap: 16 }}>
           {strip.map((t, i) => (
             <div key={i} style={up(frame, 6 + i * 4, 40, 12)}>
               <Tile w={140} h={160} top={t.num ?? `0${i + 1}`} name={t.name} hot={frame >= stripAt[i]} sub={frame >= stripAt[i] ? "नीच" : undefined} />
@@ -391,14 +399,14 @@ export const RevealScene: React.FC<P> = ({ scene, words }) => {
         const on = frame >= at;
         const bar = prog(frame, at + 6, 16);
         return (
-          <div key={i} style={{ position: "absolute", left: 90, top: 150 + i * 270, width: 900, height: 240, ...up(frame, at, 40, 14) }}>
+          <div key={i} style={{ position: "absolute", left: 90, top: top0 + i * gapY, width: 900, height: gapY - 30, ...up(frame, at, 40, 14) }}>
             <div style={{ position: "absolute", left: 0, top: 0, width: 900, height: 5, background: C.ink }} />
-            <div style={{ position: "absolute", left: 0, top: 26, fontFamily: F.display, fontSize: 64, color: on ? C.accent : C.inkSoft, lineHeight: 1 }}>0{i + 1}</div>
-            <div style={{ position: "absolute", left: 120, top: 6, fontFamily: F.head, fontWeight: 800, fontSize: 120, lineHeight: 1.1, color: C.ink }}>{r.name}</div>
-            <div style={{ position: "absolute", right: 0, top: 30 }}>
-              <Small size={24}>{r.latin}</Small>
+            <div style={{ position: "absolute", left: 0, top: n >= 5 ? 18 : 26, fontFamily: F.display, fontSize: n >= 5 ? 52 : 64, color: on ? C.accent : C.inkSoft, lineHeight: 1 }}>{r.num ?? `0${i + 1}`}</div>
+            <div style={{ position: "absolute", left: n >= 5 ? 100 : 120, top: 6, fontFamily: F.head, fontWeight: 800, fontSize: nameSize, lineHeight: 1.1, color: C.ink, whiteSpace: "nowrap" }}>{r.name}</div>
+            <div style={{ position: "absolute", right: 0, top: n >= 5 ? 16 : 30 }}>
+              <Small size={n >= 5 ? 20 : 24}>{r.latin}</Small>
             </div>
-            <div style={{ position: "absolute", right: 0, top: 78, fontFamily: F.head, fontWeight: 800, fontSize: 44, color: C.accent, textAlign: "right" }}>{r.phase}</div>
+            <div style={{ position: "absolute", right: 0, top: n >= 5 ? 50 : n === 4 ? 66 : 78, maxWidth: n <= 3 ? 520 : 440, fontFamily: F.head, fontWeight: 800, fontSize: phaseSize, lineHeight: 1.12, color: C.accent, textAlign: "right" }}>{r.phase}</div>
             {/* which third of the 7½ years */}
             <div style={{ position: "absolute", left: 120, top: 172, width: 780, display: scene.noBars ? "none" : "flex", gap: 10 }}>
               {[0, 1, 2].map((k) => (
@@ -491,6 +499,18 @@ const Emblem: React.FC<{ scene: PaperScene; words: W[]; frame: number; top: numb
   const draw = interpolate(frame, [at - 6, at + 24], [0, 1], { ...clamp, easing: paper.ease.inOut });
   const float = Math.sin(frame / 22) * 5;
   const kind = scene.emblem ?? "saturn";
+  const g = scene.gochar ?? { planets: [] };
+  const gMove = g.planets.map((p, i) => useAt(scene, words, p.moveWord, 18 + i * 8)); // eslint-disable-line react-hooks/rules-of-hooks
+  const gTag = g.planets.map((p, i) => useAt(scene, words, p.tagWord, 26 + i * 8)); // eslint-disable-line react-hooks/rules-of-hooks
+  const gLit = (g.lit ?? []).map((l, i) => useAt(scene, words, l.word, 30 + i * 8)); // eslint-disable-line react-hooks/rules-of-hooks
+  if (kind === "gochar") {
+    const size = g.size ?? 560;
+    return (
+      <Abs x={0} y={top} center>
+        <GocharKundli spec={g} frame={frame} colors={C} moveAt={gMove} tagAt={gTag} litAt={gLit} size={size} shadow={`14px 14px 0 ${rgba(C.ink, 0.9)}`} />
+      </Abs>
+    );
+  }
   if (kind === "kundli") {
     const lit = Object.fromEntries(houses.map((h, i) => [h.house, prog(frame, houseAt[i], 10)]));
     return (
@@ -592,11 +612,11 @@ export const PointScene: React.FC<P> = ({ scene, words }) => {
         </Abs>
       ) : null}
       <Abs x={0} y={headTop} center style={up(frame + 8, 0)}>
-        <Head text={scene.headline ?? ""} size={scene.accent ? 96 : 120} />
+        <Head text={scene.headline ?? ""} size={scene.accent ? ((scene.headline ?? "").length > 18 ? 80 : 96) : 120} />
       </Abs>
       {scene.accent ? (
         <Abs x={0} y={headTop + 118} center style={up(frame + 4, 0)}>
-          <Head text={scene.accent} size={136} color={C.accent} />
+          <Head text={scene.accent} size={scene.accent.length > 18 ? 96 : scene.accent.length > 15 ? 112 : 136} color={C.accent} />
         </Abs>
       ) : null}
       {scene.emblem ? <Emblem scene={scene} words={words} frame={frame} top={emblemTop} /> : null}

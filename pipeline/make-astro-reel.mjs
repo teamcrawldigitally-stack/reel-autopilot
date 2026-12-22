@@ -54,6 +54,10 @@ writeJson(propsPath, props);
 const sampleFile = { AstroReel: "src/astro-sample-props.json", PaperReel: "src/paper-sample-props.json", ToonReel: "src/toon-sample-props.json", DevoReel: "src/devo-sample-props.json" }[comp];
 if (sampleFile) writeJson(path.join(ROOT, sampleFile), props);
 
+if (args.includes("--props-only")) {
+  log(`props in ${path.relative(ROOT, propsPath)} (${(timeline.durationMs / 1000).toFixed(1)}s)`);
+  process.exit(0);
+}
 const browser = process.env.REMOTION_BROWSER ? [`--browser-executable=${process.env.REMOTION_BROWSER}`] : [];
 if (stills) {
   await sh("npx", ["remotion", "render", "src/index.ts", comp, path.join(outDir, "stills"), `--props=${propsPath}`, `--frames=${stills}`, "--image-format=png", "--scale=0.5", ...browser]);
@@ -61,7 +65,7 @@ if (stills) {
 } else {
   const video = path.join(outDir, `${name}.mp4`);
   const raw = path.join(outDir, `${name}.raw.mp4`);
-  await sh("npx", ["remotion", "render", "src/index.ts", comp, raw, `--props=${propsPath}`, "--codec=h264", "--crf=18", "--pixel-format=yuv420p", "--audio-codec=aac", "--audio-bitrate=192k", ...browser]);
+  await sh("npx", ["remotion", "render", "src/index.ts", comp, raw, `--props=${propsPath}`, "--codec=h264", "--crf=18", "--pixel-format=yuv420p", "--audio-codec=aac", "--audio-bitrate=192k", ...browser, ...(process.env.REMOTION_CONCURRENCY ? [`--concurrency=${process.env.REMOTION_CONCURRENCY}`] : [])]);
   // Master the final mix (voice + music + SFX) to -14 LUFS with peaks under -1.5 dB, video untouched.
   await sh("ffmpeg", ["-y", "-v", "error", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", video]);
   fs.rmSync(raw, { force: true });

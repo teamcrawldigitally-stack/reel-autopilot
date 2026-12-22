@@ -7,7 +7,7 @@
   "captionCta": "📩 फ़्री कुंडली रिपोर्ट के लिए हमें DM कीजिए।",
   "shareToFeed": true,
   "perDay": 1,
-  "schedule": "From Mon 30 Nov 2026 (Akshay, 29 Nov): 1 reel a day, normal post 12:47 PM IST + its trial copy 3:47 PM IST (perDay 1, so the 6:47 PM and 9:47 PM runs do nothing). Each Dec reel has notBefore = its calendar date; reels whose hook names a day also have notAfter, so they are skipped rather than posted late. Older notes: Sat 7 Nov Diwali money series used perDay 8 for that day only.",
+  "schedule": "From 23 Dec 2026 to 3 Jan 2027 (Akshay, 22 Dec): one 2027 reel a day, items 54-65, each with notBefore = its date; normal post 12:47 PM IST + trial copy 3:47 PM IST, perDay 1. Teasers say 'कल', so the dates follow one after another. Before that: from Mon 30 Nov 2026 (Akshay, 29 Nov) 1 reel a day.",
   "trialCopy": {
     "enabled": true,
     "graduation": "SS_PERFORMANCE",
@@ -663,6 +663,18 @@
       "type": "gochar",
       "hook": "caution list",
       "notBefore": "2026-12-21"
+    },
+    {
+      "id": "54-shaadi2027",
+      "title": "2027 में इन 3 राशियों के शादी के योग",
+      "video": "54-shaadi2027.mp4",
+      "caption": "💍 2027 में शादी के योग: मकर, कुंभ, मीन\n\nगोचर में गुरु जब आपकी चंद्र राशि से सातवें घर (शादी का घर) में आते हैं, तो शादी की बात आगे बढ़ने के योग बनते हैं।\n\n1️⃣ मकर: 25 जनवरी – 26 जून 2027 (गुरु कर्क में)\n2️⃣ कुंभ: 26 जून – 26 नवंबर 2027 (गुरु सिंह में)\n3️⃣ मीन: 26 नवंबर 2027 से (गुरु कन्या में)\n\n⚠️ गुरु 13 अप्रैल 2027 तक वक्री हैं। शादी सिर्फ़ गोचर से तय नहीं होती, कुंडली की दशा भी देखी जाती है।\n\n👇 कमेंट में अपनी राशि लिखिए।\n\n#शादी #गुरुगोचर #Rashifal2027 #Astro24x7 #ज्योतिष",
+      "audioName": "Astro 24x7 · 2027 में इन 3 राशियों के शादी के योग",
+      "thumbOffsetMs": 1200,
+      "look": "paper",
+      "type": "2027 lucky list",
+      "hook": "lucky list",
+      "notBefore": "2026-12-23"
     }
   ]
 }

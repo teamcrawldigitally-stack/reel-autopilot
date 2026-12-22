@@ -640,6 +640,12 @@ def build(script, voice_cfg, provider, gap_ms, out_dir):
             audio, words = synth(text, voice_cfg, work, i)
             wav = os.path.join(work, f"c{i}.wav")
             to_wav(audio, wav)
+            hold = float(scene.get("holdMs", 0) or 0)
+            if hold > 0:
+                # keep the scene on screen a little after its last word
+                padded = os.path.join(work, f"c{i}h.wav")
+                run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", f"apad=pad_dur={hold / 1000:.3f}", "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", padded])
+                wav = padded
             dur = wav_ms(wav)
             words = align_to_script(words, text)
             for w in words:

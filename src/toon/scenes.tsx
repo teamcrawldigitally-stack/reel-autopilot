@@ -4,6 +4,7 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { Burst, findWordFrame, Headline, Pop, sticker, W } from "../astro/parts";
 import { astro, rgba } from "../astro/theme";
 import { Character, FRIEND, mouthAt, NARRATOR, Pose } from "./Character";
+import { GocharKundli, GocharSpec } from "../shared/gochar";
 
 const C = astro.colors;
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
@@ -38,7 +39,8 @@ export type ToonScene = {
   // generic "tip" scene
   counter?: string;
   counterOf?: string;
-  emblem?: "budhRetro" | "budhMargi" | "paper" | "phone" | "chat" | "clock" | "sun" | "koota" | "stat" | "grid";
+  emblem?: "budhRetro" | "budhMargi" | "paper" | "phone" | "chat" | "clock" | "sun" | "koota" | "stat" | "grid" | "gochar";
+  gochar?: GocharSpec;
   // 12 rashi tiles (4 x 3) for the "grid" emblem; a tile lights up when its word is spoken
   grid?: { name: string; sub?: string; word?: string }[];
   highlight?: number[];
@@ -787,6 +789,12 @@ export const TipScene: React.FC<TP> = (p) => {
   const strikeAt = useAt(p, sc.statWord, 9999);
   const gridHot = (sc.grid ?? []).map((g) => (g.word ? useAt(p, g.word, -1) : -1)); // eslint-disable-line react-hooks/rules-of-hooks
   const isGrid = sc.emblem === "grid";
+  const isGochar = sc.emblem === "gochar";
+  const g = sc.gochar ?? { planets: [] };
+  const gMove = g.planets.map((pl, i) => useAt(p, pl.moveWord, 18 + i * 8)); // eslint-disable-line react-hooks/rules-of-hooks
+  const gTag = g.planets.map((pl, i) => useAt(p, pl.tagWord, 26 + i * 8)); // eslint-disable-line react-hooks/rules-of-hooks
+  const gLit = (g.lit ?? []).map((l, i) => useAt(p, l.word, 30 + i * 8)); // eslint-disable-line react-hooks/rules-of-hooks
+  const gSize = g.size ?? 520;
   const pose = usePose([
     [0, "explain"],
     [Math.max(4, emAt - 6), "point"],
@@ -794,7 +802,7 @@ export const TipScene: React.FC<TP> = (p) => {
   ]);
   const draw = interpolate(frame, [emAt, emAt + 40], [0, 1], { ...clamp, easing: astro.ease.inOut });
   const c = spring({ frame: frame + 4, fps, config: astro.spring.bouncy });
-  const headY = sc.counter ? 420 : 300;
+  const headY = isGochar ? 250 : sc.counter ? 420 : 300;
   return (
     <>
       {sc.counter ? (
@@ -806,8 +814,15 @@ export const TipScene: React.FC<TP> = (p) => {
         </Abs>
       ) : null}
       <Center y={headY}>
-        <Headline text={`${sc.headline ?? ""}${sc.accent ? " " + sc.accent : ""}`} highlight={sc.accent} size={sc.counter ? 104 : 118} delay={0} maxWidth={940} />
+        <Headline text={`${sc.headline ?? ""}${sc.accent ? " " + sc.accent : ""}`} highlight={sc.accent} size={isGochar ? 100 : sc.counter ? 104 : 118} delay={0} maxWidth={940} />
       </Center>
+      {isGochar ? (
+        <Abs x={1080 - 40 - gSize} y={520}>
+          <div style={{ borderRadius: 6, ...sticker(C.ink, 10) }}>
+            <GocharKundli spec={g} frame={frame} colors={{ paper: C.white, ink: C.ink, inkSoft: C.inkSoft, accent: C.orange, accentSoft: C.orangeSoft, white: C.white }} moveAt={gMove} tagAt={gTag} litAt={gLit} size={gSize} />
+          </div>
+        </Abs>
+      ) : null}
       {isGrid ? (
         <Abs x={56} y={sc.counter ? 560 : 500}>
           <Pop at={emAt - 4} from={0.5} rotate={0}>
@@ -815,14 +830,14 @@ export const TipScene: React.FC<TP> = (p) => {
           </Pop>
         </Abs>
       ) : null}
-      <Abs x={isGrid ? 3000 : sc.emblem?.startsWith("budh") ? 430 : sc.emblem === "koota" ? 440 : sc.emblem === "stat" ? 520 : 620} y={sc.emblem?.startsWith("budh") ? 600 : sc.emblem === "koota" ? (sc.counter ? 600 : 560) : sc.bubble ? 760 : 700}>
+      <Abs x={isGrid || isGochar ? 3000 : sc.emblem?.startsWith("budh") ? 430 : sc.emblem === "koota" ? 440 : sc.emblem === "stat" ? 520 : 620} y={sc.emblem?.startsWith("budh") ? 600 : sc.emblem === "koota" ? (sc.counter ? 600 : 560) : sc.bubble ? 760 : 700}>
         <Pop at={emAt - 4} from={0.3} rotate={sc.emblem?.startsWith("budh") || sc.emblem === "koota" ? 0 : 4}>
           {sc.emblem ? <HeroCard kind={sc.emblem} p={draw} scene={sc} strikeP={interpolate(frame, [strikeAt, strikeAt + 8], [0, 1], clamp)} /> : null}
         </Pop>
         {sc.emblem ? <Burst at={emAt} x={200} y={180} radius={230} count={8} /> : null}
       </Abs>
       {chips.map((ch, i) => (
-        <div key={i} style={{ position: "absolute", right: 46, top: (isGrid ? 1100 : chips.length > 2 ? 1010 : 1080) + i * (chips.length > 2 ? 112 : 130), display: "flex", justifyContent: "flex-end" }}>
+        <div key={i} style={{ position: "absolute", right: 46, top: (isGochar ? 1120 : isGrid ? 1100 : chips.length > 2 ? 1010 : 1080) + i * (chips.length > 2 ? 112 : 130), display: "flex", justifyContent: "flex-end" }}>
           <Pop at={chipAt[i]} from={0.3} rotate={i % 2 ? 2 : -2}>
             <div style={{ display: "inline-flex", alignItems: "center", gap: 16, padding: "10px 30px 14px", borderRadius: 999, background: i === chips.length - 1 ? C.orange : C.white, color: i === chips.length - 1 ? C.white : C.ink, ...sticker(C.ink, 6), fontFamily: astro.fonts.body, fontWeight: 800, fontSize: 50 }}>
               {ch.icon ? <Icon name={ch.icon} /> : null}
@@ -838,8 +853,8 @@ export const TipScene: React.FC<TP> = (p) => {
           </Pop>
         </Abs>
       ) : null}
-      <Abs x={isGrid ? -60 : 0} y={isGrid ? 1180 : 860}>
-        <Character width={isGrid ? 380 : 440} {...pose} mouth={m} brows={0.4} lookX={0.5} />
+      <Abs x={isGrid ? -60 : isGochar ? -30 : 0} y={isGrid ? 1180 : isGochar ? 1000 : 860}>
+        <Character width={isGrid ? 380 : isGochar ? 420 : 440} {...pose} mouth={m} brows={0.4} lookX={0.5} />
       </Abs>
     </>
   );
