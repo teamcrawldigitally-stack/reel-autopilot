@@ -1,0 +1,209 @@
+{
+ "id": "f13-kharesiya",
+ "tag": "D2C STORY",
+ "series": "story",
+ "post": {
+  "title": "13 saal bina funding, ₹100 crore",
+  "hook": "Bina funding, 13 saal mein ₹100 crore ka revenue. Rajasthan se.",
+  "sources": [
+   "Indian Retailer, 22 Dec 2026: Kharesiya Brands secures Rs 20 Cr (first institutional round); FY2025-26 revenue Rs 100 Cr, EBITDA Rs 5.5 Cr, PAT Rs 3.5 Cr, 40% YoY growth; six brands; started 2013 with baby care; Rajasthan; bootstrapped and PAT-positive (founder)"
+  ],
+  "caption": "13 saal bina funding, ₹100 crore ka business. Rajasthan se. 🚀\n\nKharesiya Brands (22 Dec 2026 ki news):\n👶 2013 mein baby care products se shuru\n🏷️ Ab 6 brands (OyoBaby, GaddaCo aur aur bhi)\n📈 FY26: revenue ₹100 Cr, EBITDA ₹5.5 Cr, profit (PAT) ₹3.5 Cr, 40% growth\n💰 Ab pehli institutional funding, ₹20 Cr\n\nSabak: pehle munafa, phir funding.\n\n✅ Ek category se shuru karo\n✅ Har mahine profit check karo\n✅ Pehla chale, tab naya brand\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: Indian Retailer, 22 Dec 2026 (company figures).\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #Bootstrapped"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*Bina_funding, *13_saal|terah_saal mein *₹100_crore|sau_crore ka revenue. Rajasthan se.",
+     "voice": "बिना फ़ंडिंग, तेरह साल में सौ करोड़ का रेवेन्यू। राजस्थान से।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "13 saal, bina funding"
+    },
+    {
+     "text": "₹100 CRORE",
+     "kind": "green",
+     "size": 96
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "FY26 REVENUE · RAJASTHAN KA BRAND",
+    "value": "₹100 Cr",
+    "size": 200,
+    "cue": "₹100 crore"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "shrug",
+    "mood": "shock",
+    "x": 660,
+    "y": 1060,
+    "s": 0.4
+   },
+   "punch": [
+    "₹100 crore"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Kharesiya Brands. *2013|do_hazaar_terah mein baby care se shuru. Ab *6_brands|chhe_brands, aur pehli baar *₹20_crore|bees_crore ki funding.",
+     "voice": "खरेसिया ब्रांड्स। दो हज़ार तेरह में बेबी केयर से शुरू। अब छह ब्रांड्स, और पहली बार बीस करोड़ की फ़ंडिंग।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "FUNDING · 22 DEC 2026",
+    "title": "Kharesiya Brands: 6 brands, pehli institutional funding ₹20 Cr",
+    "source": "Indian Retailer, 22 Dec 2026"
+   },
+   "stamp": {
+    "text": "PEHLI BAAR",
+    "cue": "₹20 crore",
+    "color": "violet",
+    "x": 210,
+    "y": 1120,
+    "size": 80
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*FY26|ef_why_chhabbees mein *revenue ₹100_crore|sau_crore. *Profit, ₹3.5_crore|saadhe_teen_crore. *Growth 40%|chaalis_percent.",
+     "voice": "एफ़ वाई छब्बीस में रेवेन्यू सौ करोड़। प्रॉफ़िट, साढ़े तीन करोड़। ग्रोथ चालीस परसेंट।"
+    }
+   ],
+   "visual": {
+    "type": "math",
+    "title": "KHARESIYA · FY26 (COMPANY FIGURES)",
+    "rows": [
+     {
+      "label": "Revenue",
+      "value": "₹100 Cr",
+      "cue": "revenue"
+     },
+     {
+      "label": "Growth",
+      "value": "+40%",
+      "color": "green",
+      "cue": "growth"
+     }
+    ],
+    "total": {
+     "label": "Profit (PAT)",
+     "value": "₹3.5 Cr",
+     "color": "green",
+     "cue": "profit"
+    }
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1080,
+    "s": 0.4,
+    "react": {
+     "cue": "growth",
+     "pose": "cheer",
+     "mood": "happy"
+    }
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Sabak? Pehle *munafa, phir *funding. Paisa tab aaya, jab business *khud chal raha tha.",
+     "voice": "सबक़? पहले मुनाफ़ा, फिर फ़ंडिंग। पैसा तब आया, जब बिज़नेस ख़ुद चल रहा था।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "Pehle munafa, phir funding",
+    "sub": "paisa tab aaya, jab business khud chal raha tha",
+    "color": "green",
+    "cue": "munafa"
+   },
+   "punch": [
+    "funding"
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aap bhi *ek_category se shuru karo. *Har_mahine profit check karo. Pehla chale, tab *naya_brand.",
+     "voice": "आप भी एक कैटेगरी से शुरू करो। हर महीने प्रॉफ़िट चेक करो। पहला चले, तब नया ब्रांड।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "AAP BHI AISE KARO",
+    "items": [
+     {
+      "text": "Ek category se shuru",
+      "cue": "ek category"
+     },
+     {
+      "text": "Har mahine profit check",
+      "cue": "har mahine"
+     },
+     {
+      "text": "Pehla chale, tab naya brand",
+      "cue": "naya brand"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
