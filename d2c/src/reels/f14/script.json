@@ -1,0 +1,208 @@
+{
+ "id": "f14-zouk",
+ "tag": "D2C STORY",
+ "series": "story",
+ "post": {
+  "title": "Sirf bags se ₹199 crore",
+  "hook": "Sirf bags bech ke, ek saal mein ₹199 crore ki revenue.",
+  "sources": [
+   "Entrackr, 23 Dec 2026: Zouk (cruelty-free D2C lifestyle brand: handbags, tote bags, sling bags, wallets, laptop bags; founded 2016 by Disha Singh and Pradeep Krishnakumar) raised Rs 75 crore in a Series C led by Tata Capital; valuation around Rs 805 crore (Entrackr estimate), up from Rs 610 crore at pre-Series C; operating revenue rose 59.2% to Rs 199 crore in FY26 from Rs 125 crore in FY25"
+  ],
+  "caption": "Sirf bags bech ke, ek saal mein ₹199 crore ki revenue. 👜\n\nBrand: Zouk. 23 Dec 2026 ko Tata Capital ki lead mein ₹75 crore ki Series C mili.\n\nNumbers (FY26):\n✅ Revenue ₹125 Cr se ₹199 Cr, yaani 59% growth\n✅ Valuation lagbhag ₹805 Cr (Entrackr ka andaaza)\n✅ Ek saaf pehchaan: cruelty-free bags, wallets, laptop bags\n\nSeekh: bheed wali category mein bhi, saaf pehchaan wala brand alag dikhta hai.\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: Entrackr, 23 Dec 2026.\n\n#D2CIndia #D2CFounders #EcommerceIndia #OnlineBusiness #StartupFunding"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Sirf *bags bech ke, ek saal mein *₹199_crore|ek_sau_ninyaanve_crore ki revenue.",
+     "voice": "सिर्फ़ बैग्स बेच के, एक साल में एक सौ निन्यानवे करोड़ की रेवेन्यू।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Sirf bags bech ke"
+    },
+    {
+     "text": "₹199 CRORE",
+     "kind": "violet"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "REVENUE · FY26",
+    "value": "₹199 Cr",
+    "cue": "₹199"
+   },
+   "person": {
+    "who": "priya",
+    "pose": "cheer",
+    "mood": "grin",
+    "x": 660,
+    "y": 1040,
+    "s": 0.4
+   },
+   "punch": [
+    "₹199"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Brand ka naam *Zouk. *23_December|teis_december ko *Tata_Capital se *₹75_crore|pachattar_crore ki funding mili.",
+     "voice": "ब्रांड का नाम ज़ूक। तेईस दिसंबर को टाटा कैपिटल से पचहत्तर करोड़ की फ़ंडिंग मिली।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "SERIES C · 23 DEC 2026",
+    "title": "Zouk ko ₹75 Cr, Tata Capital ki lead",
+    "source": "Entrackr, 23 Dec 2026"
+   },
+   "stamp": {
+    "text": "₹75 CRORE",
+    "cue": "₹75",
+    "color": "green",
+    "x": 300,
+    "y": 980,
+    "size": 90
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Pichhle saal revenue *₹125_crore|ek_sau_pachchees_crore thi. Is saal *₹199_crore|ek_sau_ninyaanve_crore. Yaani *59%|unsath_percent ki growth.",
+     "voice": "पिछले साल रेवेन्यू एक सौ पच्चीस करोड़ थी। इस साल एक सौ निन्यानवे करोड़। यानी उनसठ परसेंट की ग्रोथ।"
+    }
+   ],
+   "set": "money",
+   "visual": {
+    "type": "bars",
+    "title": "ZOUK · OPERATING REVENUE",
+    "bars": [
+     {
+      "label": "FY25",
+      "value": "₹125 Cr",
+      "frac": 0.6,
+      "color": "violet",
+      "cue": "₹125"
+     },
+     {
+      "label": "FY26",
+      "value": "₹199 Cr",
+      "frac": 0.95,
+      "color": "green",
+      "cue": "₹199"
+     }
+    ]
+   },
+   "stamp": {
+    "text": "+59%",
+    "cue": "59%",
+    "color": "green",
+    "x": 540,
+    "y": 980,
+    "size": 100
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Kya bechte hain? *Handbags, *wallets, *laptop_bags. Aur pehchaan ek hi, *cruelty_free.",
+     "voice": "क्या बेचते हैं? हैंडबैग्स, वॉलेट्स, लैपटॉप बैग्स। और पहचान एक ही, क्रुएल्टी फ़्री।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "chips",
+    "title": "ZOUK KYA BECHTA HAI",
+    "items": [
+     {
+      "text": "Handbags",
+      "cue": "handbags"
+     },
+     {
+      "text": "Wallets",
+      "cue": "wallets"
+     },
+     {
+      "text": "Laptop bags",
+      "cue": "laptop"
+     },
+     {
+      "text": "Cruelty-free",
+      "color": "green",
+      "cue": "cruelty"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Seekh. Bheed wali category mein bhi, *saaf_pehchaan ho, toh *brand alag dikhta hai.",
+     "voice": "सीख। भीड़ वाली कैटेगरी में भी, साफ़ पहचान हो, तो ब्रांड अलग दिखता है।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "quote",
+    "text": "Saaf pehchaan = alag brand",
+    "sub": "bheed wali category mein bhi",
+    "cue": "saaf"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "hold",
+    "mood": "happy",
+    "x": 660,
+    "y": 1060,
+    "s": 0.4
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
