@@ -14,6 +14,7 @@ Add one line per reel: id · date queued · series · topic · main source.
 - f10-cac · 22 Dec 2026 · PAISA MATH · Ad cost per order above product price → combo / AOV (example)
 - f11-repeat · 22 Dec 2026 · DATA · 55% founders under-invest in retention (DSG × Meta × ViralMint) + repeat math
 - f12-freeship · 22 Dec 2026 · PAISA MATH · Free shipping threshold 20–30% above AOV (example)
+- f15-hocco · 26 Dec 2026 · STORY · Hocco ice cream ₹460 Cr from Sofina (₹290 Cr fresh, ₹170 Cr secondary), 80% offline, rest quick commerce · YourStory 23 Dec 2026
 
 ## Evergreen topic bank (PAISA MATH / DATA), use when there is no fresh news
 

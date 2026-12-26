@@ -1,0 +1,215 @@
+{
+ "id": "f15-hocco",
+ "tag": "D2C STORY",
+ "series": "story",
+ "post": {
+  "title": "Ice cream brand ko ₹460 crore",
+  "hook": "2023 mein shuru hua ice cream brand. Ab ₹460 crore ki funding.",
+  "sources": [
+   "YourStory, 23 Dec 2026: Ahmedabad ice cream brand Hocco raises Rs 460 Cr from Belgian investment firm Sofina; Rs 290 Cr fresh capital, Rs 170 Cr secondary; total funding Rs 782 Cr; launched 2023; offline 80% of business, quick commerce the rest (company statement). https://yourstory.com/2026/12/ice-cream-brand-hocco-raises-rs-460-cr-belgian-investment-firm-sofina"
+  ],
+  "caption": "2023 mein shuru hua ice cream brand. Ab ₹460 crore ki funding. 🍦\n\nAhmedabad ka Hocco. 23 Dec 2026 ko Belgium ki firm Sofina se:\n💰 ₹290 crore naya paisa\n🤝 ₹170 crore purane investors ka hissa\n📊 Ab tak kul ₹782 crore funding\n🏪 Company ke hisaab se 80% sale dukaanon se, baaki quick commerce se\n\nSabak: jahan customer turant khareedta hai, wahan dikho.\n✅ Dukaan ki shelf\n✅ Quick commerce app\n✅ Online brand saath mein\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: YourStory, 23 Dec 2026 (company statement).\n\n#D2CIndia #D2CFounders #EcommerceIndia #QuickCommerce #StartupIndia"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*2023|do_hazaar_teis mein shuru hua ice cream brand. Ab *₹460_crore|chaar_sau_saath_crore ki funding.",
+     "voice": "दो हज़ार तेईस में शुरू हुआ आइसक्रीम ब्रांड। अब चार सौ साठ करोड़ की फ़ंडिंग।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "2023 ka ice cream brand"
+    },
+    {
+     "text": "₹460 CR FUNDING",
+     "kind": "green"
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "FUNDING · 23 DEC 2026",
+    "value": "₹460 Cr",
+    "color": "green",
+    "sub": "Sofina, Belgium se",
+    "cue": "₹460 crore"
+   },
+   "person": {
+    "who": "priya",
+    "pose": "cheer",
+    "mood": "grin",
+    "x": 660,
+    "y": 1040,
+    "s": 0.4
+   },
+   "punch": [
+    "₹460 crore"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Ahmedabad ka brand *Hocco. Belgium ki firm *Sofina ne paisa lagaya.",
+     "voice": "अहमदाबाद का ब्रांड हॉको। बेल्जियम की फ़र्म सोफ़िना ने पैसा लगाया।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "FUNDING · 23 DEC 2026",
+    "title": "Hocco ko ₹460 Cr ki funding",
+    "source": "YourStory, 23 Dec 2026"
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Isme *₹290_crore|do_sau_nabbe_crore naya paisa. *₹170_crore|ek_sau_sattar_crore purane investors ka *hissa.",
+     "voice": "इसमें दो सौ नब्बे करोड़ नया पैसा। एक सौ सत्तर करोड़ पुराने इन्वेस्टर्स का हिस्सा।"
+    }
+   ],
+   "set": "money",
+   "visual": {
+    "type": "math",
+    "title": "₹460 CR KA ROUND",
+    "rows": [
+     {
+      "label": "Naya paisa",
+      "value": "₹290 Cr",
+      "color": "green",
+      "cue": "₹290 crore"
+     },
+     {
+      "label": "Purane investors",
+      "value": "₹170 Cr",
+      "cue": "₹170 crore"
+     }
+    ],
+    "total": {
+     "label": "Kul round",
+     "value": "₹460 Cr",
+     "color": "green",
+     "cue": "hissa"
+    }
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 660,
+    "y": 1100,
+    "s": 0.36,
+    "react": {
+     "cue": "₹170 crore",
+     "pose": "cheer",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Company ke hisaab se sale ka *80%|assi_percent hissa *dukaanon se. Baaki *quick_commerce se.",
+     "voice": "कंपनी के हिसाब से सेल का अस्सी परसेंट हिस्सा दुकानों से। बाक़ी क्विक कॉमर्स से।"
+    }
+   ],
+   "set": "dispatch",
+   "visual": {
+    "type": "bars",
+    "title": "SALE KAHAN SE · COMPANY",
+    "bars": [
+     {
+      "label": "Dukaan",
+      "value": "80%",
+      "frac": 0.8,
+      "color": "green",
+      "cue": "80%"
+     },
+     {
+      "label": "Quick commerce",
+      "value": "baaki",
+      "frac": 0.2,
+      "color": "violet",
+      "cue": "quick commerce"
+     }
+    ]
+   },
+   "punch": [
+    "dukaanon"
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Sabak? Jahan customer *turant khareedta hai, wahan dikho. *Dukaan ki shelf, ya *quick_commerce app.",
+     "voice": "सबक़? जहाँ कस्टमर तुरंत ख़रीदता है, वहाँ दिखो। दुकान की शेल्फ़, या क्विक कॉमर्स ऐप।"
+    }
+   ],
+   "set": "pack",
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "WAHAN DIKHO",
+    "items": [
+     {
+      "text": "Jahan turant khareed ho",
+      "cue": "turant"
+     },
+     {
+      "text": "Dukaan ki shelf",
+      "cue": "dukaan"
+     },
+     {
+      "text": "Quick commerce app",
+      "cue": "quick commerce"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
