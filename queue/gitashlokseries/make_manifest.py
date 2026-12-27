@@ -156,8 +156,11 @@ START.update({29: "2026-12-23", 30: "2026-12-24", 31: "2026-12-25", 32: "2026-12
               35: "2027-01-08"})
 # Story 37 says "on the last day of the year", so it is dropped rather than posted late.
 LAST_DAY = {37: "2026-12-31"}
-# Realistic AI video: these reels are posted with Instagram's own AI label (Instagram asks for it on such video).
-AI_LABEL = {45}
+# Film-style reels (realistic AI video); every other story from 22 on is flat motion graphics.
+FILM = {45}
+# Instagram asks for its AI label on realistic AI video and on realistic AI voices. Our narrator is an AI voice, so every
+# reel after 28 Dec 2026 carries it (Akshay said yes on 28 Dec). Stories up to 34 were made and posted without it.
+AI_LABEL_FROM = 35
 # Story 22+ only enter the queue once their video file is here, or already in git (scripts are listed ahead of the render).
 IN_GIT = {os.path.basename(f) for f in subprocess.run(["git", "ls-files", "."], cwd=HERE, capture_output=True, text=True).stdout.split()}
 READY = lambda n, slug: n <= 21 or f"{n:02d}-{slug}.mp4" in IN_GIT or os.path.exists(os.path.join(HERE, f"{n:02d}-{slug}.mp4"))
@@ -176,13 +179,13 @@ for n, slug, title, refs, hook, body, comment in R:
         "caption": caption,
         "audioName": f"Gita Shlok Series · Story {n:02d}",
         "thumbOffsetMs": 1500,
-        "look": "story" if n <= 21 else "film" if n in AI_LABEL else "flat",
+        "look": "story" if n <= 21 else "film" if n in FILM else "flat",
         "type": "shloka",
         "hook": hook,
         "pinnedComment": comment,
         **({"notBefore": START[n]} if n in START else {}),
         **({"notAfter": LAST_DAY[n]} if n in LAST_DAY else {}),
-        **({"aiLabel": True} if n in AI_LABEL else {}),
+        **({"aiLabel": True} if n >= AI_LABEL_FROM else {}),
     })
 
 manifest = {

@@ -24,9 +24,17 @@ test("the film reel is on 29 December, the others keep their days, and Story 35 
   assert.deepEqual([plan[45], plan[36], plan[44], plan[35]], ["2026-12-29", "2026-12-30", "2027-01-07", "2027-01-08"]);
 });
 test("still one post a day", () => assert.equal(manifest.perDay, 1));
-test("only the film reel carries the AI label", () => {
-  assert.deepEqual(manifest.items.filter((i) => i.aiLabel).map(num), [45]);
+// Akshay said yes on 28 Dec: the narrator is a realistic AI voice, so every reel after today's carries Instagram's AI label.
+test("every reel from Story 35 up carries the AI label, and Story 34 and older do not", () => {
+  for (const i of manifest.items) assert.equal(i.aiLabel === true, num(i) >= 35, i.id);
+  const labelledDays = items.filter((i) => i.aiLabel).map((i) => i.notBefore);
+  assert.equal(labelledDays[0], "2026-12-29");
+  assert.equal(labelledDays.length, 11);
+});
+test("the label does not change a reel's look: only Story 45 is a film reel", () => {
+  assert.deepEqual(manifest.items.filter((i) => i.look === "film").map(num), [45]);
   assert.equal(film.look, "film");
+  for (const i of items) if (num(i) !== 45) assert.equal(i.look, "flat", i.id);
 });
 test("reels that name a day are on that day, and can never go out after it", () => {
   const lastDay = items.filter((i) => i.caption.includes("साल के आख़िरी दिन"));
