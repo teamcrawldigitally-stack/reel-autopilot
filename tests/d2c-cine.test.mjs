@@ -160,3 +160,21 @@ test("queue: clay-cinema reels have their video, caption, sources and a cover ti
     assert.ok(i.sources.length && i.thumbOffsetMs > 0 && i.title.length > 8, i.id);
   }
 });
+
+// ---------- news template: a scene never starts with an empty stage ----------
+test("news template: every scene type that waits for a word shows something while it waits", () => {
+  const s = fs.readFileSync(path.join(D2C, "src/cine/News.tsx"), "utf8");
+  const part = (k) => s.slice(s.indexOf(`case "${k}": {`), s.indexOf("break;", s.indexOf(`case "${k}": {`)));
+  for (const k of ["big", "quote"]) assert.match(part(k), /<Wait /, `${k}: a "?" stands where the number or line lands`);
+  for (const k of ["math", "list"]) assert.match(part(k), /<Ghost /, `${k}: empty rows wait for the text`);
+  assert.match(part("vs"), />\?<\/span>/, "vs: both cards stand there with a ?");
+  assert.match(part("bars"), /wait \? 0 : w/, "bars: empty tracks first");
+  assert.match(part("chat"), /prev \+ 8/, "chat: typing dots");
+});
+
+test("news template: only real numbers in a headline turn gold", () => {
+  const src = fs.readFileSync(path.join(D2C, "src/cine/News.tsx"), "utf8").match(/const isNum = \(w: string\) => (\/.*\/)\.test/)[1];
+  const re = new RegExp(src.slice(1, -1));
+  for (const w of ["₹731.2", "35.9%", "28", "$5M", "+40%", "2,00,000"]) assert.ok(re.test(w), w);
+  for (const w of ["D2C", "FY26", "UPAR", "(MAMAEARTH):"]) assert.ok(!re.test(w), w);
+});

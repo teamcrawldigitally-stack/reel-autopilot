@@ -1,6 +1,6 @@
 # Clay cinema reels ("Brand ka Raaz")
 
-Made 28 Dec 2026, after every CASE and FLASH reel stopped at about 100 to 140 views. Two things changed:
+Made 28 Dec 2026. In November 11 of 35 reels passed 800 views; none of the 25 reels since 2 December did (best 615, the last ten 34 to 139). Two things changed:
 
 1. **Topic**: stories every shopper understands (popcorn sizes, ₹999, 10-minute delivery), with one lesson for sellers in the last third. No RTO / CAC / AOV words in the hook.
 2. **Look**: dark 3D clay sets, one big picture per scene, Anton headlines, camera moves. No pastel slides, no white cards.

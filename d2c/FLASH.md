@@ -11,6 +11,8 @@ This file replaces the old CASE format (HISAAB.md) for all new D2C reels.
 - Headline = the hook lines in beat 1, and the visual's `title` / `label` / `kicker` in the other beats. Keep each line under about 18 letters.
 - `value` is drawn very big, so keep it short ("₹460 Cr", "+76.7%", "11x").
 - Manifest field `look` is "clay cinema 3D" for these.
+- Nothing waits in an empty room: rows show as empty slots, cards and big numbers as a "?", chats as typing dots, until their word is said. So give every row and card a cue.
+- In a `news` title the numbers turn gold and jump one by one. Put the key number in it.
 - The old cartoon composition is still in `src/flash/Flash.tsx` (`FlashReel`), not used.
 
 ## Why the format changed
@@ -22,7 +24,14 @@ This file replaces the old CASE format (HISAAB.md) for all new D2C reels.
   - watch time;
   - sends and likes per reach;
   - skip rate: people who swipe away in the first ~3 s cap the reach.
-- Since 2 Dec 2026, unlabeled realistic AI content can lose recommendations. Our cartoon is not realistic, so no label is needed.
+- Since 2 Dec 2026, unlabeled realistic AI content can lose recommendations. The cartoon pictures need no label, but a realistic AI voice does (Instagram's help page lists AI voiceovers). Akshay has been asked on 28 Dec whether to switch the label on. Until he says yes, do not add `aiLabel` to an item.
+
+## What the numbers say about topics (November and December 2026)
+
+- **Winners (800 to 1,929 views)** were money and product decisions in everyday words: "₹5 sample, ₹500 order", "₹50,000 influencer, 3 orders", "pehle order pe loss", "5-star rating, kam sale", "20 product, bik raha ek".
+- **Never passed 400 views:** ad-platform and tool topics (ROAS, ad fatigue, landing page, retargeting, website speed, placements).
+- **Hook that works:** everyday words plus two ₹ numbers that clash. Jargon in the hook flops.
+- So when two news items are equally useful, take the one about money, prices, orders or a known brand, and say it so that a shopper understands it too.
 
 ## The format
 
@@ -111,7 +120,7 @@ Check 3 frames of the finished file before queuing it.
 - `queue/d2cfounders/manifest.json`:
   - `perDay` is 2: 12:57 PM and 6:57 PM IST.
   - `quietHours` is {"from":"22:30","to":"11:00"} (shared rule in pipeline/quiet-hours.mjs): late GitHub runs skip instead of posting at night. Before 22 Dec, posts slipped to 1–9 AM.
-- Item fields: `id`, `title`, `video`, `caption`, `audioName` ("D2C Founders · <title>"), `thumbOffsetMs` 700, `look` "cartoon", `type` "flash", `series`, `hook`, `sources`.
+- Item fields: `id`, `title`, `video`, `caption`, `audioName` ("D2C Founders · <title>"), `thumbOffsetMs` 700, `look` "clay cinema 3D", `type` "flash", `series`, `hook`, `sources`.
 - A same-day news reel is inserted **before** the first unposted item, so it posts in the next slot today.
 - Evergreen reels go at the end.
 - Never move or edit posted items.
