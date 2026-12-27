@@ -49,6 +49,7 @@ const B2: React.FC = () => {
     <AbsoluteFill>
       <Cam z={keys(f, [[-8, 1.20], [ek, 1.0], [comp, 1.02], [modo, 1.06], [chale + 20, 1.12]])} y={keys(f, [[-8, 40], [ek, 0]])} shake={fast > 0.2 && f % 5 === 0 ? [{ at: f, amp: 5 }] : []}>
         <L n="c04/room" d={0.7} /><Beam x={540} w2={880} h={1500} o={0.34} /><Glow x={540} y={900} r={520} c={f < tab ? "#FF5C70" : "#46F0A2"} o={0.22 + 0.2 * lin(f, tab, tab + 8)} />
+        {f < comp + 12 ? ([["c12/p1", 196, -1], ["c12/p2", 884, 1]] as [string, number, number][]).map(([n, x, s], i) => { const X = x + s * (1 - sp(f, -5 + i * 5, 130, 14)) * 460 + s * ez(f, comp - 7, comp + 9) * 640; return <React.Fragment key={n}><Shadow x={X} y={1300} w={230} o={0.6} /><L n={n} fr={[X, 978 - Math.abs(osc(f, 26, 9, i * 0.5))]} fw={590} r={osc(f, 52, 1.6, i * 0.5)} /></React.Fragment>; }) : null}
         <Shadow x={540} y={MY + 390} w={940} o={0.75} />
         {fast > 0.05 ? [0.55, 1.1, 1.7].map((k, i) => <L key={i} n={`c12/bend${at(Math.sin(w - k * 0.45))}`} fr={[540, MY]} fw={1080} o={0.30 * fast} blur={5} />) : null}
         <L n={`c12/bend${at(swing)}`} fr={[540, MY]} fw={1080} s={f < comp ? 0.04 + 0.96 * sp(f, ek - 10, 170, 13) : 1} org="50% 100%" blur={fast * 1.6} />
@@ -59,9 +60,9 @@ const B2: React.FC = () => {
         <Dust n={22} seed="k2" />
       </Cam>
       <Finish />
-      <Title lines={[{ t: "*2016* mein", at: "b2:2016" }, { t: "bas *ek taar*", at: "b2:bas" }]} out="b2:company" size={180} />
+      <Title lines={[{ t: "*2016* mein", at: "b2:2016" }, { t: "bas *ek taar*", at: "b2:bas" }]} out="b2:company" size={158} top={226} />
       <Title lines={[{ t: "*10,000 baar* modo", at: "b2:company" }, { t: "~tab bhi chale!~", at: "b2:tab" }]} size={168} />
-      {f >= comp && f < tab - 2 ? <div style={{ position: "absolute", left: 0, width: 1080, top: 1428, textAlign: "center", fontFamily: "Poppins, sans-serif", fontWeight: 500, fontSize: 30, color: "rgba(223,200,253,.85)", opacity: lin(f, comp, comp + 8) }}>(company ke hisaab se)</div> : null}
+      {f >= comp && f < tab - 2 ? <div style={{ position: "absolute", left: 0, width: 1080, top: 404, textAlign: "center", fontFamily: "Poppins, sans-serif", fontWeight: 500, fontSize: 40, color: "rgba(233,220,255,.92)", opacity: lin(f, comp, comp + 8) }}>(company ke hisaab se)</div> : null}
     </AbsoluteFill>
   );
 };
@@ -77,7 +78,7 @@ const B3: React.FC = () => {
         {([["c12/p1", 208, -1], ["c12/p2", 872, 1]] as [string, number, number][]).map(([n, x, s], i) => <React.Fragment key={n}><Shadow x={x + s * away * 760} y={1322} w={250} o={0.6} /><L n={n} fr={[x + s * away * 760 + s * (1 - sp(f, -5 + i * 4, 120, 14)) * 500, 996 - Math.abs(osc(f, 26, 10, i * 0.5))]} fw={600} r={osc(f, 52, 1.6, i * 0.5)} /></React.Fragment>)}
         {pots.map(([x, y], i) => <React.Fragment key={i}><Shadow x={x} y={1330} w={250} o={0.65 * (1 - away)} /><L n="c12/gullak" at={[x + (i ? 1 : -1) * away * 820, y]} w={236} s={sp(f, 2 + i * 4, 190, 13) * (1 + 0.06 * Math.exp(-((f - pan - i * 6 + 400) % 9) / 3))} />
           {f > bac - 14 && f < bra ? Array.from({ length: 9 }).map((_, j) => { const a = bac - 14 + j * 6.5 + i * 3, t = (f - a) / 15; if (t < 0 || t > 1) return null; const x0 = i ? 800 : 280; return <Coin key={j} at={[x0 + (x - x0) * t, 850 + (1108 - 850) * t - 240 * Math.sin(Math.PI * t)]} w={62} turn={t * 2} />; }) : null}
-          <Tag x={x + (i ? 1 : -1) * away * 820} y={1284} t="₹15 LAKH" w={262} s={sp(f, pan - 3 + i * 7, 210, 12)} sway={1.4} /></React.Fragment>)}
+          <Tag x={x + (i ? 1 : -1) * away * 820} y={1336} t="₹15 LAKH" w={250} s={sp(f, pan - 3 + i * 7, 210, 12)} sway={1.4} /></React.Fragment>)}
         {f >= bra && f < boat - 2 ? <T x={540} y={940 + osc(f, 40, 12)} size={480} c={C.gold} s={sp(f, bra, 170, 12)} r={osc(f, 50, 6)}>?</T> : null}
         <L n="c12/name" fr={[540, 916]} fw={1060} s={2.4 - 1.4 * hit} o={lin(f, boat - 3, boat)} r={(1 - hit) * -8} />
         <Burst at={boat + 1} x={540} y={900} r={620} n={22} /><Confetti at={boat + 2} x={540} y={900} n={70} pow={40} />
@@ -119,6 +120,7 @@ const B4: React.FC = () => {
           <Dust n={24} seed="k5" />
         </Cam>
       )}
+      {shelf ? null : <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 66%, rgba(9,3,38,.84) 75%, rgba(9,3,38,.97) 100%)", opacity: lin(f, sale, cr) }} />}
       <Finish />
       {f >= cr - 10 ? <T world={false} x={540} y={456} size={176} maxW={880} c={C.gold} s={sp(f, cr - 10, 200, 13) * (1 + 0.07 * sp(f, cr + 26, 260, 8) * (1 - lin(f, cr + 32, cr + 44)))}>{`₹${inr(v < 1 ? 1 : v)} CRORE`}</T> : null}
       <Title lines={[{ t: "Phir *earphone*,", at: -3 }, { t: "*speaker*, *ghadi*", at: "b4:speaker" }]} out={pich - 5} size={172} />
