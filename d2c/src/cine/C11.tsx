@@ -33,7 +33,7 @@ const B1: React.FC = () => {
         <L n="c11/bed" y={osc(f, 104, 13)} r={osc(f, 140, 0.7)} org="50% 60%" />
         <Zzz x={842} y={800 + osc(f, 104, 13)} />
         <Rain seed="r2" n={8} front from={amt - 4} />
-        <L n="c11/cloudF" d={1.2} x={osc(f, 230, 26)} y={14} />
+        <L n="c11/cloudF" d={1.2} x={osc(f, 230, 26)} y={14} s={1.14} />
         <Burst at={amt + 1} x={540} y={1330} r={420} n={18} /><Confetti at={amt + 2} x={540} y={1230} n={46} pow={34} />
         <Tag x={540} y={1326 + osc(f, 104, 8)} t={`₹${inr(n)}`} w={470} bump={amt + 24} s={sp(f, amt - 4, 190, 12)} sway={1.4} />
         <Dust n={24} seed="w1" c="#DDE4FF" />
@@ -85,7 +85,7 @@ const B2: React.FC = () => {
     </AbsoluteFill>
   );
 };
-const NEWS: [number, number, number, number][] = [[250, 1010, 420, -15], [840, 1000, 420, 13], [330, 1190, 440, 7], [760, 1200, 440, -9], [540, 1080, 560, -3]];
+const NEWS: [number, number, number, number][] = [[250, 940, 420, -15], [840, 930, 420, 13], [330, 1096, 440, 7], [760, 1106, 440, -9], [540, 1010, 560, -3]];
 const B3: React.FC = () => {
   const f = useF(), q = useQ();
   const wak = q("b3:wakefit"), bec = q("b3:bechta"), gad = q("b3:gadda"), aur = q("b3:aur"), khab = q("b3:khabar"), land = gad + 1;
@@ -123,7 +123,7 @@ const B4: React.FC = () => {
         <L n="c04/room" d={0.7} /><Beam x={540} w2={900} h={1480} o={0.30} /><Glow x={540} y={1000} r={640} c={C.gold} o={0.16 + 0.34 * lin(f, crore - 4, crore + 10)} /><Rays x={540} y={860} r={1000} o={0.34 * lin(f, crore + 6, crore + 22)} />
         <Shadow x={540} y={BASE + 8} w={640} o={0.75} />
         <div style={{ position: "absolute", inset: 0, transformOrigin: `540px ${BASE}px`, transform: `scaleY(${1 - hitS}) rotate(${sway * 0.7}deg)` }}>
-          {drop.map((d, i) => (f < d ? null : <React.Fragment key={i}><L n={`c11/mat${(i % 3) + 1}`} fr={[540 + (i % 2 ? 9 : -9), BASE - i * TH - 69 * MK - fall(f, d, 900, 8)]} fw={700} /><T x={470 + (i % 2 ? 9 : -9)} y={BASE - i * TH - 3 - fall(f, d, 900, 8)} size={31} c="#FFFFFF" shadow={false}>{i === 0 ? "SEASON 1 · 2019" : i === 4 ? "SEASON 5 · 2026" : `SEASON ${i + 1}`}</T></React.Fragment>))}
+          {drop.map((d, i) => (f < d ? null : <React.Fragment key={i}><L n={`c11/mat${(i % 3) + 1}`} fr={[540 + (i % 2 ? 9 : -9), BASE - i * TH - 69 * MK - fall(f, d, 900, 8)]} fw={700} /><Pill x={452 + (i % 2 ? 9 : -9)} y={BASE - i * TH - 22 - fall(f, d, 900, 8)} size={39} c={i === 0 || i === 4 ? C.gold : "rgba(201,184,255,.75)"} tc={i === 0 || i === 4 ? C.gold : C.cream} bg="rgba(20,8,66,.95)">{i === 0 ? "SEASON 1 · 2019" : i === 4 ? "SEASON 5 · 2026" : `SEASON ${i + 1}`}</Pill></React.Fragment>))}
           {f >= top ? <L n="c11/top" fr={[540, BASE - 5 * TH - 69 * MK - fall(f, top, 900, 8)]} fw={700} /> : null}
           {f >= top + 8 ? <Zzz x={738} y={BASE - 5 * TH - 178} k={0.72} /> : null}
         </div>
