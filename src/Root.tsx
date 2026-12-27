@@ -7,6 +7,8 @@ import { ToonReel, type ToonReelProps } from "./toon/ToonReel";
 import toonSample from "./toon-sample-props.json";
 import { DevoReel, type DevoReelProps } from "./devo/DevoReel";
 import devoSample from "./devo-sample-props.json";
+import { ChartReel, type ChartReelProps } from "./chart/ChartReel";
+import chartSample from "./chart-sample-props.json";
 import { Reel } from "./Reel";
 import astroSample from "./astro-sample-props.json";
 import sample from "./sample-props.json";
@@ -40,8 +42,23 @@ const devoMetadata: CalculateMetadataFunction<DevoReelProps> = ({ props }) => ({
   defaultOutName: "devo-reel",
 });
 
+const chartMetadata: CalculateMetadataFunction<ChartReelProps> = ({ props }) => ({
+  durationInFrames: Math.max(FPS * 3, Math.ceil(((props.durationMs + TAIL_MS) / 1000) * FPS)),
+  defaultOutName: "chart-reel",
+});
+
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition
+      id="ChartReel"
+      component={ChartReel}
+      width={1080}
+      height={1920}
+      fps={FPS}
+      durationInFrames={FPS * 40}
+      defaultProps={chartSample as unknown as ChartReelProps}
+      calculateMetadata={chartMetadata}
+    />
     <Composition
       id="Reel"
       component={Reel}

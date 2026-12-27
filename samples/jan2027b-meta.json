@@ -1,0 +1,618 @@
+[
+  {
+    "name": "naam-a",
+    "id": "67-naam-a",
+    "look": "chart-peach",
+    "type": "name letter",
+    "hook": "name + date",
+    "title": "A नाम वालों का 2027 कैसा रहेगा?",
+    "facts": [
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 12,
+        "moon": 1,
+        "house": 12
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 1,
+        "moon": 1,
+        "house": 1
+      },
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 5,
+        "moon": 1,
+        "house": 5
+      }
+    ],
+    "firstLine": "आपका नाम ए से शुरू होता है? तो दो हज़ार सत्ताईस में छब्बीस जून की तारीख लिख लीजिए।"
+  },
+  {
+    "name": "love2027",
+    "id": "68-love2027",
+    "look": "chart-cream",
+    "type": "2027 lucky list",
+    "hook": "only 2 rashis",
+    "title": "लव मैरिज 2027: सिर्फ़ 2 राशियों के सबसे मज़बूत योग",
+    "facts": [
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 4,
+        "house": 5
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 4,
+        "house": 7
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 6,
+        "house": 5
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 6,
+        "house": 7
+      },
+      {
+        "rule": "only-both-5-7",
+        "rashi": 4,
+        "moons": [
+          4,
+          6
+        ]
+      }
+    ],
+    "firstLine": "दो हज़ार सत्ताईस में लव मैरिज के सबसे मज़बूत योग, बारह में से सिर्फ़ दो राशियों के हैं।"
+  },
+  {
+    "name": "janm3",
+    "id": "69-janm3",
+    "look": "chart-haldi",
+    "type": "birth date",
+    "hook": "birth date + date",
+    "title": "3, 12, 21, 30 को जन्मे लोगों का 2027",
+    "facts": [
+      {
+        "rule": "mulank",
+        "number": 3,
+        "days": [
+          3,
+          12,
+          21,
+          30
+        ],
+        "planet": "गुरु"
+      },
+      {
+        "rule": "exalted",
+        "planet": "गुरु",
+        "rashi": 4
+      }
+    ],
+    "firstLine": "तीन, बारह, इक्कीस या तीस तारीख को जन्म हुआ है? तो पच्चीस जनवरी आपकी तारीख है।"
+  },
+  {
+    "name": "saathi",
+    "id": "70-saathi",
+    "look": "chart-peach",
+    "type": "screenshot game",
+    "hook": "game",
+    "title": "जीवनसाथी के नाम का पहला अक्षर? स्क्रीनशॉट लीजिए",
+    "facts": [],
+    "firstLine": "ये है सातवाँ घर, जीवनसाथी का घर। स्क्रीनशॉट लीजिए, उनके नाम का पहला अक्षर आ जाएगा।"
+  },
+  {
+    "name": "shani10",
+    "id": "71-shani10",
+    "look": "chart-haldi",
+    "type": "save this",
+    "hook": "saturday",
+    "title": "शनिवार सुबह शनि के ये 10 नाम",
+    "facts": [
+      {
+        "rule": "sadesati",
+        "moons": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "rule": "dhaiya",
+        "moons": [
+          5,
+          9,
+          6,
+          10
+        ]
+      }
+    ],
+    "firstLine": "साढ़े साती या ढैय्या चल रही है? तो हर शनिवार सुबह, शनि के ये दस नाम पढ़िए।"
+  },
+  {
+    "name": "janm9",
+    "id": "72-janm9",
+    "look": "chart-cream",
+    "type": "birth date",
+    "hook": "birth date + warning",
+    "title": "9, 18, 27 को जन्मे लोग: 1 अप्रैल तक गुस्से पर लगाम",
+    "facts": [
+      {
+        "rule": "mulank",
+        "number": 9,
+        "days": [
+          9,
+          18,
+          27
+        ],
+        "planet": "मंगल"
+      },
+      {
+        "rule": "retro",
+        "planet": "मंगल",
+        "from": "2027-01-10",
+        "to": "2027-04-01"
+      },
+      {
+        "rule": "transit",
+        "planet": "मंगल",
+        "rashi": 5,
+        "from": "2027-04-26",
+        "to": "2027-07-05"
+      }
+    ],
+    "firstLine": "नौ, अठारह या सत्ताईस तारीख को जन्म हुआ है? तो दस जनवरी से एक अप्रैल तक गुस्से पर लगाम रखिए।"
+  },
+  {
+    "name": "naam-s",
+    "id": "73-naam-s",
+    "look": "chart-peach",
+    "type": "name letter",
+    "hook": "name + date",
+    "title": "S नाम वालों का 2027: 3 जून को बड़ी राहत",
+    "facts": [
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 12,
+        "moon": 11,
+        "house": 2
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 1,
+        "moon": 11,
+        "house": 3
+      },
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 5,
+        "moon": 11,
+        "house": 7
+      },
+      {
+        "rule": "sadesati-since",
+        "moon": 11,
+        "year": 2020
+      }
+    ],
+    "firstLine": "आपका नाम एस से शुरू होता है? तो सात साल की थकान तीन जून को ख़त्म हो सकती है।"
+  },
+  {
+    "name": "sankranti",
+    "id": "74-sankranti",
+    "look": "chart-cream",
+    "type": "date confusion",
+    "hook": "14 or 15",
+    "title": "मकर संक्रांति 2027: 14 या 15 जनवरी?",
+    "facts": [
+      {
+        "rule": "sankranti",
+        "rashi": 10,
+        "date": "2027-01-14",
+        "after": "21:00",
+        "before": "21:30"
+      },
+      {
+        "rule": "weekday",
+        "date": "2027-01-15",
+        "is": 4
+      }
+    ],
+    "firstLine": "मकर संक्रांति चौदह को है या पंद्रह को? इस बार गड़बड़ यहीं हो रही है।"
+  },
+  {
+    "name": "elim12",
+    "id": "75-elim12",
+    "look": "chart-haldi",
+    "type": "elimination",
+    "hook": "12 to 1",
+    "title": "12 में से सिर्फ़ 1: 2027 की सबसे मज़बूत राशि",
+    "facts": [
+      {
+        "rule": "sadesati",
+        "moons": [
+          11,
+          12,
+          1,
+          2
+        ]
+      },
+      {
+        "rule": "dhaiya",
+        "moons": [
+          5,
+          9,
+          6,
+          10
+        ]
+      },
+      {
+        "rule": "house",
+        "planet": "राहु",
+        "rashi": 10,
+        "moon": 8,
+        "house": 3
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 1,
+        "moon": 8,
+        "house": 6
+      },
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 4,
+        "moon": 8,
+        "house": 9
+      }
+    ],
+    "firstLine": "बारह राशियाँ, पर दो हज़ार सत्ताईस की सबसे मज़बूत राशि सिर्फ़ एक। देखिए, आपकी राशि कौन से राउंड में बाहर होती है।"
+  },
+  {
+    "name": "naam-m",
+    "id": "76-naam-m",
+    "look": "chart-peach",
+    "type": "name letter",
+    "hook": "name + date",
+    "title": "M नाम वालों का 2027: अटके काम कब चलेंगे?",
+    "facts": [
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 12,
+        "moon": 5,
+        "house": 8
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 1,
+        "moon": 5,
+        "house": 9
+      },
+      {
+        "rule": "house",
+        "planet": "राहु",
+        "rashi": 10,
+        "moon": 5,
+        "house": 6
+      },
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 6,
+        "moon": 5,
+        "house": 2
+      }
+    ],
+    "firstLine": "आपका नाम एम से शुरू होता है? तो जो काम अटके हैं, उनके लिए तीन जून याद रखिए।"
+  },
+  {
+    "name": "jodi",
+    "id": "77-jodi",
+    "look": "chart-cream",
+    "type": "check it yourself",
+    "hook": "5-second test",
+    "title": "पार्टनर की राशि मिलाइए: 5 सेकंड का टेस्ट",
+    "facts": [
+      {
+        "rule": "bhakoot-good",
+        "counts": [
+          1,
+          3,
+          4,
+          7,
+          10,
+          11
+        ]
+      },
+      {
+        "rule": "count",
+        "from": 1,
+        "to": 7,
+        "is": 7
+      }
+    ],
+    "firstLine": "अपनी और पार्टनर की राशि पता है? तो पाँच सेकंड में देखिए, जोड़ी जमती है या नहीं।"
+  },
+  {
+    "name": "janm8",
+    "id": "78-janm8",
+    "look": "chart-haldi",
+    "type": "birth date",
+    "hook": "birth date + pain",
+    "title": "8, 17, 26 को जन्मे लोग: कुछ भी आसानी से क्यों नहीं मिलता?",
+    "facts": [
+      {
+        "rule": "mulank",
+        "number": 8,
+        "days": [
+          8,
+          17,
+          26
+        ],
+        "planet": "शनि"
+      },
+      {
+        "rule": "debilitated",
+        "planet": "शनि",
+        "rashi": 1
+      }
+    ],
+    "firstLine": "आठ, सत्रह या छब्बीस तारीख को जन्म हुआ है? तो ज़िंदगी में कुछ भी आसानी से नहीं मिला होगा।"
+  },
+  {
+    "name": "shot2027",
+    "id": "79-shot2027",
+    "look": "chart-peach",
+    "type": "screenshot game",
+    "hook": "game",
+    "title": "स्क्रीनशॉट लीजिए: 2027 में आपको क्या मिलेगा?",
+    "facts": [],
+    "firstLine": "स्क्रीनशॉट लीजिए! जिस घर पर रुकेगा, वही है आपका दो हज़ार सत्ताईस।"
+  },
+  {
+    "name": "naukri2027",
+    "id": "80-naukri2027",
+    "look": "chart-cream",
+    "type": "2027 lucky list",
+    "hook": "pain question",
+    "title": "2027 में नौकरी और प्रमोशन के योग: 6 राशियाँ",
+    "facts": [
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 1,
+        "house": 10
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 3,
+        "house": 10
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 11,
+        "house": 10
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 5,
+        "moon": 2,
+        "house": 10
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 5,
+        "moon": 4,
+        "house": 10
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 5,
+        "moon": 12,
+        "house": 10
+      }
+    ],
+    "firstLine": "नौकरी या प्रमोशन का इंतज़ार है? दो हज़ार सत्ताईस में छह राशियों के काम के घर पर गुरु की नज़र है।"
+  },
+  {
+    "name": "manglik5",
+    "id": "81-manglik5",
+    "look": "chart-haldi",
+    "type": "check it yourself",
+    "hook": "5-second test",
+    "title": "आप मांगलिक हैं या नहीं? 5 सेकंड में खुद देखिए",
+    "facts": [
+      {
+        "rule": "manglik",
+        "houses": [
+          1,
+          4,
+          7,
+          8,
+          12
+        ]
+      },
+      {
+        "rule": "exalted",
+        "planet": "मंगल",
+        "rashi": 10
+      }
+    ],
+    "firstLine": "आप मांगलिक हैं या नहीं? अपनी कुंडली खोलिए, पाँच सेकंड में पता चल जाएगा।"
+  },
+  {
+    "name": "naam-r",
+    "id": "82-naam-r",
+    "look": "chart-peach",
+    "type": "name letter",
+    "hook": "name + 2 dates",
+    "title": "R नाम वालों का 2027: दो बड़े मौके",
+    "facts": [
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 12,
+        "moon": 7,
+        "house": 6
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 1,
+        "moon": 7,
+        "house": 7
+      },
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 5,
+        "moon": 7,
+        "house": 11
+      }
+    ],
+    "firstLine": "आपका नाम आर से शुरू होता है? दो हज़ार सत्ताईस में आपके दो बड़े मौके हैं, तारीखें लिख लीजिए।"
+  },
+  {
+    "name": "ghar2027",
+    "id": "83-ghar2027",
+    "look": "chart-cream",
+    "type": "2027 lucky list",
+    "hook": "pain question",
+    "title": "अपना घर कब? 2027 में 6 राशियों के योग",
+    "facts": [
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 5,
+        "house": 4
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 7,
+        "house": 4
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 9,
+        "house": 4
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 5,
+        "moon": 6,
+        "house": 4
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 5,
+        "moon": 8,
+        "house": 4
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 5,
+        "moon": 10,
+        "house": 4
+      },
+      {
+        "rule": "retro",
+        "planet": "मंगल",
+        "from": "2027-01-10",
+        "to": "2027-04-01"
+      }
+    ],
+    "firstLine": "किराए का घर छोड़कर अपना घर कब? दो हज़ार सत्ताईस में छह राशियों के योग बन रहे हैं।"
+  },
+  {
+    "name": "naam-p",
+    "id": "84-naam-p",
+    "look": "chart-peach",
+    "type": "name letter",
+    "hook": "name + date",
+    "title": "P नाम वालों का 2027: 25 जनवरी से सबसे अच्छा समय",
+    "facts": [
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 4,
+        "moon": 6,
+        "house": 11
+      },
+      {
+        "rule": "guru-looks",
+        "rashi": 4,
+        "moon": 6,
+        "house": 7
+      },
+      {
+        "rule": "house",
+        "planet": "गुरु",
+        "rashi": 5,
+        "moon": 6,
+        "house": 12
+      }
+    ],
+    "firstLine": "आपका नाम पी से शुरू होता है? तो पच्चीस जनवरी से आपका सबसे अच्छा समय शुरू हो रहा है।"
+  },
+  {
+    "name": "karz2027",
+    "id": "85-karz2027",
+    "look": "chart-haldi",
+    "type": "2027 lucky list",
+    "hook": "pain question",
+    "title": "EMI और कर्ज़ से राहत: 2027 में 4 राशियों के योग",
+    "facts": [
+      {
+        "rule": "house",
+        "planet": "राहु",
+        "rashi": 10,
+        "moon": 5,
+        "house": 6
+      },
+      {
+        "rule": "house",
+        "planet": "केतु",
+        "rashi": 4,
+        "moon": 11,
+        "house": 6
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 12,
+        "moon": 7,
+        "house": 6
+      },
+      {
+        "rule": "house",
+        "planet": "शनि",
+        "rashi": 1,
+        "moon": 8,
+        "house": 6
+      }
+    ],
+    "firstLine": "ई एम आई और उधार से थक गए हैं? दो हज़ार सत्ताईस में चार राशियों को कर्ज़ से राहत के योग हैं।"
+  }
+]
