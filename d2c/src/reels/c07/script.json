@@ -1,0 +1,128 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c07",
+ "slug": "iceberg",
+ "no": "07",
+ "data": {
+  "sale": 500000,
+  "left": 20000,
+  "costs": [
+   {
+    "label": "MAAL",
+    "rs": 175000
+   },
+   {
+    "label": "DELIVERY",
+    "rs": 55000
+   },
+   {
+    "label": "DABBA",
+    "rs": 15000
+   },
+   {
+    "label": "WAPSI",
+    "rs": 45000
+   },
+   {
+    "label": "ADS",
+    "rs": 125000
+   },
+   {
+    "label": "PADA HUA MAAL",
+    "rs": 35000
+   },
+   {
+    "label": "AAPKI SALARY",
+    "rs": 30000
+   }
+  ]
+ },
+ "post": {
+  "title": "₹5 lakh ki sale, haath mein kitna",
+  "hook": "Mahine ki sale ₹5 lakh. Par paani ke neeche kya hai, wo kisi ne nahi dekha.",
+  "example": true,
+  "sources": [
+   "Example numbers (maan lo)"
+  ],
+  "caption": "Mahine ki sale ₹5 lakh. Sab bole wah. 👏 Par paani ke neeche kya hai, wo kisi ne nahi dekha. 🧊\n\nMaan lo:\n▪️ Maal: ₹1,75,000\n▪️ Ads: ₹1,25,000\n▪️ Delivery: ₹55,000\n▪️ Wapas aaye order: ₹45,000\n▪️ Godown mein pada maal: ₹35,000\n▪️ Aapki salary: ₹30,000\n▪️ Dabba: ₹15,000\n💰 Haath mein bacha: ₹20,000\n\nIs saal se:\n✅ Sale ka screenshot nahi, munafe ka hisaab\n✅ Har mahine ek hi sheet mein\n✅ Apni salary bhi kharche mein likho\n\n👇 Us dost ko bhejo jo sirf sale ka screenshot lagaata hai.\n\n(Example numbers hain.)\n\n#OnlineBusiness #BusinessHindi #ProfitVsSales #MeeshoSeller #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Mahine ki *sale, *₹5_lakh|paanch_lakh. Sab bole, *wah. Par *paani ke *neeche kya hai, wo kisi ne nahi dekha.",
+     "voice": "महीने की सेल, पांच लाख। सब बोले, वाह। पर पानी के नीचे क्या है, वो किसी ने नहीं देखा।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Sabse pehle *maal ka paisa. Phir *delivery. Phir *dabba. Aur wo order, jo *wapas aa gaye.",
+     "voice": "सबसे पहले माल का पैसा। फिर डिलीवरी। फिर डब्बा। और वो ऑर्डर, जो वापस आ गए।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Thoda *aur neeche chalo. *Ads ka bill. *Godown|godaam mein *pada maal. Aur aapki apni *salary, jo aapne kabhi *likhi hi nahi.",
+     "voice": "थोड़ा और नीचे चलो। ऐड्स का बिल। गोदाम में पड़ा माल। और आपकी अपनी सैलरी, जो आपने कभी लिखी ही नहीं।"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Maan lo sab *kaat diya. *Haath mein bacha, *₹20,000|bees_hazaar. *₹5_lakh|paanch_lakh ki sale, aur *₹20,000|bees_hazaar ki *kamaai.",
+     "voice": "मान लो सब काट दिया। हाथ में बचा, बीस हज़ार। पांच लाख की सेल, और बीस हज़ार की कमाई।"
+    }
+   ],
+   "hold": 0.45
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Isliye sale ka *screenshot nahi, *munafe ka hisaab rakho. *Har_mahine. Ek hi *sheet mein.",
+     "voice": "इसलिए सेल का स्क्रीनशॉट नहीं, मुनाफ़े का हिसाब रखो। हर महीने। एक ही शीट में।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo sirf *sale ka *screenshot lagaata hai.",
+     "voice": "ये उस दोस्त को भेजो, जो सिर्फ़ सेल का स्क्रीनशॉट लगाता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

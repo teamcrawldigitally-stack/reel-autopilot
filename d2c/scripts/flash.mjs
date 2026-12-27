@@ -79,7 +79,7 @@ function render(dest) {
   const tmp = path.join(root, "out", `${id}_tmp.mp4`);
   const mix = path.join(root, "out", `${id}_mix.mp4`);
   execFileSync("npx", ["remotion", "render", "src/index.ts", "Flash", tmp, `--props=${p}`, "--codec=h264", "--crf=18", "--x264-preset=veryfast", "--audio-codec=aac", "--audio-bitrate=256k", "--concurrency=2", "--log=error", "--overwrite", ...browser()], { cwd: root, stdio: "inherit" });
-  execFileSync("bash", ["scripts/mix_music.sh", tmp, "public/music/jailer-bed.wav", "0", mix, "0.16"], { cwd: root, stdio: "inherit" });
+  execFileSync("bash", ["scripts/mix_music.sh", tmp, "public/music/jailer-bed.wav", "0", mix, "0.12"], { cwd: root, stdio: "inherit" });
   const part = dest.replace(/\.mp4$/, ".part.mp4");
   execFileSync("ffmpeg", ["-v", "error", "-y", "-i", mix, "-vf", "scale=in_range=pc:out_range=tv,format=yuv420p", "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-crf", "18", "-maxrate", "12M", "-bufsize", "24M", "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-r", "30", "-color_range", "tv", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", part], { stdio: "inherit" });
   fs.renameSync(part, dest);

@@ -1,0 +1,115 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c01",
+ "slug": "popcorn",
+ "no": "02",
+ "data": {
+  "cinema": [
+   180,
+   250,
+   270
+  ],
+  "before": [
+   68,
+   32
+  ],
+  "after": [
+   16,
+   0,
+   84
+  ],
+  "packs": [
+   399,
+   749,
+   799
+  ]
+ },
+ "post": {
+  "title": "Popcorn ka medium kyun hota hai",
+  "hook": "Popcorn. Medium ₹250. Large ₹270. Aapne large liya na? Fas gaye.",
+  "example": true,
+  "sources": [
+   "Dan Ariely's magazine-subscription test with 100 MIT students (Predictably Irrational): 68 picked the cheap plan with two options, 84 picked the costly plan once a useless third option was added; summary by Gary Mortimer, QUT / The Conversation"
+  ],
+  "caption": "Medium ₹250. Large ₹270. Aapne large liya na? 🍿 Fas gaye.\n\nMedium bechne ke liye rakha hi nahi tha. Uska kaam hai large ko sasta dikhana. Isse kehte hain decoy pricing.\n\n🧪 100 students pe test:\n▪️ 2 plan the: 68 ne sasta liya\n▪️ Beech mein 1 bekaar plan daala: 84 ne mehenga liya\n\nAap bhi try karo:\n✅ Apne product ke 3 pack banao\n✅ Beech wala, bade wale ke daam ke paas rakho\n✅ Bada wala sabse achhi deal lagega\n\n👇 Us dost ko bhejo jo hamesha large leta hai.\n\nSource: Dan Ariely ka magazine test (Predictably Irrational). Cinema aur pack ke daam example hain.\n\n#OnlineBusiness #BusinessHindi #MarketingTricks #PricingStrategy #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Popcorn. Medium *₹250|dhaai_sau. *Large *₹270|do_sau_sattar. Aapne *large liya na? *Fas_gaye.",
+     "voice": "पॉपकॉर्न। मीडियम ढाई सौ। लार्ज दो सौ सत्तर। आपने लार्ज लिया ना? फंस गए।"
+    }
+   ],
+   "hold": 0.6
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Medium bechne ke liye rakha hi nahi tha. Uska *ek hi kaam hai. *Large ko *sasta dikhana.",
+     "voice": "मीडियम बेचने के लिए रखा ही नहीं था। उसका एक ही काम है। लार्ज को सस्ता दिखाना।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Ek *professor ne ise *test kiya. Magazine ke *do plan the. *100|sau mein se *68|adsath logon ne *sasta liya.",
+     "voice": "एक प्रोफ़ेसर ने इसे टेस्ट किया। मैगज़ीन के दो प्लान थे। सौ में से अड़सठ लोगों ने सस्ता लिया।"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Phir beech mein ek *bekaar plan daal diya. Ab *84|chaurasi logon ne *mehenga liya. *Daam wahi the.",
+     "voice": "फिर बीच में एक बेकार प्लान डाल दिया। अब चौरासी लोगों ने महंगा लिया। दाम वही थे।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aap bhi apne product ke *teen pack banao. *Beech_wala aisa rakho, ki *bada_wala sabse achhi *deal lage.",
+     "voice": "आप भी अपने प्रोडक्ट के तीन पैक बनाओ। बीच वाला ऐसा रखो, कि बड़ा वाला सबसे अच्छी डील लगे।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo hamesha *large leta hai.",
+     "voice": "ये उस दोस्त को भेजो, जो हमेशा लार्ज लेता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

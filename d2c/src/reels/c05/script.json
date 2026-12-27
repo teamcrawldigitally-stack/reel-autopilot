@@ -1,0 +1,97 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c05",
+ "slug": "10-minute",
+ "no": "05",
+ "data": {},
+ "post": {
+  "title": "10 minute delivery kaise hoti hai",
+  "hook": "Abhi order kiya. 10 minute mein ghar pe. Kaise?",
+  "example": false,
+  "sources": [
+   "Dark stores in India usually serve a 2-3 km radius, no walk-in customers (Base.com India; IIM Bangalore paper on quick commerce)",
+   "Order prepared in about 2 minutes inside the store (Blinkit rep., ITLN)",
+   "Products that do not sell in 5-7 days often lose shelf space (Base.com India)"
+  ],
+  "caption": "Abhi order kiya. 10 minute mein ghar pe. Kaise? 🛵\n\nAapke ghar ke paas ek chhupi hui dukaan hai. Naam hai dark store.\n▪️ Bahar board nahi, andar graahak nahi\n▪️ Order aate hi packing shuru\n▪️ Ghar zyadatar 2-3 km hi door\n▪️ Jo cheez roz nahi bikti, wo aksar rack se bahar\n\nApna saamaan wahan bechna hai?\n✅ Poori dukaan mat bhejo\n✅ Wo ek cheez bhejo jo log baar baar khareedte hain\n✅ Chhota pack, jaldi khatam hone wala\n\n👇 Us dost ko bhejo jo sab kuch 10 minute mein mangaata hai.\n\nSource: Base.com India, ITLN aur IIM Bangalore ka quick commerce paper.\n\n#QuickCommerce #OnlineBusiness #BusinessHindi #Blinkit #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Abhi *order kiya. *10_minute|das_minute mein ghar pe. *Kaise? Kyunki aapke *ghar ke paas, ek *chhupi_hui *dukaan hai.",
+     "voice": "अभी ऑर्डर किया। दस मिनट में घर पे। कैसे? क्योंकि आपके घर के पास, एक छुपी हुई दुकान है।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Iska naam hai *dark_store. Bahar *board nahi. Andar koi *graahak nahi. Sirf *rack, aur saamaan *uthaate log.",
+     "voice": "इसका नाम है डार्क स्टोर। बाहर बोर्ड नहीं। अंदर कोई ग्राहक नहीं। सिर्फ़ रैक, और सामान उठाते लोग।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Order aate hi *packing shuru. *Rider bahar taiyaar hai. Aur *ghar, zyadatar *2-3_km|do_teen_kilometre hi door.",
+     "voice": "ऑर्डर आते ही पैकिंग शुरू। राइडर बाहर तैयार है। और घर, ज़्यादातर दो तीन किलोमीटर ही दूर।"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Par wahan *jagah kam hai. Jo cheez *roz nahi bikti, wo aksar rack se *bahar ho jaati hai.",
+     "voice": "पर वहां जगह कम है। जो चीज़ रोज़ नहीं बिकती, वो अक्सर रैक से बाहर हो जाती है।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Apna saamaan wahan *bechna hai? *Poori_dukaan mat bhejo. Wo *ek_cheez bhejo, jo log *baar_baar khareedte hain.",
+     "voice": "अपना सामान वहां बेचना है? पूरी दुकान मत भेजो। वो एक चीज़ भेजो, जो लोग बार बार ख़रीदते हैं।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo sab kuch *10_minute|das_minute mein mangaata hai.",
+     "voice": "ये उस दोस्त को भेजो, जो सब कुछ दस मिनट में मंगाता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

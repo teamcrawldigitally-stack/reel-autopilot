@@ -124,7 +124,7 @@ for (const [si, sc] of script.scenes.entries()) {
       t += res.words[res.words.length - 1].e;
     }
   }
-  let sceneDur = t + TAIL + (si === script.scenes.length - 1 ? END_HOLD : 0);
+  let sceneDur = t + TAIL + (sc.hold ?? 0) + (si === script.scenes.length - 1 ? END_HOLD : 0);
   let audio = null;
   if (allAudio && parts.length) {
     // join: silence + clip + silence + clip ...

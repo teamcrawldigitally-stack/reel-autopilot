@@ -1,0 +1,106 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c09",
+ "slug": "7-seedhi",
+ "no": "09",
+ "data": {
+  "steps": [
+   "SALE KAM",
+   "DISCOUNT",
+   "AADAT",
+   "MUNAFA GAYA",
+   "ADS BAND",
+   "MAAL KHATAM",
+   "SHUTTER DOWN"
+  ]
+ },
+ "post": {
+  "title": "Brand 7 seedhiyon mein khatam hota hai",
+  "hook": "Ek brand 7 seedhiyon mein khatam hota hai. Aur teesri seedhi sabse khatarnaak hai.",
+  "example": false,
+  "sources": [
+   "A common business pattern (constant discounting trains people to wait); no statistic claimed"
+  ],
+  "caption": "Ek brand 7 seedhiyon mein khatam hota hai. 🪜 Teesri sabse khatarnaak hai.\n\n1️⃣ Sale thodi kam hui\n2️⃣ Bhaari discount laga diya\n3️⃣ Logon ko discount ki aadat pad gayi ⚠️\n4️⃣ Munafa gaya\n5️⃣ Ads band\n6️⃣ Maal khatam\n7️⃣ Shutter down\n\nBachna hai?\n✅ Tyohaar ki sale achhi hai, usse order badhte hain\n✅ Har hafte ki sale mat lagao\n✅ Daam giraane se pehle gift ya combo de ke dekho\n\n👇 Us dost ko bhejo jo har hafte sale lagaata hai.\n\nSource: aam business pattern hai, kisi survey ka number nahi.\n\n#OnlineBusiness #BusinessHindi #BrandBuilding #MeeshoSeller #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Ek brand *7|saat *seedhiyon mein *khatam hota hai. Aur *teesri seedhi, sabse *khatarnaak hai.",
+     "voice": "एक ब्रांड सात सीढ़ियों में ख़त्म होता है। और तीसरी सीढ़ी, सबसे ख़तरनाक है।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Pehli, sale thodi kam hui. *Doosri, bhaari *discount laga diya. Sale *wapas aa gayi. *Maza aa gaya.",
+     "voice": "पहली, सेल थोड़ी कम हुई। दूसरी, भारी डिस्काउंट लगा दिया। सेल वापस आ गई। मज़ा आ गया।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Teesri. Ab log *bina discount ke khareedte hi *nahi. Sab *agli sale ka *intezaar karte hain.",
+     "voice": "तीसरी। अब लोग बिना डिस्काउंट के ख़रीदते ही नहीं। सब अगली सेल का इंतज़ार करते हैं।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "*Chauthi, *munafa gaya. *Paanchvi, *ads band. *Chhathi, *maal khatam. *Saatvi, *shutter down.",
+     "voice": "चौथी, मुनाफ़ा गया। पांचवीं, ऐड्स बंद। छठी, माल ख़त्म। सातवीं, शटर डाउन।"
+    }
+   ],
+   "hold": 0.55
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "*Tyohaar ki sale achhi hai. *Har_hafte ki sale, *aadat ban jaati hai. Daam *giraane se pehle, ek *gift ya *combo de ke dekho.",
+     "voice": "त्योहार की सेल अच्छी है। हर हफ़्ते की सेल, आदत बन जाती है। दाम गिराने से पहले, एक गिफ़्ट या कॉम्बो दे के देखो।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo *har_hafte sale lagaata hai.",
+     "voice": "ये उस दोस्त को भेजो, जो हर हफ़्ते सेल लगाता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

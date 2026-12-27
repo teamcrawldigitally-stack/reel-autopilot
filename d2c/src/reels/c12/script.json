@@ -1,0 +1,104 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "ASLI CASE STUDY",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c12",
+ "slug": "tooti-taar",
+ "no": "12",
+ "brand": "boAt",
+ "data": {
+  "bends": 10000,
+  "each": 1500000,
+  "start": 3000000,
+  "sales_cr": 2931
+ },
+ "post": {
+  "title": "Ek tooti taar se bana boAt",
+  "hook": "Aapke charger ki taar bhi yahin se tootti hai na? Do doston ne isi se karodon ka brand bana diya.",
+  "example": false,
+  "sources": [
+   "boAt's own blog (boat-lifestyle.com, 'Co-founder Aman Gupta has plugged into a new zone'): first product was a tough charging cable and charger because cables broke near the connector and people taped them; life cycle of 10,000 bends; both founders put in ₹15 lakh each from savings; launched 2016",
+   "Outlook Business and exchange4media, Aug 2026: boAt FY26 revenue from operations ₹2,931 crore, profit after tax ₹84.5 crore, up 38%"
+  ],
+  "caption": "Charger ki taar yahin se tootti hai na? 🔌 Isi baat se bana boAt.\n\nKahani:\n▪️ 2016: do doston ne bas ek mazboot charging taar banayi\n▪️ Company ke hisaab se 10,000 baar modne pe bhi chale\n▪️ Dono ne apni bachat se ₹15-₹15 lakh lagaye\n▪️ Phir earphone, speaker, smartwatch\n▪️ Pichhle saal (FY26) ki sale: ₹2,931 crore\n\nAap kya seekho?\n✅ Naya idea dhoondne mein saal mat lagao\n✅ Dekho log roz kis cheez se pareshaan hain\n✅ Pehle wahi ek cheez theek karo\n\n👇 Us dost ko bhejo jiska charger tape pe chal raha hai.\n\nSource: boAt ka apna blog, Outlook Business (Aug 2026). Ye paid post nahi hai.\n\n#BrandStory #BusinessHindi #StartupIndia #D2CIndia #OnlineBusiness"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Aapke *charger ki *taar bhi, *yahin se *tootti hai na? *Do_doston ne *isi se, *karodon ka brand bana diya.",
+     "voice": "आपके चार्जर की तार भी, यहीं से टूटती है ना? दो दोस्तों ने इसी से, करोड़ों का ब्रांड बना दिया।"
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*2016|do_hazaar_solah mein, unhone bas *ek_taar banayi. *Company ke hisaab se, *10,000_baar|das_hazaar_baar *modo, tab bhi *chale.",
+     "voice": "दो हज़ार सोलह में, उन्होंने बस एक तार बनाई। कंपनी के हिसाब से, दस हज़ार बार मोड़ो, तब भी चले।"
+    }
+   ],
+   "hold": 0.45
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Dono ne apni *bachat se lagaye, *₹15-₹15_lakh|pandrah_pandrah_lakh. Brand ka *naam? *boAt|bote.",
+     "voice": "दोनों ने अपनी बचत से लगाए, पंद्रह पंद्रह लाख। ब्रांड का नाम? बोट।"
+    }
+   ],
+   "hold": 0.6
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Phir aaye *earphone, *speaker aur *ghadi. *Pichhle saal ki *sale, *₹2,931_crore|untees_sau_ikattees_karod.",
+     "voice": "फिर आए ईयरफ़ोन, स्पीकर और घड़ी। पिछले साल की सेल, उनतीस सौ इकतीस करोड़।"
+    }
+   ],
+   "hold": 0.75
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aap bhi *naya idea *mat dhoondo. *Dekho, log roz kis cheez se *pareshaan hain. *Wahi aapka *pehla_product hai.",
+     "voice": "आप भी नया आइडिया मत ढूंढो। देखो, लोग रोज़ किस चीज़ से परेशान हैं। वही आपका पहला प्रोडक्ट है।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jiska *charger *tape pe chal raha hai.",
+     "voice": "ये उस दोस्त को भेजो, जिसका चार्जर टेप पे चल रहा है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

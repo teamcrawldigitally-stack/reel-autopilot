@@ -1,0 +1,102 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c03",
+ "slug": "orders-2026",
+ "no": "01",
+ "data": {
+  "biryani": "10.68 crore",
+  "dubai": 366,
+  "matcha": 455,
+  "protein": 50,
+  "coconut": 2
+ },
+ "post": {
+  "title": "2026 mein India ne kya order kiya",
+  "hook": "Har second, lagbhag 4 biryani. Par asli mauka kahin aur hai.",
+  "example": false,
+  "sources": [
+   "How India Swiggy'd 2026 (21 Dec 2026): 106.8 million biryanis, about 3.9 a second (ThePrint, Business Today); Dubai chocolate orders +366% year on year (BW Disrupt)",
+   "How India Instamarted 2026: matcha +455%, protein orders up nearly 50%, coconut water more than doubled (YourStory, Curly Tales)"
+  ],
+  "caption": "Har second lagbhag 4 biryani. 🍛 Is saal Swiggy pe 10.68 crore biryani order hui. Par asli mauka kahin aur hai.\n\n2026 mein sabse tez kya badha:\n🍫 Dubai chocolate: +366%\n🍵 Matcha (Instamart): +455%\n💪 Protein wali cheezein: lagbhag +50%\n🥥 Nariyal paani: double se zyada\n\n2027 mein kuch bechna hai?\n✅ Wo mat dekho jo sabse bada hai, wahan bheed hai\n✅ Wo dekho jo tezi se badh raha hai\n✅ Chhota shuru karo, trend ke saath badho\n\n👇 Us dost ko bhejo jo naye saal mein business shuru karne wala hai.\n\nSource: How India Swiggy'd 2026 aur How India Instamarted 2026 reports.\n\n#BusinessIdeas2027 #OnlineBusiness #BusinessHindi #FoodBusiness #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*Har_second, lagbhag *4|chaar *biryani. Is saal *Swiggy pe itne order aaye. Par *asli_mauka *kahin aur hai.",
+     "voice": "हर सेकंड, लगभग चार बिरयानी। इस साल स्विगी पे इतने ऑर्डर आए। पर असली मौक़ा कहीं और है।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Dubai_chocolate ke order dekho. *Ek_saal mein, *366%|teen_sau_chhiyaasath_percent badh gaye.",
+     "voice": "दुबई चॉकलेट के ऑर्डर देखो। एक साल में, तीन सौ छियासठ परसेंट बढ़ गए।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Instamart pe *matcha, *455%|chaar_sau_pachpan_percent upar. *Protein wali cheezein, lagbhag *50%|pachaas_percent. Aur *nariyal_paani, *double se bhi zyada.",
+     "voice": "इंस्टामार्ट पे माचा, चार सौ पचपन परसेंट ऊपर। प्रोटीन वाली चीज़ें, लगभग पचास परसेंट। और नारियल पानी, डबल से भी ज़्यादा।"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "*Biryani badi hai, par wahan *bheed bhi badi hai. *Nayi_cheez chhoti hai, par wahan *jagah khaali hai.",
+     "voice": "बिरयानी बड़ी है, पर वहां भीड़ भी बड़ी है। नई चीज़ छोटी है, पर वहां जगह ख़ाली है।"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "*2027|do_hazaar_sattaais mein kuch *bechna hai? Wo mat dekho, jo *bada hai. *Wo_dekho, jo *tezi_se badh raha hai.",
+     "voice": "दो हज़ार सत्ताईस में कुछ बेचना है? वो मत देखो, जो बड़ा है। वो देखो, जो तेज़ी से बढ़ रहा है।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo *naye_saal mein business shuru karne wala hai.",
+     "voice": "ये उस दोस्त को भेजो, जो नए साल में बिज़नेस शुरू करने वाला है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c10",
+ "slug": "balti",
+ "no": "10",
+ "data": {
+  "new": 400,
+  "old": 1
+ },
+ "post": {
+  "title": "Naya graahak ₹400, purana ₹1",
+  "hook": "Naya graahak laane mein ₹400. Purana wapas laane mein ₹1. Phir bhi sab naye ke peeche bhaagte hain.",
+  "example": true,
+  "sources": [
+   "Example numbers (maan lo). A WhatsApp marketing message in India costs roughly ₹1"
+  ],
+  "caption": "Naya graahak laane mein ₹400. Purana wapas laane mein ₹1. Phir bhi sab naye ke peeche bhaagte hain. 🪣\n\nYe aisi balti hai jisme upar se paani daal rahe ho, aur neeche se tapak raha hai.\n\nChhed band karo:\n✅ Order ke 20 din baad ek WhatsApp message: \"Khatam hone wala hai? Dobara bhej doon?\"\n✅ Birthday ya tyohaar pe purane graahak ko pehle batao\n✅ Naya product aaye, toh pehla mauka unhe do\n\n👇 Us dost ko bhejo jo sirf naye graahak ke peeche bhaagta hai.\n\n(Maan lo wale example numbers hain. Asli kharcha har business ka alag.)\n\n#OnlineBusiness #WhatsAppBusiness #CustomerRetention #BusinessHindi #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Maan lo, *naya graahak laane mein *₹400|chaar_sau lagte hain. *Purana wapas laane mein, *₹1|ek_rupaya. Phir bhi sab *naye ke peeche *bhaagte hain.",
+     "voice": "मान लो, नया ग्राहक लाने में चार सौ लगते हैं। पुराना वापस लाने में, एक रुपया। फिर भी सब नए के पीछे भागते हैं।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Ye aisi *balti hai, jisme *upar se paani daal rahe ho. Aur *neeche se *tapak raha hai.",
+     "voice": "ये ऐसी बाल्टी है, जिसमें ऊपर से पानी डाल रहे हो। और नीचे से टपक रहा है।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Graahak ne *ek_baar khareeda. Phir na koi *message, na koi *yaad. Wo *doosri dukaan *chala gaya.",
+     "voice": "ग्राहक ने एक बार ख़रीदा। फिर ना कोई मैसेज, ना कोई याद। वो दूसरी दुकान चला गया।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "*Chhed band karna *aasaan hai. *20_din|bees_din baad, ek *WhatsApp message. *Khatam hone wala hai? *Dobara bhej doon?",
+     "voice": "छेद बंद करना आसान है। बीस दिन बाद, एक व्हाट्सऐप मैसेज। ख़त्म होने वाला है? दोबारा भेज दूं?"
+    }
+   ],
+   "hold": 0.65
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Balti *apne_aap *bharne lagegi. Aur har *naye graahak ka paisa, sach mein *kaam aayega.",
+     "voice": "बाल्टी अपने आप भरने लगेगी। और हर नए ग्राहक का पैसा, सच में काम आएगा।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo sirf *naye graahak ke peeche bhaagta hai.",
+     "voice": "ये उस दोस्त को भेजो, जो सिर्फ़ नए ग्राहक के पीछे भागता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

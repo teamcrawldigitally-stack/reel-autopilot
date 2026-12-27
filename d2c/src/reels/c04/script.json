@@ -1,0 +1,95 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c04",
+ "slug": "nau-sau-ninyaanve",
+ "no": "04",
+ "data": {},
+ "post": {
+  "title": "₹999 hi kyun, ₹1,000 kyun nahi",
+  "hook": "Daam ₹999. ₹1,000 kyun nahi? Kyunki ek rupaye mein aapka dimaag phisal jaata hai.",
+  "example": false,
+  "sources": [
+   "Anderson & Simester (2003), Effects of $9 Price Endings on Retail Sales: three field experiments, demand went up in all three (Kellogg School of Management)"
+  ],
+  "caption": "Daam ₹999. ₹1,000 kyun nahi? 🤔 Kyunki ek rupaye mein aapka dimaag phisal jaata hai.\n\n🧠 Dimaag number ko left se padhta hai. Pehle 9 dikha, toh laga ₹900 ke aas paas hai.\n\n🧪 America mein 3 test hue. Jis daam ke peeche 9 tha, uski demand teeno baar badhi.\n\nAap kya likho?\n✅ Sasta dikhna hai: aakhir mein 9 (₹499, ₹999)\n✅ Khaas dikhna hai: round number (₹5,000)\n✅ Dono mat milao, ek raasta chuno\n\n👇 Us dost ko bhejo jo ₹999 ko ₹900 bolta hai.\n\nSource: Anderson & Simester, 2003 (price ending in 9, teen field test).\n\n#MarketingTricks #OnlineBusiness #BusinessHindi #PricingStrategy #MeeshoSeller"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Daam *₹999|nau_sau_ninyaanve. *₹1,000|ek_hazaar *kyun nahi? Kyunki *ek_rupaye mein, aapka *dimaag *phisal jaata hai.",
+     "voice": "दाम नौ सौ निन्यानवे। एक हज़ार क्यों नहीं? क्योंकि एक रुपये में, आपका दिमाग़ फिसल जाता है।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Dimaag number ko *left se padhta hai. *Pehle *9|nau dikha, toh laga *₹900|nau_sau ke aas paas hai. *Hazaar laga hi nahi.",
+     "voice": "दिमाग़ नंबर को लेफ़्ट से पढ़ता है। पहले नौ दिखा, तो लगा नौ सौ के आस पास है। हज़ार लगा ही नहीं।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "America mein iske *teen test hue. Jis daam ke *peeche *9|nau tha, uski *demand *teeno_baar badhi.",
+     "voice": "अमेरिका में इसके तीन टेस्ट हुए। जिस दाम के पीछे नौ था, उसकी डिमांड तीनों बार बढ़ी।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Par kai *mehenge brand *ulta karte hain. *Seedha *₹5,000|paanch_hazaar. Kyunki unhe *sasta dikhna hi nahi hai.",
+     "voice": "पर कई महंगे ब्रांड उल्टा करते हैं। सीधा पांच हज़ार। क्योंकि उन्हें सस्ता दिखना ही नहीं है।"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Toh aap kya *likho? *Sasta dikhna hai, toh aakhir mein *9|nau. *Khaas dikhna hai, toh seedha *round number.",
+     "voice": "तो आप क्या लिखो? सस्ता दिखना है, तो आख़िर में नौ। ख़ास दिखना है, तो सीधा राउंड नंबर।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo *₹999|nau_sau_ninyaanve ko *₹900|nau_sau bolta hai.",
+     "voice": "ये उस दोस्त को भेजो, जो नौ सौ निन्यानवे को नौ सौ बोलता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

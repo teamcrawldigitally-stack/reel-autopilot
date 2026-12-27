@@ -1,0 +1,108 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "ASLI CASE STUDY",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c11",
+ "slug": "neend-ke-paise",
+ "no": "11",
+ "brand": "Wakefit",
+ "data": {
+  "prize": 960000,
+  "days": 60,
+  "hours": 9,
+  "forms": 200000,
+  "picked": 10,
+  "since": 2019,
+  "sales_cr": 1489
+ },
+ "post": {
+  "title": "Sirf neend ke ₹9.6 lakh",
+  "hook": "Sirf neend lene ke, ₹9.6 lakh! Mumbai ki ek ladki ko, sach mein mile.",
+  "example": false,
+  "sources": [
+   "Business Today, 9 Nov 2026: Jiniya Chatterjee of Mumbai won ₹9.6 lakh in Wakefit's fifth Sleep Internship, a 60-day contest of about nine hours of sleep a day; over 2 lakh applications; first four seasons since 2019 drew more than 10 lakh applications and paid 65 interns ₹1 lakh each",
+   "BestMediaInfo, Nov 2026: season 5 had over 2 lakh applications for 10 spots; season 1 (launched Nov 2019) drew 1.7 lakh",
+   "Wakefit Innovations FY26 results (Indian Startup News, 23 May 2026): revenue from operations ₹1,488.9 crore, up 16.9%"
+  ],
+  "caption": "Sirf neend lene ke ₹9.6 lakh! 😴💰 Mumbai ki ek ladki ko, November 2026 mein sach mein mile.\n\nPaisa diya Wakefit ne, jo gadde bechta hai:\n▪️ 60 din, roz lagbhag 9 ghante ki neend\n▪️ 2 lakh se zyada form, chune gaye 10 log\n▪️ 2019 se ab tak ye paanch baar hua\n▪️ Har baar khabar bani: Business Today, India Today, YourStory\n\nBrand ki pichhle saal ki sale: ₹1,489 crore (FY26).\n\nAap kya seekho?\n✅ Sirf \"hamara product best hai\" mat bolo\n✅ Product se judi ek mazedaar baat banao\n✅ Aisi, ki log khud apne dost ko bhejein\n\n👇 Us dost ko bhejo jo din bhar sota hai.\n\nSource: Business Today (9 Nov 2026), BestMediaInfo, Wakefit FY26 results. Ye paid post nahi hai.\n\n#BrandStory #MarketingHindi #BusinessHindi #D2CIndia #OnlineBusiness"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Sirf *neend lene ke, *₹9.6_lakh|nau_lakh_saath_hazaar! *Mumbai ki ek ladki ko, *sach_mein mile.",
+     "voice": "सिर्फ़ नींद लेने के, नौ लाख साठ हज़ार! मुंबई की एक लड़की को, सच में मिले।"
+    }
+   ],
+   "hold": 0.45
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*60_din|saath_din, roz *9_ghante|nau_ghante sona. *Form aaye, *2_lakh|do_lakh se zyada. *Chune gaye, sirf *10|das.",
+     "voice": "साठ दिन, रोज़ नौ घंटे सोना। फ़ॉर्म आए, दो लाख से ज़्यादा। चुने गए, सिर्फ़ दस।"
+    }
+   ],
+   "hold": 0.3
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Paisa *kisne diya? *Wakefit|wake_fit ne. *Bechta kya hai? *Gadda! Aur ye *khabar, *akhbaaron ne khud chhaapi.",
+     "voice": "पैसा किसने दिया? वेकफ़िट ने। बेचता क्या है? गद्दा! और ये ख़बर, अख़बारों ने ख़ुद छापी।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Ye *khel *2019|do_hazaar_unnees se chal raha hai. Aur *pichhle saal ki *sale? *₹1,489_crore|chaudah_sau_navasi_karod.",
+     "voice": "ये खेल दो हज़ार उन्नीस से चल रहा है। और पिछले साल की सेल? चौदह सौ नवासी करोड़।"
+    }
+   ],
+   "hold": 0.7
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Aap bhi *product *mat chillao. Ek *mazedaar baat banao, jo log *khud *share karein.",
+     "voice": "आप भी प्रोडक्ट मत चिल्लाओ। एक मज़ेदार बात बनाओ, जो लोग ख़ुद शेयर करें।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo *din_bhar sota hai.",
+     "voice": "ये उस दोस्त को भेजो, जो दिन भर सोता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

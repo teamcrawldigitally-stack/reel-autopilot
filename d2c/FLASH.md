@@ -4,7 +4,14 @@ Akshay, 22 Dec 2026: views were very low, so Claude changed the format and runs 
 He will not approve scripts or topics. Claude makes, checks, approves and posts everything.
 
 This file replaces the old CASE format (HISAAB.md) for all new D2C reels.
-The cartoon look stays (Rohit, Priya, the same sets).
+
+**New look from 28 Dec 2026 (Akshay asked for a different style):** the same JSON is now drawn by `src/cine/News.tsx` in the dark 3D clay look
+(see `CINE.md`). Nothing changes in how a reel is written: same visual types, sets, persons, cues and commands.
+- Rohit and Priya are clay figures now. The pastel sets became dark 3D sets with the same names.
+- Headline = the hook lines in beat 1, and the visual's `title` / `label` / `kicker` in the other beats. Keep each line under about 18 letters.
+- `value` is drawn very big, so keep it short ("₹460 Cr", "+76.7%", "11x").
+- Manifest field `look` is "clay cinema 3D" for these.
+- The old cartoon composition is still in `src/flash/Flash.tsx` (`FlashReel`), not used.
 
 ## Why the format changed
 

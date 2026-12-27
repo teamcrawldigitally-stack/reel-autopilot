@@ -1,0 +1,101 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c06",
+ "slug": "free-delivery",
+ "no": "06",
+ "data": {
+  "cart": 380,
+  "line": 499,
+  "extra": 150,
+  "delivery": 40,
+  "average": 400
+ },
+ "post": {
+  "title": "Free delivery ₹499 pe hi kyun",
+  "hook": "Cart mein ₹380. Free delivery ₹499 pe. Aur aapne ek cheez aur daal di.",
+  "example": true,
+  "sources": [
+   "Example numbers. Free-delivery line kept a little above the average order is a common store practice"
+  ],
+  "caption": "Cart mein ₹380. Free delivery ₹499 pe. Aur aapne ek cheez aur daal di. 🛒\n\n₹40 ki delivery bachaane ke liye ₹150 ka saamaan le liya. Dukaandaar khush: dabba ek, delivery ek, par bill bada.\n\nYe line aise hi nahi rakhi jaati:\n✅ Pehle dekho log average kitne ka lete hain (maan lo ₹400)\n✅ Free delivery ki line usse thodi upar rakho (₹499)\n✅ Bahut upar rakhi toh log cart chhod denge\n✅ Cart mein likho: \"bas ₹119 aur, free delivery\"\n\n👇 Us dost ko bhejo jo free delivery ke chakkar mein zyada kharch karta hai.\n\n(Example numbers hain.)\n\n#OnlineBusiness #MarketingTricks #ShopifyIndia #BusinessHindi #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Cart mein saamaan, *₹380|teen_sau_assi ka. *Free_delivery, *₹499|chaar_sau_ninyaanve pe. Aur aapne, *ek_cheez *aur daal di.",
+     "voice": "कार्ट में सामान, तीन सौ अस्सी का। फ़्री डिलीवरी, चार सौ निन्यानवे पे। और आपने, एक चीज़ और डाल दी।"
+    }
+   ],
+   "hold": 0.4
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*₹40|chaalis_rupaye ki delivery *bachaane ke liye, *₹150|dedh_sau ka saamaan *le_liya.",
+     "voice": "चालीस रुपये की डिलीवरी बचाने के लिए, डेढ़ सौ का सामान ले लिया।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Dukaandaar khush. *Dabba ek, *delivery ek, par *bill *bada ho gaya.",
+     "voice": "दुकानदार ख़ुश। डब्बा एक, डिलीवरी एक, पर बिल बड़ा हो गया।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Ye *line aise hi nahi rakhi jaati. Log *average|ausat *₹400|chaar_sau ka lete hain, toh line usse *thodi_upar. *Haath pahunch jaaye, bas utni.",
+     "voice": "ये लाइन ऐसे ही नहीं रखी जाती। लोग औसत चार सौ का लेते हैं, तो लाइन उससे थोड़ी ऊपर। हाथ पहुंच जाए, बस उतनी।"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Apni dukaan pe bhi *yahi karo. Line *bahut_upar rakhi, toh log *cart chhod ke *chale jaayenge.",
+     "voice": "अपनी दुकान पे भी यही करो। लाइन बहुत ऊपर रखी, तो लोग कार्ट छोड़ के चले जाएंगे।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo *free_delivery ke chakkar mein zyada kharch karta hai.",
+     "voice": "ये उस दोस्त को भेजो, जो फ़्री डिलीवरी के चक्कर में ज़्यादा ख़र्च करता है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

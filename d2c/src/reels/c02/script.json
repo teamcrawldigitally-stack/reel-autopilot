@@ -1,0 +1,127 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c02",
+ "slug": "tshirt",
+ "no": "03",
+ "data": {
+  "price": 999,
+  "parts": [
+   {
+    "label": "BANANA",
+    "rs": 180
+   },
+   {
+    "label": "TAX + FEES",
+    "rs": 73
+   },
+   {
+    "label": "DABBA + DELIVERY",
+    "rs": 90
+   },
+   {
+    "label": "WAPSI",
+    "rs": 80
+   },
+   {
+    "label": "ADS",
+    "rs": 350
+   },
+   {
+    "label": "TEAM + SOFTWARE",
+    "rs": 150
+   },
+   {
+    "label": "BACHA",
+    "rs": 76
+   }
+  ]
+ },
+ "post": {
+  "title": "₹999 ki T-shirt ka asli hisaab",
+  "hook": "₹999 ki T-shirt. Banane mein lage ₹180. Toh baaki paisa gaya kahan?",
+  "example": true,
+  "sources": [
+   "Example numbers (maan lo). GST on clothing priced up to ₹2,500 taken at 5%, inside the ₹999"
+  ],
+  "caption": "₹999 ki T-shirt. Banane mein lage ₹180. Toh baaki ₹819 gaya kahan? 👕\n\nMaan lo ek online brand ka hisaab aisa hai:\n▪️ Banana: ₹180\n▪️ Tax + payment fees: ₹73\n▪️ Dabba + delivery: ₹90\n▪️ Wapas aane wale orders: ₹80\n▪️ Instagram ads: ₹350\n▪️ Team + software: ₹150\n▪️ Haath mein bacha: ₹76\n\nBechte ho? Toh:\n✅ Daam rakhne se pehle har kharcha likho\n✅ Ads ka kharcha har order pe baanto\n✅ Wapsi ka paisa bhi jodo\n\n👇 Us dost ko bhejo jo har cheez pe bolta hai, itna mehenga kyun?\n\n(Example numbers. Har brand ka hisaab alag hota hai.)\n\n#OnlineBusiness #ClothingBrand #MeeshoSeller #BusinessHindi #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "*₹999|nau_sau_ninyaanve ki *T-shirt|tee_shirt. Maan lo, banane mein lage *₹180|ek_sau_assi. Toh *baaki paisa gaya *kahan?",
+     "voice": "नौ सौ निन्यानवे की टी शर्ट। मान लो, बनाने में लगे एक सौ अस्सी। तो बाकी पैसा गया कहां?"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Tax aur payment ki *fees, *₹73|tihattar. *Dabba aur delivery, *₹90|nabbe.",
+     "voice": "टैक्स और पेमेंट की फ़ीस, तिहत्तर। डब्बा और डिलीवरी, नब्बे।"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Kuch log T-shirt|tee_shirt *wapas bhej dete hain. Uska kharcha bhi, har T-shirt|tee_shirt pe *₹80|assi.",
+     "voice": "कुछ लोग टी शर्ट वापस भेज देते हैं। उसका ख़र्चा भी, हर टी शर्ट पे अस्सी।"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Aur *sabse_bada hissa? Instagram ke *ads. *₹350|saadhe_teen_sau. *Team aur software, *₹150|dedh_sau.",
+     "voice": "और सबसे बड़ा हिस्सा? इंस्टाग्राम के ऐड्स। साढ़े तीन सौ। टीम और सॉफ़्टवेयर, डेढ़ सौ।"
+    }
+   ],
+   "hold": 0.2
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Brand ke haath mein *bacha, sirf *₹76|chhihattar_rupaye. Isliye *bechne se pehle, *har_kharcha likho. Warna sale hogi, *kamaai nahi.",
+     "voice": "ब्रांड के हाथ में बचा, सिर्फ़ छिहत्तर रुपये। इसलिए बेचने से पहले, हर ख़र्चा लिखो। वरना सेल होगी, कमाई नहीं।"
+    }
+   ],
+   "hold": 0.4
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo har cheez pe bolta hai, *itna_mehenga kyun?",
+     "voice": "ये उस दोस्त को भेजो, जो हर चीज़ पे बोलता है, इतना महंगा क्यों?"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

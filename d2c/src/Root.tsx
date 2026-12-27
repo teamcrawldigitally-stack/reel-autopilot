@@ -1,7 +1,8 @@
 import React from "react";
 import { Composition, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
-import { FlashReel, FlashProps, flashFrames } from "./flash/Flash";
+import { FlashProps, flashFrames } from "./flash/Flash";
+import { NewsReel } from "./cine/News"; // clay-cinema look for the daily reels, from 28 Dec 2026 (the old look is FlashReel in ./flash/Flash)
 import flashDefault from "./flash/default.json";
 import { Case01Cover } from "./reels/case01/Cover";
 import { Case01Reel } from "./reels/case01/Reel";
@@ -174,6 +175,7 @@ const fonts: [string, string, string][] = [
   ["Inter", "Inter-Bold.otf", "700"],
   ["Inter", "Inter-ExtraBold.otf", "800"],
   ["Inter", "Inter-Black.otf", "900"],
+  ["AntonRupee", "AntonRupee.woff2", "400"],
 ];
 fonts.forEach(([family, file, weight]) => {
   loadFont({ family, url: staticFile(`fonts/${file}`), weight });
@@ -291,7 +293,7 @@ export const Root: React.FC = () => (
     <Composition id="Case36Cover" component={Case36Cover} durationInFrames={1} {...V} />
     <Composition
       id="Flash"
-      component={FlashReel}
+      component={NewsReel}
       durationInFrames={300}
       {...V}
       defaultProps={flashDefault as unknown as FlashProps}

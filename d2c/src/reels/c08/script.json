@@ -1,0 +1,95 @@
+{
+ "look": "cine",
+ "format": "cine",
+ "series": "brand-ka-raaz",
+ "tag": "BRAND KA RAAZ",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.15,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.12,
+  "tail": 0.16,
+  "endHold": 0.9,
+  "lead": 0.06
+ },
+ "id": "c08",
+ "slug": "ai-dukaan",
+ "no": "08",
+ "data": {},
+ "post": {
+  "title": "Wo so raha hai, dukaan chal rahi hai",
+  "hook": "Raat ke do baje hain. Ye banda so raha hai. Aur iski dukaan chal rahi hai.",
+  "example": false,
+  "sources": [
+   "What today's AI tools can do for a small shop: auto-replies on chat, photo background change, caption writing, daily sales summary (general product features, no numbers claimed)"
+  ],
+  "caption": "Raat ke 2 baje. 🌙 Ye banda so raha hai. Aur iski dukaan chal rahi hai. Kaise? AI.\n\nAkele business chala rahe ho? AI se ye 3 kaam karwao:\n✅ Customer ke sawaal ka jawaab (size, daam, delivery)\n✅ Phone se kheenchi photo ka background, aur caption\n✅ Roz subah ka hisaab: kya bika, kya khatam hone wala hai\n\n⚠️ Ek baar khud zaroor padh lo. AI galti bhi karta hai.\n\nPar achha product banana, wo aapko hi karna hai. ❤️\n\n👇 Us dost ko bhejo jo saara kaam akele kar raha hai.\n\nSource: aaj ke AI tools ke aam features (chat reply, photo edit, caption, summary).\n\n#AIForBusiness #OnlineBusiness #BusinessHindi #WhatsAppBusiness #SmallBusinessIndia"
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Raat ke *do baje hain. Ye *banda *so raha hai. Aur iski *dukaan *chal rahi hai.",
+     "voice": "रात के दो बजे हैं। ये बंदा सो रहा है। और इसकी दुकान चल रही है।"
+    }
+   ],
+   "hold": 0.35
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Customer ne pucha, *large size hai kya? *AI|a_eye ne usi waqt *jawaab de diya. *Order aa gaya.",
+     "voice": "कस्टमर ने पूछा, लार्ज साइज़ है क्या? ए आई ने उसी वक़्त जवाब दे दिया। ऑर्डर आ गया।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Product ki *photo phone se kheenchi thi. *AI|a_eye ne peeche ka *background badal diya. *Caption bhi likh diya.",
+     "voice": "प्रोडक्ट की फ़ोटो फ़ोन से खींची थी। ए आई ने पीछे का बैकग्राउंड बदल दिया। कैप्शन भी लिख दिया।"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Kal *kya_bika, kya *khatam hone wala hai, *subah tak poora *hisaab taiyaar.",
+     "voice": "कल क्या बिका, क्या ख़त्म होने वाला है, सुबह तक पूरा हिसाब तैयार।"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Par *ek kaam *AI|a_eye nahi karega. *Achha_product banana. Wo *aapko hi karna hai.",
+     "voice": "पर एक काम ए आई नहीं करेगा। अच्छा प्रोडक्ट बनाना। वो आपको ही करना है।"
+    }
+   ],
+   "hold": 0.25
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye us *dost ko bhejo, jo saara kaam *akele kar raha hai.",
+     "voice": "ये उस दोस्त को भेजो, जो सारा काम अकेले कर रहा है।"
+    },
+    {
+     "roman": "Aur *follow karo. Roz ek *brand_ka_raaz.",
+     "voice": "और फ़ॉलो करो। रोज़ एक ब्रांड का राज़।"
+    }
+   ]
+  }
+ ]
+}

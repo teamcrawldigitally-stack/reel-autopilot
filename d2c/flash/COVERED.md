@@ -15,6 +15,18 @@ Add one line per reel: id · date queued · series · topic · main source.
 - f11-repeat · 22 Dec 2026 · DATA · 55% founders under-invest in retention (DSG × Meta × ViralMint) + repeat math
 - f12-freeship · 22 Dec 2026 · PAISA MATH · Free shipping threshold 20–30% above AOV (example)
 - f15-hocco · 26 Dec 2026 · STORY · Hocco ice cream ₹460 Cr from Sofina (₹290 Cr fresh, ₹170 Cr secondary), 80% offline, rest quick commerce · YourStory 23 Dec 2026
+- c03-orders-2026 · 28 Dec 2026 · BRAND KA RAAZ #1 · Swiggy 2026: 10.68 crore biryani (~4 a second), Dubai chocolate +366%, matcha +455%, protein ~+50%, coconut water 2x+ · How India Swiggy'd / Instamarted 2026
+- c01-popcorn · 28 Dec 2026 · BRAND KA RAAZ #2 · Decoy pricing: medium popcorn, Ariely magazine test 68 → 84 · Dan Ariely
+- c02-tshirt · 28 Dec 2026 · BRAND KA RAAZ #3 · Where ₹999 of a T-shirt goes, ₹76 left (example)
+- c04-nau-sau-ninyaanve · 28 Dec 2026 · BRAND KA RAAZ #4 · Prices ending in 9 · Anderson & Simester 2003
+- c05-10-minute · 28 Dec 2026 · BRAND KA RAAZ #5 · Dark stores, 2-3 km, slow products lose the shelf · Base.com, ITLN, IIM Bangalore
+- c06-free-delivery · 28 Dec 2026 · BRAND KA RAAZ #6 · Free delivery line a little above the average order (example)
+- c07-iceberg · 28 Dec 2026 · BRAND KA RAAZ #7 · ₹5 lakh sale, ₹20,000 kept (example)
+- c08-ai-dukaan · 28 Dec 2026 · BRAND KA RAAZ #8 · What AI can do for a one-person shop
+- c09-7-seedhi · 28 Dec 2026 · BRAND KA RAAZ #9 · Seven steps from discount to shutter down
+- c10-balti · 28 Dec 2026 · BRAND KA RAAZ #10 · Leaking bucket: new customer ₹400, old one ₹1 (example)
+- c11-neend-ke-paise · 28 Dec 2026 · CASE STUDY · Wakefit Sleep Internship: ₹9.6 lakh for 60 days of sleep, 2 lakh+ forms, FY26 sales ₹1,489 Cr · Business Today / BestMediaInfo
+- c12-tooti-taar · 28 Dec 2026 · CASE STUDY · boAt: first product was a cable that does not break, 10,000 bends (company claim), ₹15 lakh each, FY26 sales ₹2,931 Cr · boAt blog / Outlook Business
 
 ## Evergreen topic bank (PAISA MATH / DATA), use when there is no fresh news
 
