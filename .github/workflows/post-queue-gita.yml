@@ -38,6 +38,10 @@ on:
         type: choice
         options: ["1"]
         default: "1"
+      item:
+        description: "test mode only: id of the reel to check with Instagram (empty = the next one). Publishes nothing."
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -98,6 +102,7 @@ jobs:
           MODE: ${{ inputs.mode }}
           KIND: ${{ inputs.kind }}
           SLOT: ${{ inputs.slot }}
+          ITEM: ${{ inputs.item }}
         run: |
           if [ "$EVENT" = "schedule" ]; then
             case "$SCHEDULE" in
@@ -107,7 +112,9 @@ jobs:
             esac
           else
             ARGS="--kind $KIND"
+            case "$ITEM" in *[!a-z0-9-]*) echo "::error::item may only hold a-z, 0-9 and -"; exit 1 ;; esac
             [ "$MODE" = "test" ] && ARGS="$ARGS --dry-run"
+            [ "$MODE" = "test" ] && [ -n "$ITEM" ] && ARGS="$ARGS --item $ITEM"
             [ "$MODE" = "post-now" ] && ARGS="$ARGS --force"
             [ "$MODE" = "slot" ] && ARGS="$ARGS --slot $SLOT"
           fi

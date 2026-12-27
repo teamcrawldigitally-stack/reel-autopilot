@@ -114,6 +114,9 @@ export const account = async (token, igUserId) => {
 };
 export const publishingQuota = (token, userId) =>
   call("GET", `${BASE}/${userId}/content_publishing_limit?fields=quota_usage,config`, token).then((r) => r.data?.[0] ?? null);
+// true once Instagram itself shows the AI label on a published post.
+export const showsAiLabel = (token, mediaId) =>
+  call("GET", `${BASE}/${mediaId}?fields=is_ai_generated`, token).then((r) => r.is_ai_generated === true);
 export const recentMedia = (token, userId) =>
   call("GET", `${BASE}/${userId}/media?fields=id,caption,timestamp,permalink&limit=10`, token).then((r) => r.data ?? []);
 
@@ -121,8 +124,11 @@ export const recentMedia = (token, userId) =>
 // for Business): the file goes straight to Instagram, no public link needed.
 export const canUploadDirectly = () => isFacebookHost();
 
-const containerForm = ({ caption, shareToFeed = true, thumbOffsetMs, audioName, trialGraduation }) => {
+// aiLabel: true puts Instagram's own AI label on the reel (needed for realistic AI video; it can only be set here,
+// when the container is made). If Instagram refuses it, the call fails, so such a reel is never posted without it.
+export const containerForm = ({ caption, shareToFeed = true, thumbOffsetMs, audioName, trialGraduation, aiLabel }) => {
   const form = { media_type: "REELS", caption };
+  if (aiLabel === true) form.is_ai_generated = "true";
   if (trialGraduation) form.trial_params = JSON.stringify({ graduation_strategy: trialGraduation });
   else form.share_to_feed = String(shareToFeed);
   if (thumbOffsetMs != null) form.thumb_offset = String(thumbOffsetMs);

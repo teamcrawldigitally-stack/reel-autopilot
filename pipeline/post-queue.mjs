@@ -5,12 +5,13 @@
 //              normally; needs "trialCopy": {"enabled": true, "graduation": "SS_PERFORMANCE"|"MANUAL"}
 //   --dry-run  checks the token and account, uploads the video and lets Instagram process it, but publishes nothing
 //   --force    posts even if today's limit for this kind is reached
+//   --item ID  (only with --dry-run) checks this reel with Instagram instead of the next one, even before its day
 //   --slot N   this run is for the Nth post of the day of this kind; skip if N posts of this kind already went out
 //              today (lets backup start times retry a slot that GitHub dropped without posting twice)
 import fs from "node:fs";
 import path from "node:path";
 import { hostVideo } from "./host-video.mjs";
-import { account, canUploadDirectly, loadToken, prepareReel, publishContainer, publishingQuota, recentMedia, refreshTokenIfDue } from "./instagram.mjs";
+import { account, canUploadDirectly, loadToken, prepareReel, publishContainer, publishingQuota, recentMedia, refreshTokenIfDue, showsAiLabel } from "./instagram.mjs";
 import { localDate, log, readJson, ROOT, writeJson } from "./lib.mjs";
 import { inQuietHours } from "./quiet-hours.mjs";
 
@@ -21,6 +22,8 @@ const force = args.includes("--force");
 const kind = args.includes("--kind") ? args[args.indexOf("--kind") + 1] : "normal";
 const slot = args.includes("--slot") ? Number(args[args.indexOf("--slot") + 1]) : 0;
 if (!["normal", "trial"].includes(kind)) throw new Error(`--kind must be normal or trial, not ${kind}`);
+const onlyItem = args.includes("--item") ? args[args.indexOf("--item") + 1] || "" : null;
+if (onlyItem !== null && !dryRun) throw new Error("--item only works with --dry-run (a real run always posts the next reel in order)");
 
 const queueDir = path.join(ROOT, "queue", page);
 const manifest = readJson(path.join(queueDir, "manifest.json"));
@@ -41,8 +44,10 @@ const label = kind === "trial" ? "trial copy of " : "";
 // "notAfter" (IST) skips a dated reel once its day has passed; "trialCopy": false means that reel never gets a trial copy.
 // "trialOnly": true means that reel is posted only as a trial reel (no normal feed post), on its dated day like a normal one.
 const inDate = (i) => (!i.notBefore || i.notBefore <= today) && (!i.notAfter || i.notAfter >= today);
+// "aiLabel": true posts that reel with Instagram's AI label (realistic AI video).
+if (onlyItem !== null && !manifest.items.some((i) => i.id === onlyItem)) throw new Error(`"${onlyItem}" is not in the queue of ${page}`);
 const nextItem = () =>
-  manifest.items.find((i) =>
+  onlyItem !== null ? manifest.items.find((i) => i.id === onlyItem) : manifest.items.find((i) =>
     kind === "trial"
       ? (done(i, "normal") || (i.trialOnly && inDate(i))) && !done(i, "trial") && i.trialCopy !== false
       : !i.trialOnly && !done(i, "normal") && inDate(i)
@@ -106,6 +111,7 @@ const main = async () => {
     thumbOffsetMs: next.thumbOffsetMs,
     audioName: kind === "trial" ? undefined : next.audioName,
     trialGraduation: kind === "trial" ? trial.graduation || "SS_PERFORMANCE" : undefined,
+    aiLabel: next.aiLabel === true,
   };
   // 1st choice: upload the file straight to Instagram. Backup: a temporary public link Instagram fetches.
   let host;
@@ -129,18 +135,21 @@ const main = async () => {
         `- Account: @${me.username} (${me.account_type})`,
         `- Next ${kind} post: **${label}${next.title}** (${(fs.statSync(video).size / 1e6).toFixed(1)} MB)`,
         `- Instagram received and processed the video (${how}); it was not published`,
+        ...(opts.aiLabel ? [`- AI label: accepted by Instagram`] : []),
         ...(why ? [`- Direct upload was refused: ${why}`] : []),
         `- ${posted.filter((p) => kindOf(p) === "normal").length} of ${manifest.items.length} reels posted so far (${posted.filter((p) => kindOf(p) === "trial").length} trial copies)`,
       ]);
     }
     const result = await publishContainer({ token: t.token, userId: me.user_id, containerId });
-    posted.push({ id: next.id, kind, date: today, mediaId: result.mediaId, permalink: result.permalink, postedAt: new Date().toISOString(), via: how });
+    posted.push({ id: next.id, kind, date: today, mediaId: result.mediaId, permalink: result.permalink, postedAt: new Date().toISOString(), via: how, ...(opts.aiLabel ? { aiLabel: true } : {}) });
     writeJson(statePath, posted);
+    const labelShown = opts.aiLabel ? await showsAiLabel(t.token, result.mediaId).catch(() => null) : null;
     const n = nextItem();
     summary([
       `### Posted: ${label}${next.title}${kind === "trial" ? ` (trial reel, graduates: ${trial.graduation || "SS_PERFORMANCE"})` : ""}`,
       `- ${result.permalink ?? result.mediaId}`,
       `- @${me.username} · ${posted.filter((p) => kindOf(p) === "normal").length} of ${manifest.items.length} reels posted, ${posted.filter((p) => kindOf(p) === "trial").length} trial copies · via ${how}`,
+      ...(opts.aiLabel ? [labelShown === true ? "- AI label: on" : labelShown === false ? "- AI label: NOT shown by Instagram yet, please check the reel" : "- AI label: sent, but Instagram did not say if it is shown"] : []),
       n ? `- Next ${kind}: ${n.title}` : kind === "trial" ? `- Next trial copy follows the next normal post` : `- The queue is now empty`,
       ...(why ? [`- Direct upload was refused: ${why}`] : []),
     ]);

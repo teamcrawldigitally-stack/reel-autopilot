@@ -36,6 +36,7 @@ import { FLATSTORY26_FRAMES, FlatStory26, FlatStory26Cover } from "./flat/FlatSt
 import { FLATSTORY27_FRAMES, FlatStory27, FlatStory27Cover } from "./flat/FlatStory27";
 import { FLATSTORY28_FRAMES, FlatStory28, FlatStory28Cover } from "./flat/FlatStory28";
 import { FLATSTORY44_FRAMES, FlatStory44, FlatStory44Cover } from "./flat/FlatStory44";
+import { FILM45_FRAMES, Film45 } from "./film/Film45";
 import { FLATSTORY43_FRAMES, FlatStory43, FlatStory43Cover } from "./flat/FlatStory43";
 import { FLATSTORY42_FRAMES, FlatStory42, FlatStory42Cover } from "./flat/FlatStory42";
 import { FLATSTORY41_FRAMES, FlatStory41, FlatStory41Cover } from "./flat/FlatStory41";
@@ -73,6 +74,7 @@ fonts.forEach(([family, file, weight]) => {
 });
 
 const V = { fps: 30, width: 1080, height: 1920 };
+const F24 = { fps: 24, width: 1080, height: 1920 };
 
 export const Root: React.FC = () => (
   <>
@@ -157,6 +159,7 @@ export const Root: React.FC = () => (
     <Composition id="FlatStory43Cover" component={FlatStory43Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory44" component={FlatStory44} durationInFrames={FLATSTORY44_FRAMES} {...V} />
     <Composition id="FlatStory44Cover" component={FlatStory44Cover} durationInFrames={1} {...V} />
+    <Composition id="Film45" component={Film45} durationInFrames={FILM45_FRAMES} {...F24} />
     <Composition id="FlatStory28" component={FlatStory28} durationInFrames={FLATSTORY28_FRAMES} {...V} />
     <Composition id="FlatStory28Cover" component={FlatStory28Cover} durationInFrames={1} {...V} />
     <Composition id="FlatStory27" component={FlatStory27} durationInFrames={FLATSTORY27_FRAMES} {...V} />

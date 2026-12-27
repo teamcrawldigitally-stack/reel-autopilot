@@ -188,7 +188,7 @@ const S6: React.FC = () => {
   );
 };
 
-const S7: React.FC = () => <CtaScene sendSub="WHO EATS OUT EVERY DAY" comment="आपकी थाली कौन सी है?" next="“THE STILL FLAME”" nextRef="GITA 6.19" nextAt="कल" />;
+const S7: React.FC = () => <CtaScene sendSub="WHO EATS OUT EVERY DAY" comment="आपकी थाली कौन सी है?" next="ONE MORE SHLOKA" nextRef="GITA SHLOK SERIES" />;
 
 const R = makeFlatReel({
   timing,

@@ -152,7 +152,7 @@ const S6: React.FC = () => {
   );
 };
 
-const S7: React.FC = () => <CtaScene sendSub="WHO IS ABOUT TO GIVE UP" comment="फिर से" next="“3 KINDS OF FOOD”" nextRef="GITA 17.8–10" nextAt="कल" />;
+const S7: React.FC = () => <CtaScene sendSub="WHO IS ABOUT TO GIVE UP" comment="फिर से" next="“8 SIGNS OF FEAR”" nextRef="GITA 1.29–30" nextAt="कल" />;
 
 const R = makeFlatReel({
   timing,
