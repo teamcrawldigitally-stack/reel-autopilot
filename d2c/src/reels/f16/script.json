@@ -1,0 +1,210 @@
+{
+ "id": "f16-flipkart",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "Flipkart pe chhote shehron ke sellers +76%",
+  "hook": "Online bechte ho? Flipkart pe chhote shehron ke sellers 76% badh gaye.",
+  "sources": [
+   "Deccan Herald, 24 Dec 2026: 'Smaller cities drive Flipkart's seller growth as regional demand surges in 2026' (Flipkart #FlipTrends2026 report): a year after Flipkart introduced 0% commission, transacting sellers +61%, new seller additions +63%; Tier 3+ cities +76.7%, Tier 2 +68.3%; Leh 11x+, Jhajjar 5x+, Baheri 3x+"
+  ],
+  "caption": "Flipkart pe chhote shehron ke sellers 76.7% badh gaye. 📈\n\nFlipkart ki #FlipTrends2026 report (24 Dec 2026) ke hisaab se, 0% commission ke ek saal baad transacting sellers 61% badhe, naye sellers 63%. Tier 3+ shehron mein +76.7%, Tier 2 mein +68.3%. Leh mein 11 guna se zyada, Jhajjar 5 guna, Baheri 3 guna.\n✅ Competition ab har shehar se aa raha hai\n✅ Apni marketplace listing aaj check karo\n✅ Commission ki shartein khud padho, phir decide karo\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: Deccan Herald, 24 Dec 2026 (Flipkart #FlipTrends2026 report)\n\n#D2CIndia #D2CFounders #EcommerceIndia #Flipkart #OnlineBusiness"
+ },
+ "look": "cartoon",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online *bechte ho? Flipkart pe *chhote shehron ke *sellers *76%|chhihattar_pratishat badh gaye.",
+     "voice": "ऑनलाइन बेचते हो? फ़्लिपकार्ट पे छोटे शहरों के सेलर्स छिहत्तर प्रतिशत बढ़ गए।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Chhote shehron ke sellers"
+    },
+    {
+     "text": "+76.7% BADHE",
+     "kind": "green",
+     "size": 84
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "FLIPKART · TIER 3+ SHEHAR",
+    "value": "+76.7%",
+    "color": "green",
+    "sub": "transacting sellers, 1 saal mein",
+    "cue": "76%"
+   },
+   "punch": [
+    "76%"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Ye Flipkart ki *apni report hai, *24_December|chaubees_december ko aayi. *Zero commission ke ek saal baad.",
+     "voice": "ये फ़्लिपकार्ट की अपनी रिपोर्ट है, चौबीस दिसंबर को आई। ज़ीरो कमीशन के एक साल बाद।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "FLIPKART REPORT · 24 DEC 2026",
+    "title": "0% commission ke 1 saal baad: transacting sellers +61%",
+    "source": "#FlipTrends2026, via Deccan Herald"
+   },
+   "stamp": {
+    "text": "0% COMMISSION",
+    "cue": "zero",
+    "color": "violet",
+    "x": 230,
+    "y": 1120,
+    "size": 76
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Tier_3 aur chhote shehar *76%|chhihattar_pratishat, *Tier_2|tier_two *68%|adsath_pratishat. Kul *61%|iksath_pratishat sellers badhe.",
+     "voice": "टियर थ्री और छोटे शहर छिहत्तर प्रतिशत, टियर टू अड़सठ प्रतिशत। कुल इकसठ प्रतिशत सेलर्स बढ़े।"
+    }
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "SELLERS KITNE BADHE · 1 SAAL",
+    "bars": [
+     {
+      "label": "Tier 3+",
+      "value": "+76.7%",
+      "frac": 0.77,
+      "color": "green",
+      "cue": "tier 3"
+     },
+     {
+      "label": "Tier 2",
+      "value": "+68.3%",
+      "frac": 0.68,
+      "color": "violet",
+      "cue": "tier 2"
+     },
+     {
+      "label": "Kul",
+      "value": "+61%",
+      "frac": 0.61,
+      "cue": "61%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "*Leh mein gyaarah guna se zyada, *Jhajjar mein paanch guna. Matlab *competition ab har shehar se aa raha hai.",
+     "voice": "लेह में ग्यारह गुना से ज़्यादा, झज्जर में पांच गुना। मतलब कॉम्पिटिशन अब हर शहर से आ रहा है।"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "title": "NAYE SELLERS KAHAN SE",
+    "left": {
+     "label": "Leh",
+     "value": "11x+",
+     "color": "green",
+     "cue": "leh"
+    },
+    "right": {
+     "label": "Jhajjar",
+     "value": "5x+",
+     "color": "green",
+     "cue": "jhajjar"
+    }
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1080,
+    "s": 0.4,
+    "react": {
+     "cue": "competition",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Toh aaj apni *listing check karo, *commission ki shartein khud padho, aur *chhote shehron ke liye daam socho.",
+     "voice": "तो आज अपनी लिस्टिंग चेक करो, कमीशन की शर्तें ख़ुद पढ़ो, और छोटे शहरों के लिए दाम सोचो।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "AAJ KE 3 KAAM",
+    "items": [
+     {
+      "text": "Marketplace listing check",
+      "cue": "listing"
+     },
+     {
+      "text": "Commission shartein padho",
+      "cue": "commission"
+     },
+     {
+      "text": "Chhote shehron ka daam",
+      "cue": "chhote"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
