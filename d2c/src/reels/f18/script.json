@@ -1,0 +1,218 @@
+{
+ "id": "f18-trademark-loan",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "Brand ka naam, ab loan",
+  "hook": "Online kuch bechte ho? Aapke brand ka naam ab loan dila sakta hai.",
+  "sources": [
+   "MediaNews4U, 29 Dec 2026: 'India's New Trademark Bill Could Turn Brand Equity into a Financial Asset': Trade Marks (Amendment) Bill, 2026 introduced in Rajya Sabha on 28 Dec 2026 by MoS Jitin Prasada, yet to complete parliamentary process; new Section 45A lets registered trademarks be used as collateral; statutory damages first infringement ₹5 lakh–₹50 lakh; proposed-to-be-used marks must show use within 4 years (+1); opposition period 4 months → 2 months; lenders not guaranteed to accept",
+   "PTI via The Week, 27 Dec 2026: 'Govt likely to introduce Geographical Indications, trademarks amendment bills in Rajya Sabha': bill to 'facilitate the use of registered trade marks as financial assets', simplify opposition, 'commercial scale' in penal provisions"
+  ],
+  "caption": "Aapke brand ka naam ab loan dila sakta hai. 🏷️\n\n28 Dec 2026 ko Rajya Sabha mein Trade Marks (Amendment) Bill, 2026 aaya. Abhi ye pass nahi hua hai. MediaNews4U ke hisaab se isme registered trademark ko loan ke liye girvi (collateral) rakhne ka rasta hai. Nakli maal pe pehli baar ₹5 lakh se ₹50 lakh tak ka damages. \"Use karenge\" bol ke liya naam 4 saal mein use nahi hua, toh hat sakta hai. Opposition ka time 4 mahine se 2 mahine.\n✅ Brand naam abhi register karo\n✅ Naam ko bechne mein sach mein use karo\n✅ Bill pass hone tak nazar rakho, bank loan dega ye pakka nahi\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: MediaNews4U, 29 Dec 2026; PTI via The Week, 27 Dec 2026\nYe legal salaah nahi hai.\n\n#D2CIndia #D2CFounders #Trademark #BrandBuilding #OnlineBusiness"
+ },
+ "look": "clay cinema 3D",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online kuch *bechte ho? Aapke *brand ka *naam ab *loan dila sakta hai.",
+     "voice": "ऑनलाइन कुछ बेचते हो? आपके ब्रांड का नाम अब लोन दिला सकता है।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Brand ka naam"
+    },
+    {
+     "text": "= LOAN?",
+     "kind": "green",
+     "size": 84
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "TRADE MARKS BILL 2026",
+    "value": "₹ LOAN",
+    "color": "green",
+    "sub": "Naam girvi, paisa haath mein",
+    "cue": "loan"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1030,
+    "s": 0.42,
+    "react": {
+     "cue": "loan",
+     "pose": "cheer",
+     "mood": "shock"
+    }
+   },
+   "punch": [
+    "loan"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Kal *Rajya_Sabha mein *Trade_Marks bill aaya, *28_December|atthaais_december ko. Abhi ye *pass nahi hua hai.",
+     "voice": "कल राज्य सभा में ट्रेड मार्क्स बिल आया, अट्ठाईस दिसंबर को। अभी ये पास नहीं हुआ है।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "RAJYA SABHA · 28 DEC 2026",
+    "title": "Trade Marks Bill 2026 aaya",
+    "source": "MediaNews4U 29 Dec · PTI 27 Dec"
+   },
+   "stamp": {
+    "text": "ABHI PASS NAHI",
+    "cue": "pass",
+    "color": "red",
+    "x": 300,
+    "y": 1120,
+    "size": 64
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Bill mein *teen badlav. *Trademark pe *loan. *Bina istemaal wala naam *chaar saal baad *hat sakta hai. Aur *virodh ka time bas *do mahine.",
+     "voice": "बिल में तीन बदलाव। ट्रेडमार्क पे लोन। बिना इस्तेमाल वाला नाम चार साल बाद हट सकता है। और विरोध का टाइम बस दो महीने।"
+    }
+   ],
+   "set": "money",
+   "visual": {
+    "type": "list",
+    "tone": "steps",
+    "title": "3 BADLAV",
+    "items": [
+     {
+      "text": "Trademark pe loan",
+      "cue": "loan"
+     },
+     {
+      "text": "Bina use: 4 saal",
+      "cue": "bina"
+     },
+     {
+      "text": "Virodh: bas 2 mahine",
+      "cue": "virodh"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Aur *nakli maal pe *jurmana. Pehli baar mein *₹5_lakh|paanch_lakh se *₹50_lakh|pachaas_lakh tak.",
+     "voice": "और नकली माल पे जुर्माना। पहली बार में पाँच लाख से पचास लाख तक।"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "title": "NAKAL PE JURMANA",
+    "left": {
+     "label": "Kam se kam",
+     "value": "₹5 L",
+     "cue": "paanch",
+     "color": "violet"
+    },
+    "right": {
+     "label": "Zyada se zyada",
+     "value": "₹50 L",
+     "cue": "pachaas",
+     "color": "red"
+    }
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1000,
+    "s": 0.42,
+    "react": {
+     "cue": "pachaas",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Toh apna *naam abhi *register karo, bechne mein *istemaal karo, aur bill pe *nazar rakho.",
+     "voice": "तो अपना नाम अभी रजिस्टर करो, बेचने में इस्तेमाल करो, और बिल पे नज़र रखो।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "AAJ KA KAAM",
+    "items": [
+     {
+      "text": "Naam register karo",
+      "cue": "register"
+     },
+     {
+      "text": "Naam use karo",
+      "cue": "istemaal"
+     },
+     {
+      "text": "Bill pe nazar",
+      "cue": "nazar"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
