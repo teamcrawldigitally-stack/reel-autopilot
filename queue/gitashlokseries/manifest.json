@@ -6,6 +6,7 @@
  "expectUsername": "gita.shlok.series",
  "shareToFeed": true,
  "perDay": 1,
+ "publicLink": true,
  "schedule": "Normal post 7:07 AM IST, trial copy 10:07 AM IST (see .github/workflows/post-queue-gita.yml)",
  "trialCopy": {
   "enabled": true,

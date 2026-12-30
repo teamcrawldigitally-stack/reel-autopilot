@@ -24,6 +24,7 @@ test("the film reel is on 29 December, the others keep their days, and Story 35 
   assert.deepEqual([plan[45], plan[36], plan[44], plan[35]], ["2026-12-29", "2026-12-30", "2027-01-07", "2027-01-08"]);
 });
 test("still one post a day", () => assert.equal(manifest.perDay, 1));
+test("when both usual upload routes fail, this page may use the video's public GitHub link", () => assert.equal(manifest.publicLink, true));
 // Akshay said yes on 28 Dec: the narrator is a realistic AI voice, so every reel after today's carries Instagram's AI label.
 test("every reel from Story 35 up carries the AI label, and Story 34 and older do not", () => {
   for (const i of manifest.items) assert.equal(i.aiLabel === true, num(i) >= 35, i.id);

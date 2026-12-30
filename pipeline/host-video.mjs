@@ -100,6 +100,17 @@ const looksLikeMp4 = async (url) => {
   });
 };
 
+// Third route, for pages whose manifest says "publicLink": true. The queue lives in a public GitHub repository, so the
+// video already has a public link. Only inside GitHub Actions (it sets both variables). The commit is part of the link,
+// so Instagram gets exactly the file this run checked out. Returns null when no safe link can be made.
+export const publicVideoLink = (page, file, env = process.env) => {
+  const { GITHUB_REPOSITORY: repo = "", GITHUB_SHA: sha = "" } = env;
+  if (!/^[\w-][\w.-]*\/[\w-][\w.-]*$/.test(repo) || !/^[0-9a-f]{40}$/.test(sha)) return null;
+  const base = env.RAW_GITHUB_BASE_URL || "https://raw.githubusercontent.com"; // the variable is for the tests only
+  return `${base}/${repo}/${sha}/queue/${encodeURIComponent(page)}/${encodeURIComponent(file)}`;
+};
+export const publicLinkWorks = async (url) => (await looksLikeMp4(url)) || (await sleep(3000), looksLikeMp4(url));
+
 // Checks from the outside that the link really serves the video.
 export const reachable = async (url, seconds = 90) => {
   const deadline = Date.now() + seconds * 1000;

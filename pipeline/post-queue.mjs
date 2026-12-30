@@ -6,11 +6,12 @@
 //   --dry-run  checks the token and account, uploads the video and lets Instagram process it, but publishes nothing
 //   --force    posts even if today's limit for this kind is reached
 //   --item ID  (only with --dry-run) checks this reel with Instagram instead of the next one, even before its day
+//   --public-link  (only with --dry-run) checks only the third upload route: the video's own public GitHub link
 //   --slot N   this run is for the Nth post of the day of this kind; skip if N posts of this kind already went out
 //              today (lets backup start times retry a slot that GitHub dropped without posting twice)
 import fs from "node:fs";
 import path from "node:path";
-import { hostVideo } from "./host-video.mjs";
+import { hostVideo, publicLinkWorks, publicVideoLink } from "./host-video.mjs";
 import { account, canUploadDirectly, loadToken, prepareReel, publishContainer, publishingQuota, recentMedia, refreshTokenIfDue, showsAiLabel } from "./instagram.mjs";
 import { localDate, log, readJson, ROOT, writeJson } from "./lib.mjs";
 import { inQuietHours } from "./quiet-hours.mjs";
@@ -46,6 +47,8 @@ const label = kind === "trial" ? "trial copy of " : "";
 const inDate = (i) => (!i.notBefore || i.notBefore <= today) && (!i.notAfter || i.notAfter >= today);
 // "aiLabel": true posts that reel with Instagram's AI label (realistic AI video).
 if (onlyItem !== null && !manifest.items.some((i) => i.id === onlyItem)) throw new Error(`"${onlyItem}" is not in the queue of ${page}`);
+const onlyPublicLink = args.includes("--public-link");
+if (onlyPublicLink && !dryRun) throw new Error("--public-link only works with --dry-run (a real run tries the usual routes first)");
 const nextItem = () =>
   onlyItem !== null ? manifest.items.find((i) => i.id === onlyItem) : manifest.items.find((i) =>
     kind === "trial"
@@ -117,7 +120,16 @@ const main = async () => {
   let host;
   try {
     let containerId, how, why;
-    try {
+    // "publicLink": true in the manifest: when both usual routes fail, Instagram fetches the video from the public repository.
+    const viaPublicLink = async () => {
+      const link = publicVideoLink(page, next.video);
+      if (!link) throw new Error("no public GitHub link here (this only works inside GitHub Actions)");
+      if (!(await publicLinkWorks(link))) throw new Error("the public GitHub link is not reachable (is the repository still public?)");
+      containerId = await prepareReel({ ...opts, videoUrl: link });
+      how = "public GitHub link";
+    };
+    if (onlyPublicLink) await viaPublicLink();
+    else try {
       if (!canUploadDirectly()) throw new Error("this token type can't upload files directly");
       containerId = await prepareReel({ ...opts, videoPath: video });
       how = "direct upload";
@@ -125,9 +137,15 @@ const main = async () => {
       why = e.message.slice(0, 300);
       if (NOT_ELIGIBLE.test(why)) throw e; // a video link won't help: the account can't make trial reels yet
       log(`direct upload didn't work (${why}), using a temporary video link instead`);
-      host = await hostVideo(video);
-      containerId = await prepareReel({ ...opts, videoUrl: host.url });
-      how = `temporary link, ${host.how}`;
+      try {
+        host = await hostVideo(video);
+        containerId = await prepareReel({ ...opts, videoUrl: host.url });
+        how = `temporary link, ${host.how}`;
+      } catch (e2) {
+        if (manifest.publicLink !== true || NOT_ELIGIBLE.test(e2.message)) throw e2;
+        log(`temporary link didn't work (${e2.message.slice(0, 200)}), using the video's public GitHub link instead`);
+        await viaPublicLink();
+      }
     }
     if (dryRun) {
       return summary([

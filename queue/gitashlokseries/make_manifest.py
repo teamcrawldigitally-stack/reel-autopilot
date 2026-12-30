@@ -196,6 +196,9 @@ manifest = {
     "expectUsername": "gita.shlok.series",
     "shareToFeed": True,
     "perDay": 1,
+    # 30 Dec 2026: Instagram refused the direct upload and no Cloudflare link could be reached, so Story 36 failed six times.
+    # With this, Instagram can fetch the video from this public repository when both usual routes fail.
+    "publicLink": True,
     "schedule": "Normal post 7:07 AM IST, trial copy 10:07 AM IST (see .github/workflows/post-queue-gita.yml)",
     "trialCopy": {"enabled": True, "graduation": "SS_PERFORMANCE",
                   "note": "Each reel is also posted as a trial reel (non-followers first) 3 hours after its normal post; skipped by itself while Instagram says the account is too small for trial reels."},
