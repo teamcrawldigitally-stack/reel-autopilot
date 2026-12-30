@@ -1,0 +1,222 @@
+{
+ "id": "f19-ai-shopping",
+ "tag": "D2C DATA",
+ "series": "data",
+ "post": {
+  "title": "100 mein 76 AI se shopping",
+  "hook": "Online kuch bechte ho? 100 mein se 76 log ab shopping mein AI ki madad lete hain.",
+  "sources": [
+   "Inc42, 29 Dec 2026: 'Ecommerce's New Middleman Problem' (Meha Agarwal, Palak Sharma): McKinsey Agentic Commerce Consumer Survey, 76% of Indian respondents used AI for at least one shopping task in the past three months; an AI shopping assistant reported 6-10% conversion for AI-assisted shoppers vs 1-3% traditional"
+  ],
+  "caption": "100 mein se 76 log ab shopping mein AI ki madad lete hain. 🤖🛒\n\nMcKinsey ke India survey ke hisaab se 76% logon ne pichhle 3 mahine mein shopping ka kam se kam ek kaam AI se kiya. Inc42 ki 29 Dec ki report mein ek AI shopping app ka data: AI se poochhne wale 6–10% log khareedte the, baaki sirf 1–3%.\nMatlab grahak ab search se pehle AI se poochhega. Aapka page AI ko samajh na aaye, toh aap list mein nahi aaoge.\n✅ Page pe saaf naam, size aur daam likho\n✅ Har order ke baad review maango\n✅ Aam sawaalon ke jawab (FAQ) page pe daalo\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: Inc42, 29 Dec 2026 (McKinsey Agentic Commerce Consumer Survey)\n\n#D2CIndia #D2CFounders #AIShopping #EcommerceIndia #OnlineBusiness"
+ },
+ "look": "clay cinema 3D",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.45,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online kuch *bechte ho? *100|sau mein se *76|chhihattar log ab shopping mein *AI|ay_aai ki madad lete hain.",
+     "voice": "ऑनलाइन कुछ बेचते हो? सौ में से छिहत्तर लोग अब शॉपिंग में एआई की मदद लेते हैं।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "100 mein 76"
+    },
+    {
+     "text": "AI SE SHOPPING",
+     "kind": "green",
+     "size": 80
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "INDIA SHOPPERS",
+    "value": "76%",
+    "color": "green",
+    "sub": "Shopping mein AI ki madad",
+    "cue": "76"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1030,
+    "s": 0.42,
+    "react": {
+     "cue": "76",
+     "pose": "cheer",
+     "mood": "shock"
+    }
+   },
+   "punch": [
+    "76"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Ye *McKinsey|mekinzee ka *India survey hai. Pichhle *teen_mahine mein, shopping ka *kam_se_kam ek kaam AI|ay_aai se.",
+     "voice": "ये मैकिन्ज़ी का इंडिया सर्वे है। पिछले तीन महीने में, शॉपिंग का कम से कम एक काम एआई से।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "INC42 · 29 DEC 2026",
+    "title": "76% AI se shopping",
+    "source": "McKinsey survey via Inc42, 29 Dec 2026"
+   },
+   "stamp": {
+    "text": "3 MAHINE MEIN",
+    "cue": "teen",
+    "color": "green",
+    "x": 300,
+    "y": 960,
+    "size": 60
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Ek AI|ay_aai app pe, AI|ay_aai se poochhne wale *6–10%|chhah_se_das_percent log *khareedte the. Baaki sirf *1–3%|ek_se_teen_percent.",
+     "voice": "एक एआई ऐप पे, एआई से पूछने वाले छह से दस परसेंट लोग ख़रीदते थे। बाक़ी सिर्फ़ एक से तीन परसेंट।"
+    }
+   ],
+   "set": "money",
+   "visual": {
+    "type": "bars",
+    "title": "KITNE NE KHAREEDA",
+    "bars": [
+     {
+      "label": "AI se poochha",
+      "value": "6–10%",
+      "frac": 0.8,
+      "color": "green",
+      "cue": "6–10%"
+     },
+     {
+      "label": "Bina AI",
+      "value": "1–3%",
+      "frac": 0.3,
+      "color": "red",
+      "cue": "1–3%"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Matlab *grahak ab AI|ay_aai se *poochhega. Aapka product AI|ay_aai ko *samajh nahi aaya, toh *naam hi nahi aayega.",
+     "voice": "मतलब ग्राहक अब एआई से पूछेगा। आपका प्रोडक्ट एआई को समझ नहीं आया, तो नाम ही नहीं आएगा।"
+    }
+   ],
+   "set": "door",
+   "visual": {
+    "type": "list",
+    "tone": "bad",
+    "title": "KHATRA",
+    "items": [
+     {
+      "text": "Grahak AI se poochhega",
+      "cue": "grahak"
+     },
+     {
+      "text": "AI ko samajh nahi aaya",
+      "cue": "samajh"
+     },
+     {
+      "text": "Aapka naam gayab",
+      "cue": "naam"
+     }
+    ]
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1000,
+    "s": 0.42,
+    "react": {
+     "cue": "naam",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Toh page pe *saaf naam, size aur daam likho. *Reviews maango. Aur aam *sawaalon ke jawab page pe daalo.",
+     "voice": "तो पेज पे साफ़ नाम, साइज़ और दाम लिखो। रिव्यूज़ माँगो। और आम सवालों के जवाब पेज पे डालो।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "AAJ KA KAAM",
+    "items": [
+     {
+      "text": "Naam, size, daam saaf",
+      "cue": "saaf"
+     },
+     {
+      "text": "Reviews maango",
+      "cue": "reviews"
+     },
+     {
+      "text": "FAQ page pe daalo",
+      "cue": "sawaalon"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}

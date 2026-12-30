@@ -29,6 +29,7 @@ Add one line per reel: id · date queued · series · topic · main source.
 - c12-tooti-taar · 28 Dec 2026 · CASE STUDY · boAt: first product was a cable that does not break, 10,000 bends (company claim), ₹15 lakh each, FY26 sales ₹2,931 Cr · boAt blog / Outlook Business
 - f17-funding-week · 28 Dec 2026 · NEWS · Week of 21–25 Dec: $130.1 Mn of $184.7 Mn startup funding (70%) went to ecommerce; Traya $54 Mn, HOCCO $49.5 Mn, Zouk $14.6 Mn; deals 25 → 16 · Inc42 26 Dec 2026
 - f18-trademark-loan · 29 Dec 2026 · NEWS · Trade Marks (Amendment) Bill 2026 in Rajya Sabha 28 Dec: trademark as loan collateral, damages ₹5–50 lakh first time, unused marks 4 years, opposition 4 → 2 months (not passed yet) · MediaNews4U 29 Dec 2026 / PTI 27 Dec 2026
+- f19-ai-shopping · 30 Dec 2026 · DATA · 76% Indians used AI for a shopping task in 3 months (McKinsey); AI-assisted shoppers 6–10% conversion vs 1–3% · Inc42 29 Dec 2026
 
 ## Evergreen topic bank (PAISA MATH / DATA), use when there is no fresh news
 
