@@ -1,0 +1,225 @@
+{
+ "id": "f20-funding-2026",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "Deals zyada, paisa 18% kam",
+  "hook": "Online kuch bechte ho? 2026 mein ecommerce ko sabse zyada deals mile, par paisa 18% kam.",
+  "sources": [
+   "Inc42, 30 Dec 2026: 'Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026' (Palak Sharma): total $11.1 Bn, up 8% from $10.2 Bn; 1,058 equity deals through 20 Dec; ecommerce $1.53 Bn across 238 deals, most deals of any sector, funding down 18% while deals up 16%; Fintech $2.24 Bn, AI $2.19 Bn; ecommerce led seed with 119 rounds, median cheque $0.5 Mn; ecommerce led M&A with 25 of 106"
+  ],
+  "caption": "2026 mein ecommerce ko sabse zyada deals mile, par paisa 18% kam. 📉\n\nInc42 (30 Dec 2026) ke hisaab se is saal Indian startups ne $11.1 Bn uthaye, 2025 se 8% zyada. Ecommerce ko $1.53 Bn mile, 238 deals mein. Deals sabse zyada, aur 16% badhe, par funding 18% giri. Fintech ($2.24 Bn) aur AI ($2.19 Bn) paise mein aage rahe. Seed round mein ecommerce ke 119 deals hue, par aam cheque sirf $0.5 Mn.\n✅ Investor abhi bhi brands mein paisa laga rahe hain, bas chhota cheque\n✅ Pehle profit aur repeat customer dikhao\n✅ Funding ke bharose plan mat banao, apni kamai se chalao\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: Inc42, 30 Dec 2026 (Indian startup funding 2026 report)\n\n#D2CIndia #D2CFounders #EcommerceIndia #StartupFunding #OnlineBusiness"
+ },
+ "look": "clay cinema 3D",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online kuch *bechte ho? 2026|do_hazaar_chhabbees mein *ecommerce ko sabse zyada *deals mile, par *paisa *18%|atthaarah_pratishat kam.",
+     "voice": "ऑनलाइन कुछ बेचते हो? दो हज़ार छब्बीस में ई कॉमर्स को सबसे ज़्यादा डील्स मिले, पर पैसा अठारह प्रतिशत कम।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "Deals sabse zyada"
+    },
+    {
+     "text": "PAISA 18% KAM",
+     "kind": "red",
+     "size": 84
+    }
+   ],
+   "visual": {
+    "type": "big",
+    "label": "ECOMMERCE FUNDING 2026",
+    "value": "-18%",
+    "color": "red",
+    "sub": "$1.53 Bn · 238 deals",
+    "cue": "18%"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1030,
+    "s": 0.42,
+    "react": {
+     "cue": "18%",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   },
+   "punch": [
+    "18%"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "Inc42 ki *report, *30_December|tees_december. Is saal startups ko *11_billion|gyaarah_billion dollar mile.",
+     "voice": "इंक बयालीस, तीस दिसंबर। इस साल स्टार्टअप्स को ग्यारह बिलियन डॉलर मिले।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "INC42 · 30 DEC 2026",
+    "title": "2026 mein startups ko $11.1 Bn, 8% zyada",
+    "source": "Inc42 startup funding report 2026"
+   },
+   "stamp": {
+    "text": "4 SAAL KA TOP",
+    "cue": "11",
+    "color": "violet",
+    "x": 260,
+    "y": 1120,
+    "size": 70
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "*Fintech ko *2.2|do_point_do billion, *AI ko bhi lagbhag itna, aur *ecommerce ko *1.5|dedh billion.",
+     "voice": "फिनटेक को दो पॉइंट दो बिलियन, ए आई को भी लगभग इतना, और ई कॉमर्स को डेढ़ बिलियन।"
+    }
+   ],
+   "set": "money",
+   "visual": {
+    "type": "bars",
+    "title": "2026 FUNDING · $ BN",
+    "bars": [
+     {
+      "label": "Fintech",
+      "value": "$2.24 Bn",
+      "frac": 1.0,
+      "color": "violet",
+      "cue": "fintech"
+     },
+     {
+      "label": "AI",
+      "value": "$2.19 Bn",
+      "frac": 0.978,
+      "color": "violet",
+      "cue": "ai"
+     },
+     {
+      "label": "Ecommerce",
+      "value": "$1.53 Bn",
+      "frac": 0.683,
+      "color": "green",
+      "cue": "ecommerce"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Par *deals mein ecommerce sabse aage, *238|do_sau_adtees. *Seed ka *cheque bas *aadha million.",
+     "voice": "पर डील्स में ई कॉमर्स सबसे आगे, दो सौ अड़तीस। सीड का चेक बस आधा मिलियन।"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "title": "ECOMMERCE 2026",
+    "left": {
+     "label": "Deals",
+     "value": "238",
+     "cue": "238",
+     "color": "green"
+    },
+    "right": {
+     "label": "Seed cheque",
+     "value": "$0.5 Mn",
+     "cue": "cheque",
+     "color": "red"
+    }
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1000,
+    "s": 0.42,
+    "react": {
+     "cue": "aadha",
+     "pose": "shrug",
+     "mood": "sad"
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Matlab *paisa milega, par *chhota. Pehle *profit dikhao, *repeat customer, phir *funding.",
+     "voice": "मतलब पैसा मिलेगा, पर छोटा। पहले प्रॉफ़िट दिखाओ, रिपीट कस्टमर, फिर फंडिंग।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "PEHLE YE",
+    "items": [
+     {
+      "text": "Profit dikhao",
+      "cue": "profit"
+     },
+     {
+      "text": "Repeat customer",
+      "cue": "repeat"
+     },
+     {
+      "text": "Phir funding",
+      "cue": "funding"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
