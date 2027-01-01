@@ -86,11 +86,11 @@
    },
    "stamp": {
     "text": "4 SAAL KA TOP",
-    "cue": "11",
+    "cue": "startups",
     "color": "violet",
     "x": 260,
-    "y": 1120,
-    "size": 70
+    "y": 1060,
+    "size": 62
    }
   },
   {
@@ -149,7 +149,7 @@
     },
     "right": {
      "label": "Seed cheque",
-     "value": "$0.5 Mn",
+     "value": "$0.5M",
      "cue": "cheque",
      "color": "red"
     }
