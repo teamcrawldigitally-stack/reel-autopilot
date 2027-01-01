@@ -1,0 +1,323 @@
+{
+ "page": "kissaganjdrama",
+ "note": "5 a day at the times in \"slots\" (IST), in this order, by .github/workflows/post-queue-kissaganj.yml and pipeline/slot-loop.mjs. The videos are on the branch kissaganj-videos. Set paused to true to stop.",
+ "paused": false,
+ "igUserId": "17841430151128072",
+ "expectUsername": "kissaganjdrama",
+ "shareToFeed": true,
+ "perDay": 5,
+ "slots": [
+  "13:00",
+  "18:00",
+  "20:00",
+  "21:30",
+  "23:00"
+ ],
+ "publicLink": true,
+ "videoBranch": "kissaganj-videos",
+ "trialCopy": {
+  "enabled": false
+ },
+ "items": [
+  {
+   "id": "01-don-ki-kundali-part-1",
+   "title": "Don Ki Kundali Part 1 - सिर्फ़ सात दिन बचे हैं",
+   "story": "don-ki-kundali",
+   "part": 1,
+   "video": "01.mp4",
+   "caption": "डॉन की कुंडली · Part 1: सिर्फ़ सात दिन बचे हैं\n\nएक डॉन, एक ज्योतिषी, और एक कुंडली जो सच निकलती जा रही है।\n\n💬 दूध किसके लिए था? कमेंट में लिखो।\n👉 Part 2 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #kundali #astrology",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "02-chai-wala-part-1",
+   "title": "Chai Wala Part 1 - इस चाय में ज़हर है",
+   "story": "chai-wala",
+   "part": 1,
+   "video": "02.mp4",
+   "caption": "चाय वाला · Part 1: इस चाय में ज़हर है\n\nबारह साल से रघु एक ही आदमी को चाय पिला रहा है। उसे लगता है, वही उसके बाप का कातिल है।\n\n💬 तो कातिल कौन है? कमेंट में लिखो।\n👉 Part 2 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #revenge #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "03-baagha-vs-bhura-part-1",
+   "title": "Baagha vs Bhura Part 1 - मेरे झूले पर कौन बैठा",
+   "story": "baagha-vs-bhura",
+   "part": 1,
+   "video": "03.mp4",
+   "caption": "बाघा भाई vs भूरा भाई · Part 1: मेरे झूले पर कौन बैठा\n\nइंदौर का बाघा भाई, भोपाल का भूरा भाई, और एक झूला जिस पर कोई नहीं बैठता।\n\n💬 शेखू ज़िंदा है? कमेंट में लिखो।\n👉 Part 2 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #gangster #indore",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "04-dulhan-gayab-part-1",
+   "title": "Dulhan Gayab Part 1 - फेरे से दस मिनट पहले दुल्हन गायब",
+   "story": "dulhan-gayab",
+   "part": 1,
+   "video": "04.mp4",
+   "caption": "दुल्हन गायब · Part 1: फेरे से दस मिनट पहले दुल्हन गायब\n\nफेरे से दस मिनट पहले दुल्हन गायब। और बंद कमरे में बीस साल पुराना राज़।\n\n💬 उस कमरे में कौन है? कमेंट में लिखो।\n👉 Part 2 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #mystery #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "05-dushman-ki-beti-part-1",
+   "title": "Dushman Ki Beti Part 1 - उसके बाप ने मेरे बाप को मारा था",
+   "story": "dushman-ki-beti",
+   "part": 1,
+   "video": "05.mp4",
+   "caption": "दुश्मन की बेटी · Part 1: उसके बाप ने मेरे बाप को मारा था\n\nवीर को अपने दुश्मन की बेटी तारा से प्यार हो गया। और शादी आज है।\n\n💬 माँ क्या छुपा रही है? कमेंट में लिखो।\n👉 Part 2 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #lovestory #romance",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "06-don-ki-kundali-part-2",
+   "title": "Don Ki Kundali Part 2 - छह दिन बचे, और दूध का गिलास",
+   "story": "don-ki-kundali",
+   "part": 2,
+   "video": "06.mp4",
+   "caption": "डॉन की कुंडली · Part 2: छह दिन बचे, और दूध का गिलास\n\nएक डॉन, एक ज्योतिषी, और एक कुंडली जो सच निकलती जा रही है।\n\n💬 शास्त्री जी दूध पिएँगे? कमेंट में लिखो।\n👉 Part 3 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #kundali #astrology",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "07-chai-wala-part-2",
+   "title": "Chai Wala Part 2 - बाप की घड़ी में क्या छुपा है",
+   "story": "chai-wala",
+   "part": 2,
+   "video": "07.mp4",
+   "caption": "चाय वाला · Part 2: बाप की घड़ी में क्या छुपा है\n\nबारह साल से रघु एक ही आदमी को चाय पिला रहा है। उसे लगता है, वही उसके बाप का कातिल है।\n\n💬 बाप की घड़ी में क्या छुपा है? कमेंट में लिखो।\n👉 Part 3 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #revenge #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "08-baagha-vs-bhura-part-2",
+   "title": "Baagha vs Bhura Part 2 - शेखू ज़िंदा है तो विदा किसे किया",
+   "story": "baagha-vs-bhura",
+   "part": 2,
+   "video": "08.mp4",
+   "caption": "बाघा भाई vs भूरा भाई · Part 2: शेखू ज़िंदा है तो विदा किसे किया\n\nइंदौर का बाघा भाई, भोपाल का भूरा भाई, और एक झूला जिस पर कोई नहीं बैठता।\n\n💬 शेखू क्यों लौटा? कमेंट में लिखो।\n👉 Part 3 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #gangster #indore",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "09-dulhan-gayab-part-2",
+   "title": "Dulhan Gayab Part 2 - खिड़की से बंधी थी उसकी पायल",
+   "story": "dulhan-gayab",
+   "part": 2,
+   "video": "09.mp4",
+   "caption": "दुल्हन गायब · Part 2: खिड़की से बंधी थी उसकी पायल\n\nफेरे से दस मिनट पहले दुल्हन गायब। और बंद कमरे में बीस साल पुराना राज़।\n\n💬 फ़ोटो किसने भेजी? कमेंट में लिखो।\n👉 Part 3 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #mystery #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "10-dushman-ki-beti-part-2",
+   "title": "Dushman Ki Beti Part 2 - माँ तारा को कैसे जानती है",
+   "story": "dushman-ki-beti",
+   "part": 2,
+   "video": "10.mp4",
+   "caption": "दुश्मन की बेटी · Part 2: माँ तारा को कैसे जानती है\n\nवीर को अपने दुश्मन की बेटी तारा से प्यार हो गया। और शादी आज है।\n\n💬 वीर दुल्हन को ले जा पाएगा? कमेंट में लिखो।\n👉 Part 3 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #lovestory #romance",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "11-don-ki-kundali-part-3",
+   "title": "Don Ki Kundali Part 3 - सात दिन वाली बात किसने कही",
+   "story": "don-ki-kundali",
+   "part": 3,
+   "video": "11.mp4",
+   "caption": "डॉन की कुंडली · Part 3: सात दिन वाली बात किसने कही\n\nएक डॉन, एक ज्योतिषी, और एक कुंडली जो सच निकलती जा रही है।\n\n💬 शास्त्री जी बचेंगे? कमेंट में लिखो।\n👉 Part 4 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #kundali #astrology",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "12-chai-wala-part-3",
+   "title": "Chai Wala Part 3 - घड़ी के अंदर एक कागज़ था",
+   "story": "chai-wala",
+   "part": 3,
+   "video": "12.mp4",
+   "caption": "चाय वाला · Part 3: घड़ी के अंदर एक कागज़ था\n\nबारह साल से रघु एक ही आदमी को चाय पिला रहा है। उसे लगता है, वही उसके बाप का कातिल है।\n\n💬 कागज़ का राज़ क्या है? कमेंट में लिखो।\n👉 Part 4 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #revenge #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "13-baagha-vs-bhura-part-3",
+   "title": "Baagha vs Bhura Part 3 - गले मत लगना, हिस्सा दो",
+   "story": "baagha-vs-bhura",
+   "part": 3,
+   "video": "13.mp4",
+   "caption": "बाघा भाई vs भूरा भाई · Part 3: गले मत लगना, हिस्सा दो\n\nइंदौर का बाघा भाई, भोपाल का भूरा भाई, और एक झूला जिस पर कोई नहीं बैठता।\n\n💬 बड़ी माँ का फ़ैसला क्या है? कमेंट में लिखो।\n👉 Part 4 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #gangster #indore",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "14-dulhan-gayab-part-3",
+   "title": "Dulhan Gayab Part 3 - ये फ़ोटो आज की है",
+   "story": "dulhan-gayab",
+   "part": 3,
+   "video": "14.mp4",
+   "caption": "दुल्हन गायब · Part 3: ये फ़ोटो आज की है\n\nफेरे से दस मिनट पहले दुल्हन गायब। और बंद कमरे में बीस साल पुराना राज़।\n\n💬 तारा क्या चुनेगी? कमेंट में लिखो।\n👉 Part 4 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #mystery #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "15-dushman-ki-beti-part-3",
+   "title": "Dushman Ki Beti Part 3 - उसकी शादी में दुल्हन लेने आया हूँ",
+   "story": "dushman-ki-beti",
+   "part": 3,
+   "video": "15.mp4",
+   "caption": "दुश्मन की बेटी · Part 3: उसकी शादी में दुल्हन लेने आया हूँ\n\nवीर को अपने दुश्मन की बेटी तारा से प्यार हो गया। और शादी आज है।\n\n💬 वो अँगूठी किसने पहनी थी? कमेंट में लिखो।\n👉 Part 4 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #lovestory #romance",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "16-don-ki-kundali-part-4",
+   "title": "Don Ki Kundali Part 4 - मौत मेरी कुंडली में लिखी थी",
+   "story": "don-ki-kundali",
+   "part": 4,
+   "video": "16.mp4",
+   "caption": "डॉन की कुंडली · Part 4: मौत मेरी कुंडली में लिखी थी\n\nएक डॉन, एक ज्योतिषी, और एक कुंडली जो सच निकलती जा रही है।\n\n💬 रघु बच पाएगा? कमेंट में लिखो।\n👉 Part 5 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #kundali #astrology",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "17-chai-wala-part-4",
+   "title": "Chai Wala Part 4 - नक्शा, पुल और तीसरा खंभा",
+   "story": "chai-wala",
+   "part": 4,
+   "video": "17.mp4",
+   "caption": "चाय वाला · Part 4: नक्शा, पुल और तीसरा खंभा\n\nबारह साल से रघु एक ही आदमी को चाय पिला रहा है। उसे लगता है, वही उसके बाप का कातिल है।\n\n💬 पहलवान क्या जानता है? कमेंट में लिखो।\n👉 Part 5 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #revenge #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "18-baagha-vs-bhura-part-4",
+   "title": "Baagha vs Bhura Part 4 - तीनों में से एक मेरा खून नहीं",
+   "story": "baagha-vs-bhura",
+   "part": 4,
+   "video": "18.mp4",
+   "caption": "बाघा भाई vs भूरा भाई · Part 4: तीनों में से एक मेरा खून नहीं\n\nइंदौर का बाघा भाई, भोपाल का भूरा भाई, और एक झूला जिस पर कोई नहीं बैठता।\n\n💬 बाघा कौन है? कमेंट में लिखो।\n👉 Part 5 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #gangster #indore",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "19-dulhan-gayab-part-4",
+   "title": "Dulhan Gayab Part 4 - मेरी माँ कहाँ है",
+   "story": "dulhan-gayab",
+   "part": 4,
+   "video": "19.mp4",
+   "caption": "दुल्हन गायब · Part 4: मेरी माँ कहाँ है\n\nफेरे से दस मिनट पहले दुल्हन गायब। और बंद कमरे में बीस साल पुराना राज़।\n\n💬 भरत क्या छुपा रहा है? कमेंट में लिखो।\n👉 Part 5 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #mystery #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "20-dushman-ki-beti-part-4",
+   "title": "Dushman Ki Beti Part 4 - आखिरी ट्रेन, चार मिनट",
+   "story": "dushman-ki-beti",
+   "part": 4,
+   "video": "20.mp4",
+   "caption": "दुश्मन की बेटी · Part 4: आखिरी ट्रेन, चार मिनट\n\nवीर को अपने दुश्मन की बेटी तारा से प्यार हो गया। और शादी आज है।\n\n💬 सेहरे के पीछे कौन है? कमेंट में लिखो।\n👉 Part 5 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #lovestory #romance",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "21-don-ki-kundali-part-5",
+   "title": "Don Ki Kundali Part 5 - ग्रहण की रात सब बदल गया",
+   "story": "don-ki-kundali",
+   "part": 5,
+   "video": "21.mp4",
+   "caption": "डॉन की कुंडली · Part 5: ग्रहण की रात सब बदल गया\n\nएक डॉन, एक ज्योतिषी, और एक कुंडली जो सच निकलती जा रही है।\n\n💬 तारा को कौन बचाएगा? कमेंट में लिखो।\n👉 Part 6 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #kundali #astrology",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "22-chai-wala-part-5",
+   "title": "Chai Wala Part 5 - आज सच सुनाता हूँ, रघु",
+   "story": "chai-wala",
+   "part": 5,
+   "video": "22.mp4",
+   "caption": "चाय वाला · Part 5: आज सच सुनाता हूँ, रघु\n\nबारह साल से रघु एक ही आदमी को चाय पिला रहा है। उसे लगता है, वही उसके बाप का कातिल है।\n\n💬 क्या ये सच में उसका बाप है? कमेंट में लिखो।\n👉 Part 6 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #revenge #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "23-baagha-vs-bhura-part-5",
+   "title": "Baagha vs Bhura Part 5 - इंदौर का राजा कौन",
+   "story": "baagha-vs-bhura",
+   "part": 5,
+   "video": "23.mp4",
+   "caption": "बाघा भाई vs भूरा भाई · Part 5: इंदौर का राजा कौन\n\nइंदौर का बाघा भाई, भोपाल का भूरा भाई, और एक झूला जिस पर कोई नहीं बैठता।\n\n💬 अब इंदौर किसका होगा? कमेंट में लिखो।\n👉 Part 6 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #gangster #indore",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "24-dulhan-gayab-part-5",
+   "title": "Dulhan Gayab Part 5 - पीली कोठी का राज़",
+   "story": "dulhan-gayab",
+   "part": 5,
+   "video": "24.mp4",
+   "caption": "दुल्हन गायब · Part 5: पीली कोठी का राज़\n\nफेरे से दस मिनट पहले दुल्हन गायब। और बंद कमरे में बीस साल पुराना राज़।\n\n💬 तो असली तारा कौन है? कमेंट में लिखो।\n👉 Part 6 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #mystery #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "25-dushman-ki-beti-part-5",
+   "title": "Dushman Ki Beti Part 5 - उसने मेरा बचपन का नाम लिया",
+   "story": "dushman-ki-beti",
+   "part": 5,
+   "video": "25.mp4",
+   "caption": "दुश्मन की बेटी · Part 5: उसने मेरा बचपन का नाम लिया\n\nवीर को अपने दुश्मन की बेटी तारा से प्यार हो गया। और शादी आज है।\n\n💬 तारा किससे प्यार करती थी? कमेंट में लिखो।\n👉 Part 6 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #lovestory #romance",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "26-don-ki-kundali-part-6",
+   "title": "Don Ki Kundali Part 6 - एक घंटे बाद चीख गूँजेगी",
+   "story": "don-ki-kundali",
+   "part": 6,
+   "video": "26.mp4",
+   "caption": "डॉन की कुंडली · Part 6: एक घंटे बाद चीख गूँजेगी\n\nएक डॉन, एक ज्योतिषी, और एक कुंडली जो सच निकलती जा रही है।\n\n💬 वो चीख किसकी थी? कमेंट में लिखो।\n👉 Part 7 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #kundali #astrology",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "27-chai-wala-part-6",
+   "title": "Chai Wala Part 6 - मरा हुआ बाप ज़िंदा कैसे",
+   "story": "chai-wala",
+   "part": 6,
+   "video": "27.mp4",
+   "caption": "चाय वाला · Part 6: मरा हुआ बाप ज़िंदा कैसे\n\nबारह साल से रघु एक ही आदमी को चाय पिला रहा है। उसे लगता है, वही उसके बाप का कातिल है।\n\n💬 केतली में क्या छुपा था? कमेंट में लिखो।\n👉 Part 7 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #revenge #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "28-baagha-vs-bhura-part-6",
+   "title": "Baagha vs Bhura Part 6 - असली दुश्मन आसमान में है",
+   "story": "baagha-vs-bhura",
+   "part": 6,
+   "video": "28.mp4",
+   "caption": "बाघा भाई vs भूरा भाई · Part 6: असली दुश्मन आसमान में है\n\nइंदौर का बाघा भाई, भोपाल का भूरा भाई, और एक झूला जिस पर कोई नहीं बैठता।\n\n💬 बड़ी माँ को कौन बचाएगा? कमेंट में लिखो।\n👉 Part 7 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #gangster #indore",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "29-dulhan-gayab-part-6",
+   "title": "Dulhan Gayab Part 6 - असली तारा कौन है",
+   "story": "dulhan-gayab",
+   "part": 6,
+   "video": "29.mp4",
+   "caption": "दुल्हन गायब · Part 6: असली तारा कौन है\n\nफेरे से दस मिनट पहले दुल्हन गायब। और बंद कमरे में बीस साल पुराना राज़।\n\n💬 माँ किसके साथ जाएगी? कमेंट में लिखो।\n👉 Part 7 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #mystery #suspense",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  },
+  {
+   "id": "30-dushman-ki-beti-part-6",
+   "title": "Dushman Ki Beti Part 6 - दूल्हा मेरा हमशक्ल निकला",
+   "story": "dushman-ki-beti",
+   "part": 6,
+   "video": "30.mp4",
+   "caption": "दुश्मन की बेटी · Part 6: दूल्हा मेरा हमशक्ल निकला\n\nवीर को अपने दुश्मन की बेटी तारा से प्यार हो गया। और शादी आज है।\n\n💬 वीर किसे चुनेगा? कमेंट में लिखो।\n👉 Part 7 सबसे पहले देखने के लिए @kissaganjdrama को फॉलो करो।\n\nये कहानी और इसके किरदार काल्पनिक हैं। वीडियो AI से बनाया गया है।\n\n#microdrama #hindikahani #kissaganj #lovestory #romance",
+   "thumbOffsetMs": 400,
+   "aiLabel": true
+  }
+ ]
+}

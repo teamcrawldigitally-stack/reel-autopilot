@@ -104,7 +104,9 @@ const looksLikeMp4 = async (url) => {
 // video already has a public link. Only inside GitHub Actions (it sets both variables). The commit is part of the link,
 // so Instagram gets exactly the file this run checked out. Returns null when no safe link can be made.
 export const publicVideoLink = (page, file, env = process.env) => {
-  const { GITHUB_REPOSITORY: repo = "", GITHUB_SHA: sha = "" } = env;
+  // PUBLIC_VIDEO_SHA: a page whose videos live on their own branch (Kissaganj) points the link at that commit.
+  const { GITHUB_REPOSITORY: repo = "" } = env;
+  const sha = env.PUBLIC_VIDEO_SHA || env.GITHUB_SHA || "";
   if (!/^[\w-][\w.-]*\/[\w-][\w.-]*$/.test(repo) || !/^[0-9a-f]{40}$/.test(sha)) return null;
   const base = env.RAW_GITHUB_BASE_URL || "https://raw.githubusercontent.com"; // the variable is for the tests only
   return `${base}/${repo}/${sha}/queue/${encodeURIComponent(page)}/${encodeURIComponent(file)}`;

@@ -1,0 +1,93 @@
+name: Post queued reels · Kissaganj
+
+# Posts 5 ready-made episodes a day to @kissaganjdrama at 1 PM, 6 PM, 8 PM, 9:30 PM and 11 PM IST (manifest "slots").
+# Until the page is connected (GitHub secret IG_ACCESS_TOKEN_KISSAGANJ), every run just says so and posts nothing.
+# GitHub starts scheduled runs late, so a run starts well before a slot, waits for the exact minute, posts, and goes on
+# to the next slot while it has time (pipeline/slot-loop.mjs). Extra start times are backups; nothing posts twice.
+# Cron is in UTC: 05:47-07:17 = 11:17 AM-12:47 PM IST, 11:37-16:57 = 5:07-10:27 PM IST.
+on:
+  schedule:
+    - cron: "47 5 * * *"
+    - cron: "37 6 * * *"
+    - cron: "17 7 * * *"
+    - cron: "37 11 * * *"
+    - cron: "7 12 * * *"
+    - cron: "7 13 * * *"
+    - cron: "37 14 * * *"
+    - cron: "7 16 * * *"
+    - cron: "57 16 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = let Instagram process the next episode, publish nothing · run = post what is due today and wait for the next slots"
+        type: choice
+        options: [test, run]
+        default: test
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-post-kissaganjdrama
+  cancel-in-progress: false
+
+env:
+  PAGE: kissaganjdrama
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN_KISSAGANJ }}
+  TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
+  IG_TOKEN_STATE_FILE: kissaganjdrama-ig-token.enc.json
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Is the page connected?
+        id: ready
+        run: |
+          if [ -z "$IG_ACCESS_TOKEN" ]; then
+            echo "::warning::@kissaganjdrama is not connected yet (GitHub secret IG_ACCESS_TOKEN_KISSAGANJ is empty). Nothing posted."
+            echo "ok=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.ready.outputs.ok == 'yes'
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /package.json
+            /pipeline/
+            /state/
+            /queue/kissaganjdrama/
+
+      - uses: actions/setup-node@v4
+        if: steps.ready.outputs.ok == 'yes'
+        with:
+          node-version: 22
+
+      - name: Install cloudflared (temporary video link)
+        if: steps.ready.outputs.ok == 'yes'
+        run: |
+          for i in 1 2 3; do sudo curl -fsSL --retry 2 -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 && sudo chmod +x /usr/local/bin/cloudflared && break; sleep $((i * 10)); done
+          cloudflared --version || echo "::warning::no cloudflared, the public GitHub link is used instead"
+
+      - name: Post
+        if: steps.ready.outputs.ok == 'yes'
+        env:
+          MODE: ${{ inputs.mode }}
+        run: |
+          git config user.name "reel-autopilot"
+          git config user.email "reel-autopilot@users.noreply.github.com"
+          PUBLIC_VIDEO_SHA=$(git ls-remote origin refs/heads/kissaganj-videos | cut -f1)
+          test -n "$PUBLIC_VIDEO_SHA" || { echo "::error::branch kissaganj-videos is missing"; exit 1; }
+          export PUBLIC_VIDEO_SHA
+          if [ "$MODE" = "test" ]; then
+            V=$(node -e 'const fs=require("fs");const m=JSON.parse(fs.readFileSync("queue/"+process.env.PAGE+"/manifest.json"));const f="state/"+process.env.PAGE+"-posted.json";const p=fs.existsSync(f)?JSON.parse(fs.readFileSync(f)):[];const n=m.items.find(i=>!p.some(x=>x.id===i.id));if(n)console.log(n.video)')
+            curl -fsSL --retry 3 -o "queue/$PAGE/$V" "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$PUBLIC_VIDEO_SHA/queue/$PAGE/$V"
+            node pipeline/post-queue.mjs --page "$PAGE" --kind normal --dry-run
+          else
+            node pipeline/slot-loop.mjs --page "$PAGE"
+          fi
