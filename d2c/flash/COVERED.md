@@ -31,6 +31,7 @@ Add one line per reel: id · date queued · series · topic · main source.
 - f18-trademark-loan · 29 Dec 2026 · NEWS · Trade Marks (Amendment) Bill 2026 in Rajya Sabha 28 Dec: trademark as loan collateral, damages ₹5–50 lakh first time, unused marks 4 years, opposition 4 → 2 months (not passed yet) · MediaNews4U 29 Dec 2026 / PTI 27 Dec 2026
 - f19-ai-shopping · 30 Dec 2026 · DATA · 76% Indians used AI for a shopping task in 3 months (McKinsey); AI-assisted shoppers 6–10% conversion vs 1–3% · Inc42 29 Dec 2026
 - f20-funding-2026 · 1 Jan 2027 · NEWS · 2026 startup funding $11.1 Bn (+8%); ecommerce most deals (238) but funding −18% to $1.53 Bn; seed median cheque $0.5 Mn · Inc42 30 Dec 2026
+- f21-nye-cake · 2 Jan 2027 · NEWS · Swiggy New Year's Eve 2026: 1,87,013 cake vs 19,718 salad orders, peak 146 cakes a minute at 7:27 pm, Instamart ₹1.02 lakh gold coin order; lesson: plan Valentine's combos 3 weeks ahead · BW Disrupt 2 Jan 2027 / Mint 31 Dec 2026
 
 ## Evergreen topic bank (PAISA MATH / DATA), use when there is no fresh news
 

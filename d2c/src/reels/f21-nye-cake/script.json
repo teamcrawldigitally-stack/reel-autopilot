@@ -1,0 +1,215 @@
+{
+ "id": "f21-nye-cake",
+ "tag": "D2C NEWS",
+ "series": "news",
+ "post": {
+  "title": "1.87 lakh cake, 19 hazaar salad",
+  "hook": "Online kuch bechte ho? 31 December ki raat Swiggy pe 1.87 lakh cake, aur salad sirf 19 hazaar.",
+  "sources": [
+   "BW Disrupt, 2 Jan 2027: 'Swiggy Records 1.87 lakh Cake Orders As New Year's Eve Demand Surges' (BW Online Bureau): 1,87,013 cake orders vs 19,718 salad orders on 31 Dec 2026; cake orders peaked at 146 per minute; Instamart order of Rs 1.02 lakh with a 24-karat gold coin; 1.27 lakh grape searches on Instamart; data shared by Rohit Kapoor, CEO Swiggy food marketplace",
+   "Mint via MENAFN, 31 Dec 2026: 'New Year's Eve 2026: Swiggy Gets 1.87 Lakh Cake Orders, Instamart Sees ₹1.02 Lakh Gold Coin Purchase': cake peak 146 per minute at 7:27 pm"
+  ],
+  "caption": "31 December ki raat Swiggy pe 1,87,013 cake orders, aur salad sirf 19,718. 🎂\n\nBW Disrupt (2 Jan 2027) ke hisaab se Swiggy ke Rohit Kapoor ne New Year's Eve ka data share kiya. Cake ke orders salad se lagbhag 9.5 guna the. Sabse busy time shaam 7:27 baje, ek minute mein 146 cake. Instamart pe ek order ₹1.02 lakh ka tha, 24 carat gold coin ke saath, aur grapes ki 1.27 lakh searches hui.\n✅ Party aur tyohaar ki raat log mazze pe kharchte hain, diet pe nahi\n✅ Agla mauka Valentine's Day (14 Feb), abhi se gift combo socho\n✅ 3 hafte pehle stock aur ads ready rakho\n\n👇 Us dost ko bhejo jo online bechta hai.\n\nSource: BW Disrupt, 2 Jan 2027; Mint, 31 Dec 2026 (Swiggy New Year's Eve data)\n\n#D2CIndia #D2CFounders #EcommerceIndia #QuickCommerce #OnlineBusiness"
+ },
+ "look": "clay cinema 3D",
+ "format": "flash",
+ "voice": {
+  "speaker": "aditya_hi_conversational",
+  "model": "bulbul:v4-flash",
+  "pace": 1.2,
+  "lang": "hi-IN",
+  "script": "all Devanagari"
+ },
+ "timing": {
+  "gap": 0.1,
+  "tail": 0.12,
+  "endHold": 0.6,
+  "lead": 0.05
+ },
+ "scenes": [
+  {
+   "id": "b1",
+   "lines": [
+    {
+     "roman": "Online kuch *bechte ho? Naye saal ki raat, *1.87_lakh|ek_lakh_sattaasi_hazaar *cake, aur *salad sirf *19_hazaar|unnees_hazaar.",
+     "voice": "ऑनलाइन कुछ बेचते हो? नए साल की रात, एक लाख सत्तासी हज़ार केक, और सलाद सिर्फ़ उन्नीस हज़ार।"
+    }
+   ],
+   "hook": [
+    {
+     "text": "CAKE 1.87 LAKH",
+     "kind": "red",
+     "size": 84
+    },
+    {
+     "text": "Salad sirf 19K"
+    }
+   ],
+   "visual": {
+    "type": "vs",
+    "title": "31 DEC · SWIGGY",
+    "left": {
+     "label": "Cake",
+     "value": "1.87 L",
+     "cue": "cake",
+     "color": "green"
+    },
+    "right": {
+     "label": "Salad",
+     "value": "19.7K",
+     "cue": "salad",
+     "color": "red"
+    }
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1030,
+    "s": 0.42,
+    "react": {
+     "cue": "salad",
+     "pose": "shrug",
+     "mood": "shock"
+    }
+   },
+   "punch": [
+    "salad"
+   ]
+  },
+  {
+   "id": "b2",
+   "lines": [
+    {
+     "roman": "*Swiggy ka *data, *BW_Disrupt|bee_double_you_disrupt ki *report. Cake, salad se *nau_guna.",
+     "voice": "स्विगी का डेटा, बी डब्ल्यू डिसरप्ट की रिपोर्ट। केक, सलाद से नौ गुना।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "news",
+    "kicker": "BW DISRUPT · 2 JAN 2027",
+    "title": "NYE pe 1,87,013 cake, 19,718 salad",
+    "source": "Swiggy data, Rohit Kapoor"
+   },
+   "stamp": {
+    "text": "9X SALAD SE",
+    "cue": "nau",
+    "color": "violet",
+    "x": 260,
+    "y": 1060,
+    "size": 62
+   }
+  },
+  {
+   "id": "b3",
+   "lines": [
+    {
+     "roman": "Sabse busy *minute, shaam *7:27|saat_sattaais baje. Ek minute mein *146|ek_sau_chhiyaalees cake.",
+     "voice": "सबसे बिज़ी मिनट, शाम सात सत्ताईस बजे। एक मिनट में एक सौ छियालीस केक।"
+    }
+   ],
+   "set": "money",
+   "visual": {
+    "type": "big",
+    "label": "CAKE · EK MINUTE",
+    "value": "146",
+    "color": "green",
+    "sub": "7:27 PM · 31 Dec",
+    "cue": "146"
+   }
+  },
+  {
+   "id": "b4",
+   "lines": [
+    {
+     "roman": "Instamart pe ek *order *1.02_lakh|ek_lakh_do_hazaar ka, *gold coin ke saath.",
+     "voice": "इंस्टामार्ट पे एक ऑर्डर एक लाख दो हज़ार का, गोल्ड कॉइन के साथ।"
+    }
+   ],
+   "visual": {
+    "type": "chips",
+    "title": "INSTAMART · 31 DEC",
+    "items": [
+     {
+      "text": "₹1.02 L ka order",
+      "cue": "order",
+      "color": "violet"
+     },
+     {
+      "text": "24K gold coin",
+      "cue": "gold",
+      "color": "violet"
+     }
+    ]
+   },
+   "person": {
+    "who": "priya",
+    "pose": "idle",
+    "mood": "neutral",
+    "x": 640,
+    "y": 1000,
+    "s": 0.42,
+    "react": {
+     "cue": "gold",
+     "pose": "cheer",
+     "mood": "shock"
+    }
+   }
+  },
+  {
+   "id": "b5",
+   "lines": [
+    {
+     "roman": "Matlab *party ki raat log *mazze pe kharchte hain. Agla mauka *Valentine_Day|valentine_day. *Teen hafte pehle *combo banao, *stock rakho.",
+     "voice": "मतलब पार्टी की रात लोग मज़े पे खर्चते हैं। अगला मौका वैलेंटाइन डे। तीन हफ़्ते पहले कॉम्बो बनाओ, स्टॉक रखो।"
+    }
+   ],
+   "set": "office",
+   "visual": {
+    "type": "list",
+    "tone": "fix",
+    "title": "AGLA MAUKA · 14 FEB",
+    "items": [
+     {
+      "text": "3 hafte pehle",
+      "cue": "teen"
+     },
+     {
+      "text": "Gift combo",
+      "cue": "combo"
+     },
+     {
+      "text": "Stock ready",
+      "cue": "stock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b6",
+   "lines": [
+    {
+     "roman": "Ye reel us *dost ko bhejo, jo online bechta hai. *Follow karo, roz ek *D2C|dee_too_see update.",
+     "voice": "ये रील उस दोस्त को भेजो, जो ऑनलाइन बेचता है। फ़ॉलो करो, रोज़ एक डी टू सी अपडेट।"
+    }
+   ],
+   "set": "stage",
+   "visual": {
+    "type": "cta",
+    "send": "Us dost ko bhejo",
+    "sendCue": "bhejo",
+    "followCue": "follow"
+   },
+   "person": {
+    "who": "rohit",
+    "pose": "wave",
+    "mood": "happy",
+    "x": 640,
+    "y": 1060,
+    "s": 0.42
+   }
+  }
+ ]
+}
